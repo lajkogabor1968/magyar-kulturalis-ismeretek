@@ -178,6 +178,118 @@
               "ru": "Rendületlenül означает «непоколебимо», «преданно»."
             }
           ]
+        },
+        {
+          "hu": "Nemzeti jelképek – kiegészítés",
+          "ru": "Национальные символы — дополнение",
+          "page": 4,
+          "lines": [
+            {
+              "level": "A1",
+              "hu": "A címer vörös és ezüst mezejében nyolc sáv van.",
+              "ru": "В красно-серебряном поле герба восемь полос."
+            },
+            {
+              "level": "A1",
+              "hu": "A Szent Korona az állami folytonosságot és a nemzet egységét jelképezi.",
+              "ru": "Святая корона символизирует преемственность государства и единство нации."
+            },
+            {
+              "level": "A1",
+              "hu": "A koronázási jelvények az egykori királyi hatalom jelképei.",
+              "ru": "Коронационные регалии — символы прежней королевской власти."
+            },
+            {
+              "level": "A1",
+              "hu": "A Himnusz első versszaka:",
+              "ru": "Первая строфа гимна:"
+            },
+            {
+              "level": "A1",
+              "hu": "Isten, áldd meg a magyart",
+              "ru": "Боже, благослови венгерский народ"
+            },
+            {
+              "level": "A1",
+              "hu": "Jó kedvvel, bőséggel,",
+              "ru": "Радостью и изобилием,"
+            },
+            {
+              "level": "A1",
+              "hu": "Nyújts feléje védő kart,",
+              "ru": "Протяни ему защищающую руку,"
+            },
+            {
+              "level": "A1",
+              "hu": "Ha küzd ellenséggel;",
+              "ru": "Когда он борется с врагом;"
+            },
+            {
+              "level": "A1",
+              "hu": "Bal sors akit régen tép,",
+              "ru": "Тому, кого давно терзает злая судьба,"
+            },
+            {
+              "level": "A1",
+              "hu": "Hozz rá víg esztendőt,",
+              "ru": "Даруй счастливый год,"
+            },
+            {
+              "level": "A1",
+              "hu": "Megbűnhődte már e nép",
+              "ru": "Этот народ уже искупил страданиями"
+            },
+            {
+              "level": "A1",
+              "hu": "A múltat s jövendőt!",
+              "ru": "Прошлое и будущее!"
+            },
+            {
+              "level": "A1",
+              "hu": "A Szózat első nyolc sora:",
+              "ru": "Первые восемь строк «Воззвания»:"
+            },
+            {
+              "level": "A1",
+              "hu": "Hazádnak rendületlenül",
+              "ru": "Своей родине непоколебимо"
+            },
+            {
+              "level": "A1",
+              "hu": "Légy híve, ó magyar;",
+              "ru": "Будь верен, о венгр;"
+            },
+            {
+              "level": "A1",
+              "hu": "Bölcsőd az, s majdan sírod is,",
+              "ru": "Она твоя колыбель, а впоследствии и могила,"
+            },
+            {
+              "level": "A1",
+              "hu": "Mely ápol s eltakar.",
+              "ru": "Она заботится о тебе и укроет тебя."
+            },
+            {
+              "level": "A1",
+              "hu": "A nagy világon e kívül",
+              "ru": "Во всём огромном мире за её пределами"
+            },
+            {
+              "level": "A1",
+              "hu": "Nincsen számodra hely;",
+              "ru": "Нет для тебя места;"
+            },
+            {
+              "level": "A1",
+              "hu": "Áldjon vagy verjen sors keze:",
+              "ru": "Благословит или покарает рука судьбы:"
+            },
+            {
+              "level": "A1",
+              "hu": "Itt élned, halnod kell.",
+              "ru": "Здесь тебе жить и умереть."
+            }
+          ]
         }
       ],
       "words": [
@@ -559,6 +671,242 @@
               "ru": "В 1989 году состоялось его торжественное перезахоронение."
             }
           ]
+        },
+        {
+          "hu": "Történelmi események – fontos részletek",
+          "ru": "Исторические события — важные подробности",
+          "page": 12,
+          "lines": [
+            {
+              "level": "A1",
+              "hu": "A honfoglalás során hét magyar törzs érkezett a Kárpát-medencébe.",
+              "ru": "Во время обретения родины семь венгерских племён пришли в Карпатский бассейн."
+            },
+            {
+              "level": "A1",
+              "hu": "Az utolsó Árpád-házi király III. András volt.",
+              "ru": "Последним королём из династии Арпадов был Андраш III."
+            },
+            {
+              "level": "A1",
+              "hu": "Az Árpád-ház után az Anjou- és a Luxemburgi-ház uralkodói is kerültek a magyar trónra.",
+              "ru": "После Арпадов на венгерском престоле были и правители Анжуйской и Люксембургской династий."
+            },
+            {
+              "level": "A1",
+              "hu": "A déli harangszó az 1456-os nándorfehérvári diadalra emlékeztet.",
+              "ru": "Полуденный звон колоколов напоминает о победе под Белградом в 1456 году."
+            },
+            {
+              "level": "A1",
+              "hu": "Mátyás király 1458 és 1490 között uralkodott.",
+              "ru": "Король Матьяш правил с 1458 по 1490 год."
+            },
+            {
+              "level": "A1",
+              "hu": "A mohácsi csata 1526. augusztus 29-én volt.",
+              "ru": "Битва при Мохаче произошла 29 августа 1526 года."
+            },
+            {
+              "level": "A1",
+              "hu": "Buda 1541-es elfoglalása után az ország három részre szakadt.",
+              "ru": "После захвата Буды в 1541 году страна распалась на три части."
+            },
+            {
+              "level": "A1",
+              "hu": "Buda visszafoglalásának napja 1686. szeptember 2.",
+              "ru": "Буду освободили 2 сентября 1686 года."
+            },
+            {
+              "level": "A1",
+              "hu": "A reformkor célja volt a magyar nyelv hivatalossá tétele, az alkotmányos intézmények védelme és a feudális viszonyok átalakítása.",
+              "ru": "Целями эпохи реформ были официальный статус венгерского языка, защита конституционных институтов и преобразование феодального строя."
+            },
+            {
+              "level": "A1",
+              "hu": "A reformkor fontos alakjai Széchenyi István, Kossuth Lajos, Batthyány Lajos, Wesselényi Miklós, Deák Ferenc és Kölcsey Ferenc.",
+              "ru": "Важными деятелями эпохи реформ были Иштван Сечени, Лайош Кошут, Лайош Баттьяни, Миклош Вешшеленьи, Ференц Деак и Ференц Кёльчеи."
+            },
+            {
+              "level": "A1",
+              "hu": "A márciusi ifjak a Pilvax kávéházban találkoztak.",
+              "ru": "Участники мартовского движения встретились в кафе «Пильвакс»."
+            },
+            {
+              "level": "A1",
+              "hu": "A tizenkét pontot Landerer nyomdájában nyomtatták ki.",
+              "ru": "Двенадцать пунктов напечатали в типографии Ландерера."
+            },
+            {
+              "level": "A1",
+              "hu": "A Nemzeti Múzeum előtt nagygyűlést tartottak.",
+              "ru": "Перед Национальным музеем провели массовое собрание."
+            },
+            {
+              "level": "A1",
+              "hu": "A forradalmárok kiszabadították Táncsics Mihályt a börtönből.",
+              "ru": "Революционеры освободили Михая Танчича из тюрьмы."
+            },
+            {
+              "level": "A1",
+              "hu": "Petőfi mellett Jókai Mór és Vasvári Pál is a márciusi események fontos szereplője volt.",
+              "ru": "Кроме Петёфи, важную роль в мартовских событиях играли Мор Йокаи и Пал Вашвари."
+            },
+            {
+              "level": "A1",
+              "hu": "Deák Ferenc a passzív ellenállás és az 1867-es kiegyezés meghatározó alakja volt.",
+              "ru": "Ференц Деак был важным деятелем пассивного сопротивления и соглашения 1867 года."
+            }
+          ]
+        },
+        {
+          "hu": "Az első felelős magyar kormány",
+          "ru": "Первое ответственное венгерское правительство",
+          "page": 19,
+          "lines": [
+            {
+              "level": "A1",
+              "hu": "A segédanyag szerint az első felelős magyar kormány 1848. április 11-én alakult meg.",
+              "ru": "Согласно пособию, первое ответственное венгерское правительство было сформировано 11 апреля 1848 года."
+            },
+            {
+              "level": "A1",
+              "hu": "Batthyány Lajos – miniszterelnök.",
+              "ru": "Лайош Баттьяни — премьер-министр."
+            },
+            {
+              "level": "A1",
+              "hu": "Szemere Bertalan – belügyminiszter.",
+              "ru": "Берталан Семере — министр внутренних дел."
+            },
+            {
+              "level": "A1",
+              "hu": "Kossuth Lajos – pénzügyminiszter.",
+              "ru": "Лайош Кошут — министр финансов."
+            },
+            {
+              "level": "A1",
+              "hu": "Széchenyi István – közmunka- és közlekedési miniszter.",
+              "ru": "Иштван Сечени — министр общественных работ и транспорта."
+            },
+            {
+              "level": "A1",
+              "hu": "Deák Ferenc – igazságügy-miniszter.",
+              "ru": "Ференц Деак — министр юстиции."
+            },
+            {
+              "level": "A1",
+              "hu": "Mészáros Lázár – hadügyminiszter.",
+              "ru": "Лазар Месарош — военный министр."
+            },
+            {
+              "level": "A1",
+              "hu": "Klauzál Gábor – földművelés-, ipar- és kereskedelmi miniszter.",
+              "ru": "Габор Клаузаль — министр земледелия, промышленности и торговли."
+            },
+            {
+              "level": "A1",
+              "hu": "Eötvös József – vallás- és közoktatási miniszter.",
+              "ru": "Йожеф Этвёш — министр религии и народного образования."
+            },
+            {
+              "level": "A1",
+              "hu": "Esterházy Pál – a király személye körüli miniszter.",
+              "ru": "Пал Эстерхази — министр при особе короля."
+            }
+          ]
+        },
+        {
+          "hu": "Világháborúk és rendszerváltás – kiegészítés",
+          "ru": "Мировые войны и смена строя — дополнение",
+          "page": 22,
+          "lines": [
+            {
+              "level": "A1",
+              "hu": "Az első világháború közvetlen előzménye Ferenc Ferdinánd és felesége szarajevói meggyilkolása volt.",
+              "ru": "Непосредственным предшествующим событием Первой мировой войны стало убийство Франца Фердинанда и его жены в Сараеве."
+            },
+            {
+              "level": "A1",
+              "hu": "Az első világháború 1914. július 28-án kezdődött.",
+              "ru": "Первая мировая война началась 28 июля 1914 года."
+            },
+            {
+              "level": "A1",
+              "hu": "A központi hatalmak: Németország, az Osztrák–Magyar Monarchia, az Oszmán Birodalom és Bulgária.",
+              "ru": "Центральные державы: Германия, Австро-Венгрия, Османская империя и Болгария."
+            },
+            {
+              "level": "A1",
+              "hu": "Az első világháborút az antant és szövetségesei nyerték meg.",
+              "ru": "Первую мировую войну выиграли Антанта и её союзники."
+            },
+            {
+              "level": "A1",
+              "hu": "Trianon után Magyarország területének körülbelül kétharmadát elveszítette.",
+              "ru": "После Трианона Венгрия потеряла примерно две трети территории."
+            },
+            {
+              "level": "A1",
+              "hu": "A segédanyag szerint 3,3 millió magyar került az új határokon kívülre.",
+              "ru": "Согласно пособию, 3,3 миллиона венгров оказались за новыми границами."
+            },
+            {
+              "level": "A1",
+              "hu": "A két világháború között Horthy Miklós, Bethlen István és Teleki Pál fontos politikusok voltak.",
+              "ru": "Между мировыми войнами важными политическими деятелями были Миклош Хорти, Иштван Бетлен и Пал Телеки."
+            },
+            {
+              "level": "A1",
+              "hu": "A második világháború 1939. szeptember 1-jén, Lengyelország megtámadásával kezdődött.",
+              "ru": "Вторая мировая война началась 1 сентября 1939 года с нападения на Польшу."
+            },
+            {
+              "level": "A1",
+              "hu": "A tengelyhatalmak fő országai Németország, Olaszország és Japán voltak.",
+              "ru": "Главными странами держав оси были Германия, Италия и Япония."
+            },
+            {
+              "level": "A1",
+              "hu": "A szövetségesek fő országai Nagy-Britannia, az Egyesült Államok és a Szovjetunió voltak.",
+              "ru": "Главными странами союзников были Великобритания, США и Советский Союз."
+            },
+            {
+              "level": "A1",
+              "hu": "Budapest súlyosan megrongálódott a háborúban, és sok embert hurcoltak szovjet kényszermunkatáborokba.",
+              "ru": "Будапешт сильно пострадал в войне, а многих людей вывезли в советские лагеря принудительного труда."
+            },
+            {
+              "level": "A1",
+              "hu": "A háború után Magyarország elvesztette az 1938-ban és 1940-ben visszakapott területeit, jóvátételt fizetett, és sok magyarországi németet kitelepítettek.",
+              "ru": "После войны Венгрия потеряла территории, возвращённые в 1938 и 1940 годах, выплачивала репарации, а многих венгерских немцев выселили."
+            },
+            {
+              "level": "A1",
+              "hu": "A kommunista egypártrendszer a második világháború után szovjet támogatással alakult ki.",
+              "ru": "После Второй мировой войны при советской поддержке установилась коммунистическая однопартийная система."
+            },
+            {
+              "level": "A1",
+              "hu": "Az 1956-os forradalom jelképe a lyukas zászló.",
+              "ru": "Символ революции 1956 года — флаг с вырезанным гербом."
+            },
+            {
+              "level": "A1",
+              "hu": "A forradalom leverése után Kádár János került hatalomra.",
+              "ru": "После подавления революции к власти пришёл Янош Кадар."
+            },
+            {
+              "level": "A1",
+              "hu": "A Kádár-korszak 1956-tól 1989-ig tartott.",
+              "ru": "Эпоха Кадара продолжалась с 1956 по 1989 год."
+            },
+            {
+              "level": "A1",
+              "hu": "Nagy Imrét és mártírtársait 1989. június 16-án temették újra.",
+              "ru": "Имре Надя и его соратников перезахоронили 16 июня 1989 года."
+            }
+          ]
         }
       ],
       "words": [
@@ -891,6 +1239,63 @@
               "level": "A2",
               "hu": "Madách Imre műve Az ember tragédiája.",
               "ru": "«Трагедия человека» — произведение Имре Мадача."
+            }
+          ]
+        },
+        {
+          "hu": "Irodalmi korszakok és alkotók",
+          "ru": "Литературные эпохи и авторы",
+          "page": 31,
+          "lines": [
+            {
+              "level": "A1",
+              "hu": "Janus Pannonius és Balassi Bálint a reneszánsz irodalom képviselői.",
+              "ru": "Янус Паннониус и Балинт Балашши — представители литературы Возрождения."
+            },
+            {
+              "level": "A1",
+              "hu": "Zrínyi Miklós a barokk irodalom jelentős alakja.",
+              "ru": "Миклош Зриньи — важный представитель литературы барокко."
+            },
+            {
+              "level": "A1",
+              "hu": "Csokonai Vitéz Mihály és Batsányi János a felvilágosodás irodalmának képviselői.",
+              "ru": "Михай Чоконаи Витез и Янош Бачаньи — представители литературы Просвещения."
+            },
+            {
+              "level": "A1",
+              "hu": "A segédanyag Kazinczy Ferencet és Berzsenyi Dánielt a klasszicizmushoz sorolja.",
+              "ru": "Пособие относит Ференца Казинци и Даниэля Бержени к классицизму."
+            },
+            {
+              "level": "A1",
+              "hu": "A romantika fejezetében Kölcsey, Vörösmarty, Petőfi, Jókai, Arany, Katona és Madách szerepelnek.",
+              "ru": "В разделе романтизма представлены Кёльчеи, Вёрёшмарти, Петёфи, Йокаи, Арань, Катона и Мадач."
+            },
+            {
+              "level": "A1",
+              "hu": "1837-ben megnyílt a Pesti Magyar Színház, a Nemzeti Színház elődje.",
+              "ru": "В 1837 году открылся Венгерский театр в Пеште, предшественник Национального театра."
+            },
+            {
+              "level": "A1",
+              "hu": "Karinthy Frigyes műve az Így írtok ti.",
+              "ru": "Фридьеш Каринти написал «Так пишете вы»."
+            },
+            {
+              "level": "A1",
+              "hu": "Márai Sándor műve az Egy polgár vallomásai.",
+              "ru": "Шандор Мараи написал «Исповедь буржуа»."
+            },
+            {
+              "level": "A1",
+              "hu": "A magyar népdalok gyűjtése és lejegyzése már a 19. században elkezdődött.",
+              "ru": "Сбор и запись венгерских народных песен начались ещё в XIX веке."
+            },
+            {
+              "level": "A1",
+              "hu": "Beethoven IX. szimfóniájának negyedik tételében Schiller Örömódájának megzenésítése hallható.",
+              "ru": "В четвёртой части Девятой симфонии Бетховена звучит музыкальное воплощение «Оды к радости» Шиллера."
             }
           ]
         }
@@ -1318,6 +1723,48 @@
               "ru": "Министерство развития сельских территорий и населённых пунктов — Виктория Лёринц"
             }
           ]
+        },
+        {
+          "hu": "Az állami intézmények további feladatai",
+          "ru": "Дополнительные функции государственных органов",
+          "page": 37,
+          "lines": [
+            {
+              "level": "A1",
+              "hu": "Az Országgyűlés Magyarország legfőbb népképviseleti szerve.",
+              "ru": "Государственное собрание — высший представительный орган Венгрии."
+            },
+            {
+              "level": "A1",
+              "hu": "Az Országgyűlés megalkotja és módosíthatja az Alaptörvényt.",
+              "ru": "Парламент принимает и изменяет Основной закон."
+            },
+            {
+              "level": "A1",
+              "hu": "Az Országgyűlés jóváhagyja a költségvetés végrehajtását és dönt a Kormánnyal kapcsolatos bizalmi kérdésekről.",
+              "ru": "Парламент утверждает исполнение бюджета и решает вопросы доверия правительству."
+            },
+            {
+              "level": "A1",
+              "hu": "A Kormány rendeleteket alkot és összehangolja a közigazgatás munkáját.",
+              "ru": "Правительство издаёт постановления и координирует работу государственного управления."
+            },
+            {
+              "level": "A1",
+              "hu": "A Kormány gondoskodik az állami ellátórendszerek működéséről, például az oktatás, az egészségügy, a rendvédelem és a honvédelem területén.",
+              "ru": "Правительство обеспечивает работу государственных систем, например в сферах образования, здравоохранения, правопорядка и обороны."
+            },
+            {
+              "level": "A1",
+              "hu": "A köztársasági elnök őrködik az államszervezet demokratikus működése felett.",
+              "ru": "Президент следит за демократическим функционированием государственного аппарата."
+            },
+            {
+              "level": "A1",
+              "hu": "Az Alaptörvényben meghatározott esetekben a köztársasági elnök feloszlathatja az Országgyűlést.",
+              "ru": "В случаях, предусмотренных Основным законом, президент может распустить парламент."
+            }
+          ]
         }
       ],
       "words": [
@@ -1613,6 +2060,38 @@
               "level": "A2",
               "hu": "Magyarországon 1990-ben törölték el a halálbüntetést.",
               "ru": "В 1990 году в Венгрии отменили смертную казнь."
+            }
+          ]
+        },
+        {
+          "hu": "Alapjogok – további példák",
+          "ru": "Основные права — дополнительные примеры",
+          "page": 42,
+          "lines": [
+            {
+              "level": "A1",
+              "hu": "Az első generációs jogok közé tartozik a személyi szabadság, az egyesülési jog, a szólás- és sajtószabadság.",
+              "ru": "К правам первого поколения относятся личная свобода, свобода объединений, слова и печати."
+            },
+            {
+              "level": "A1",
+              "hu": "A sztrájkhoz való jog a második generációs jogok közé tartozik.",
+              "ru": "Право на забастовку относится к правам второго поколения."
+            },
+            {
+              "level": "A1",
+              "hu": "A segédanyag a gyermekek jogait, a betegjogokat és a fogyatékossággal élők jogait a harmadik generációhoz sorolja.",
+              "ru": "Пособие относит права детей, пациентов и людей с инвалидностью к третьему поколению."
+            },
+            {
+              "level": "A1",
+              "hu": "Az alapvető jogok tiszteletben tartása és védelme az állam elsőrendű kötelessége.",
+              "ru": "Уважение и защита основных прав — первостепенная обязанность государства."
+            },
+            {
+              "level": "A1",
+              "hu": "Alapvető jog csak más alapvető jog vagy alkotmányos érték védelme érdekében korlátozható.",
+              "ru": "Основное право может быть ограничено только для защиты другого основного права или конституционной ценности."
             }
           ]
         }
@@ -1914,6 +2393,142 @@
               "level": "A2",
               "hu": "A 27 tag: Ausztria, Belgium, Bulgária, Ciprus, Csehország, Dánia, Észtország, Finnország, Franciaország, Görögország, Hollandia, Horvátország, Írország, Lengyelország, Lettország, Litvánia, Luxemburg, Magyarország, Málta, Németország, Olaszország, Portugália, Románia, Spanyolország, Svédország, Szlovákia, Szlovénia.",
               "ru": "По порядку: Австрия, Бельгия, Болгария, Кипр, Чехия, Дания, Эстония, Финляндия, Франция, Греция, Нидерланды, Хорватия, Ирландия, Польша, Латвия, Литва, Люксембург, Венгрия, Мальта, Германия, Италия, Португалия, Румыния, Испания, Швеция, Словакия, Словения."
+            }
+          ]
+        },
+        {
+          "hu": "Földrajz, Budapest és nemzetiségek",
+          "ru": "География, Будапешт и национальные меньшинства",
+          "page": 45,
+          "lines": [
+            {
+              "level": "A1",
+              "hu": "A segédanyag Magyarország népességét körülbelül 9,6 millió főben adja meg.",
+              "ru": "В пособии численность населения Венгрии указана примерно как 9,6 миллиона человек."
+            },
+            {
+              "level": "A1",
+              "hu": "A hat nagy tájegység az Alföld, a Kisalföld, az Alpokalja, a Dunántúli-dombság, a Dunántúli-középhegység és az Északi-középhegység.",
+              "ru": "Шесть крупных природных областей: Альфёльд, Кишальфёльд, предгорья Альп, Задунайская холмистая область, Задунайские среднегорья и Северные среднегорья."
+            },
+            {
+              "level": "A1",
+              "hu": "A Balaton mellett a Fertő tó és a Velencei-tó is jelentős tó.",
+              "ru": "Помимо Балатона, важными озёрами являются Фертё и Веленце."
+            },
+            {
+              "level": "A1",
+              "hu": "A Duna és a Tisza mellett a Dráva és a Rába is jelentős folyó.",
+              "ru": "Помимо Дуная и Тисы, важными реками являются Драва и Раба."
+            },
+            {
+              "level": "A1",
+              "hu": "A 13 elismert nemzetiség: bolgár, görög, horvát, lengyel, német, örmény, roma, román, ruszin, szerb, szlovák, szlovén és ukrán.",
+              "ru": "13 признанных национальных меньшинств: болгары, греки, хорваты, поляки, немцы, армяне, рома, румыны, русины, сербы, словаки, словенцы и украинцы."
+            },
+            {
+              "level": "A1",
+              "hu": "Budapest 1994 óta 23 kerületből áll.",
+              "ru": "С 1994 года Будапешт состоит из 23 районов."
+            },
+            {
+              "level": "A1",
+              "hu": "A Budavári Palota, a Citadella, a Halászbástya és a Mátyás-templom Budapest ismert nevezetességei.",
+              "ru": "Будайский дворец, Цитадель, Рыбацкий бастион и церковь Матьяша — известные достопримечательности Будапешта."
+            },
+            {
+              "level": "A1",
+              "hu": "A Gellért Gyógyfürdő, a Hősök tere, a Magyar Nemzeti Múzeum és a Magyar Zene Háza is a fővárosban található.",
+              "ru": "Купальня Геллерт, площадь Героев, Венгерский национальный музей и Дом венгерской музыки также находятся в столице."
+            },
+            {
+              "level": "A1",
+              "hu": "A Szent István-bazilika, a Szépművészeti Múzeum és Vajdahunyad vára is Budapest nevezetességei.",
+              "ru": "Базилика Святого Иштвана, Музей изобразительных искусств и замок Вайдахуняд также являются достопримечательностями Будапешта."
+            }
+          ]
+        },
+        {
+          "hu": "Hungarikumok és magyar szentek",
+          "ru": "Хунгарикумы и венгерские святые",
+          "page": 48,
+          "lines": [
+            {
+              "level": "A1",
+              "hu": "Magyar ételkülönlegesség a bajai és tiszai halászlé, a dobostorta és a Pick téliszalámi.",
+              "ru": "Венгерские кулинарные особенности — рыбный суп по-байски и по-тисайски, торт «Добош» и салями Pick."
+            },
+            {
+              "level": "A1",
+              "hu": "Makó a hagymáról, Kalocsa és Szeged a fűszerpaprikáról híres.",
+              "ru": "Мако славится луком, а Калоча и Сегед — паприкой."
+            },
+            {
+              "level": "A1",
+              "hu": "A tokaji aszú, az egri bikavér és a pálinka ismert magyar italok.",
+              "ru": "Токайское асу, эгерская «бычья кровь» и палинка — известные венгерские напитки."
+            },
+            {
+              "level": "A1",
+              "hu": "A mohácsi busójárás, Pannonhalma, Hollókő és a füredi Anna-bál a magyar kulturális örökség példái.",
+              "ru": "Бушояраш в Мохаче, Паннонхальма, Холлокё и бал Анны в Балатонфюреде — примеры венгерского культурного наследия."
+            },
+            {
+              "level": "A1",
+              "hu": "A magyar szürke szarvasmarha, a puli, a komondor, a kuvasz, a magyar vizsla és az erdélyi kopó jellegzetes magyar állatfajták.",
+              "ru": "Венгерская серая порода крупного рогатого скота, пули, комондор, кувас, венгерская выжла и трансильванская гончая — характерные венгерские породы."
+            },
+            {
+              "level": "A1",
+              "hu": "A halasi csipke, a matyó népművészet, a hollóházi és a Zsolnay-porcelán a magyar nép- és iparművészet példái.",
+              "ru": "Халашское кружево, народное искусство матьё, фарфор Холлохаза и Жолнаи — примеры венгерского народного и прикладного искусства."
+            },
+            {
+              "level": "A1",
+              "hu": "Karácsonykor, december 24–26. között Jézus születését ünneplik.",
+              "ru": "На Рождество, 24–26 декабря, празднуют рождение Иисуса."
+            },
+            {
+              "level": "A1",
+              "hu": "Húsvétkor Jézus kereszthalálára és feltámadására emlékeznek.",
+              "ru": "На Пасху вспоминают распятие и воскресение Иисуса."
+            },
+            {
+              "level": "A1",
+              "hu": "Augusztus 20-án a Szent Jobb-körmenet és az esti tűzijáték is az ünnep része.",
+              "ru": "20 августа частью праздника являются процессия со Святой Десницей и вечерний фейерверк."
+            },
+            {
+              "level": "A1",
+              "hu": "A segédanyag magyar szentként említi Szent Istvánt, Szent Lászlót, Szent Imrét, Szent Gellértet, Árpád-házi Szent Margitot és Árpád-házi Szent Erzsébetet.",
+              "ru": "В пособии упоминаются святые Иштван, Ласло, Имре, Геллерт, Маргарита и Елизавета из династии Арпадов."
+            }
+          ]
+        },
+        {
+          "hu": "Az Európai Unió intézményei",
+          "ru": "Институты Европейского союза",
+          "page": 50,
+          "lines": [
+            {
+              "level": "A1",
+              "hu": "Az Európai Unió fő intézményei közé tartozik az Európai Bizottság, az Európai Unió Tanácsa, az Európai Parlament és az Európai Tanács.",
+              "ru": "К главным институтам ЕС относятся Европейская комиссия, Совет Европейского союза, Европейский парламент и Европейский совет."
+            },
+            {
+              "level": "A1",
+              "hu": "A segédanyag az Európai Unió központjaként Brüsszelt említi.",
+              "ru": "Пособие называет Брюссель центром Европейского союза."
+            },
+            {
+              "level": "A1",
+              "hu": "A segédanyag szerint az Európai Unió lakossága körülbelül 450 millió fő.",
+              "ru": "Согласно пособию, население ЕС составляет около 450 миллионов человек."
+            },
+            {
+              "level": "A1",
+              "hu": "Az EU zászlaján 12 aranyszínű csillag látható kék háttéren.",
+              "ru": "На флаге ЕС двенадцать золотых звёзд на синем фоне."
             }
           ]
         }

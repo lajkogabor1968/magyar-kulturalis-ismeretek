@@ -2814,5 +2814,395 @@
     "answer": "2004. május 1.; 2007; forint.",
     "translation": "1 мая 2004 года; 2007; форинт.",
     "hard": true
+  },
+  {
+    "id": 234,
+    "chapter": 1,
+    "hu": "Hány sáv van a címer vörös-ezüst mezejében?",
+    "ru": "Сколько полос в красно-серебряном поле герба?",
+    "answer": "Nyolc.",
+    "translation": "Восемь.",
+    "writtenAliases": [
+      "8",
+      "nyolc sáv"
+    ]
+  },
+  {
+    "id": 235,
+    "chapter": 1,
+    "hu": "Mit jelképez a Szent Korona?",
+    "ru": "Что символизирует Святая корона?",
+    "answer": "Az állami folytonosságot és a nemzet egységét.",
+    "translation": "Преемственность государства и единство нации."
+  },
+  {
+    "id": 236,
+    "chapter": 1,
+    "hu": "Minek a jelképei a koronázási jelvények?",
+    "ru": "Что символизируют коронационные регалии?",
+    "answer": "A királyi hatalomnak.",
+    "translation": "Королевскую власть."
+  },
+  {
+    "id": 237,
+    "chapter": 2,
+    "hu": "Hány magyar törzs vett részt a honfoglalásban?",
+    "ru": "Сколько венгерских племён участвовало в обретении родины?",
+    "answer": "Hét.",
+    "translation": "Семь.",
+    "writtenAliases": [
+      "7",
+      "hét törzs"
+    ]
+  },
+  {
+    "id": 238,
+    "chapter": 2,
+    "hu": "Ki volt az utolsó Árpád-házi király?",
+    "ru": "Кто был последним королём династии Арпадов?",
+    "answer": "III. András.",
+    "translation": "Андраш III.",
+    "writtenAliases": [
+      "Harmadik András"
+    ]
+  },
+  {
+    "id": 239,
+    "chapter": 2,
+    "hu": "Melyik diadalra emlékeztet a déli harangszó?",
+    "ru": "О какой победе напоминает полуденный звон?",
+    "answer": "A nándorfehérvári diadalra.",
+    "translation": "О победе под Белградом.",
+    "writtenAliases": [
+      "nándorfehérvári diadal",
+      "nándorfehérvári győzelem"
+    ]
+  },
+  {
+    "id": 240,
+    "chapter": 2,
+    "hu": "Hol találkoztak a márciusi ifjak?",
+    "ru": "Где встретились участники мартовского движения?",
+    "answer": "A Pilvax kávéházban.",
+    "translation": "В кафе «Пильвакс».",
+    "writtenAliases": [
+      "Pilvax",
+      "Pilvax kávéházban"
+    ]
+  },
+  {
+    "id": 241,
+    "chapter": 2,
+    "hu": "Kit szabadítottak ki a börtönből 1848. március 15-én?",
+    "ru": "Кого освободили из тюрьмы 15 марта 1848 года?",
+    "answer": "Táncsics Mihályt.",
+    "translation": "Михая Танчича.",
+    "writtenAliases": [
+      "Táncsics Mihály"
+    ]
+  },
+  {
+    "id": 242,
+    "chapter": 2,
+    "hu": "Ki töltötte be ezt a tisztséget 1848-ban: miniszterelnök?",
+    "ru": "Кто занимал эту должность в 1848 году: премьер-министр?",
+    "answer": "Batthyány Lajos",
+    "translation": "Лайош Баттьяни"
+  },
+  {
+    "id": 243,
+    "chapter": 2,
+    "hu": "Ki töltötte be ezt a tisztséget 1848-ban: belügyminiszter?",
+    "ru": "Кто занимал эту должность в 1848 году: министр внутренних дел?",
+    "answer": "Szemere Bertalan",
+    "translation": "Берталан Семере"
+  },
+  {
+    "id": 244,
+    "chapter": 2,
+    "hu": "Ki töltötte be ezt a tisztséget 1848-ban: pénzügyminiszter?",
+    "ru": "Кто занимал эту должность в 1848 году: министр финансов?",
+    "answer": "Kossuth Lajos",
+    "translation": "Лайош Кошут"
+  },
+  {
+    "id": 245,
+    "chapter": 2,
+    "hu": "Ki töltötte be ezt a tisztséget 1848-ban: közmunka- és közlekedési miniszter?",
+    "ru": "Кто занимал эту должность в 1848 году: министр общественных работ и транспорта?",
+    "answer": "Széchenyi István",
+    "translation": "Иштван Сечени"
+  },
+  {
+    "id": 246,
+    "chapter": 2,
+    "hu": "Ki töltötte be ezt a tisztséget 1848-ban: igazságügy-miniszter?",
+    "ru": "Кто занимал эту должность в 1848 году: министр юстиции?",
+    "answer": "Deák Ferenc",
+    "translation": "Ференц Деак"
+  },
+  {
+    "id": 247,
+    "chapter": 2,
+    "hu": "Ki töltötte be ezt a tisztséget 1848-ban: hadügyminiszter?",
+    "ru": "Кто занимал эту должность в 1848 году: военный министр?",
+    "answer": "Mészáros Lázár",
+    "translation": "Лазар Месарош"
+  },
+  {
+    "id": 248,
+    "chapter": 2,
+    "hu": "Ki töltötte be ezt a tisztséget 1848-ban: földművelés-, ipar- és kereskedelmi miniszter?",
+    "ru": "Кто занимал эту должность в 1848 году: министр земледелия, промышленности и торговли?",
+    "answer": "Klauzál Gábor",
+    "translation": "Габор Клаузаль"
+  },
+  {
+    "id": 249,
+    "chapter": 2,
+    "hu": "Ki töltötte be ezt a tisztséget 1848-ban: vallás- és közoktatási miniszter?",
+    "ru": "Кто занимал эту должность в 1848 году: министр религии и народного образования?",
+    "answer": "Eötvös József",
+    "translation": "Йожеф Этвёш"
+  },
+  {
+    "id": 250,
+    "chapter": 2,
+    "hu": "Ki töltötte be ezt a tisztséget 1848-ban: a király személye körüli miniszter?",
+    "ru": "Кто занимал эту должность в 1848 году: министр при особе короля?",
+    "answer": "Esterházy Pál",
+    "translation": "Пал Эстерхази"
+  },
+  {
+    "id": 251,
+    "chapter": 2,
+    "hu": "Melyik szövetség nyerte meg az első világháborút?",
+    "ru": "Какой союз победил в Первой мировой войне?",
+    "answer": "Az antant és szövetségesei.",
+    "translation": "Антанта и её союзники.",
+    "writtenAliases": [
+      "antant",
+      "az antant"
+    ]
+  },
+  {
+    "id": 252,
+    "chapter": 2,
+    "hu": "Ki került hatalomra az 1956-os forradalom leverése után?",
+    "ru": "Кто пришёл к власти после подавления революции 1956 года?",
+    "answer": "Kádár János.",
+    "translation": "Янош Кадар."
+  },
+  {
+    "id": 253,
+    "chapter": 2,
+    "hu": "Mikor temették újra Nagy Imrét?",
+    "ru": "Когда перезахоронили Имре Надя?",
+    "answer": "1989. június 16-án.",
+    "translation": "16 июня 1989 года.",
+    "writtenAliases": [
+      "1989. június 16."
+    ]
+  },
+  {
+    "id": 254,
+    "chapter": 3,
+    "hu": "Melyik korszakhoz tartozik Janus Pannonius?",
+    "ru": "К какой эпохе относится Янус Паннониус?",
+    "answer": "A reneszánszhoz.",
+    "translation": "К Возрождению.",
+    "writtenAliases": [
+      "reneszánsz",
+      "a reneszánsz"
+    ]
+  },
+  {
+    "id": 255,
+    "chapter": 3,
+    "hu": "Melyik korszakhoz tartozik Zrínyi Miklós?",
+    "ru": "К какой эпохе относится Миклош Зриньи?",
+    "answer": "A barokkhoz.",
+    "translation": "К барокко.",
+    "writtenAliases": [
+      "barokk",
+      "a barokk"
+    ]
+  },
+  {
+    "id": 256,
+    "chapter": 3,
+    "hu": "Mikor nyílt meg a Pesti Magyar Színház?",
+    "ru": "Когда открылся Венгерский театр в Пеште?",
+    "answer": "1837-ben.",
+    "translation": "В 1837 году.",
+    "writtenAliases": [
+      "1837"
+    ]
+  },
+  {
+    "id": 257,
+    "chapter": 3,
+    "hu": "Ki írta az Így írtok ti című művet?",
+    "ru": "Кто написал «Так пишете вы»?",
+    "answer": "Karinthy Frigyes.",
+    "translation": "Фридьеш Каринти."
+  },
+  {
+    "id": 258,
+    "chapter": 3,
+    "hu": "Ki írta az Egy polgár vallomásai című művet?",
+    "ru": "Кто написал «Исповедь буржуа»?",
+    "answer": "Márai Sándor.",
+    "translation": "Шандор Мараи."
+  },
+  {
+    "id": 259,
+    "chapter": 3,
+    "hu": "Ki írta az Örömóda szövegét?",
+    "ru": "Кто написал текст «Оды к радости»?",
+    "answer": "Friedrich Schiller.",
+    "translation": "Фридрих Шиллер.",
+    "writtenAliases": [
+      "Schiller",
+      "Friedrich von Schiller"
+    ]
+  },
+  {
+    "id": 260,
+    "chapter": 4,
+    "hu": "Mi Magyarország legfőbb népképviseleti szerve?",
+    "ru": "Какой орган является высшим представительным органом Венгрии?",
+    "answer": "Az Országgyűlés.",
+    "translation": "Государственное собрание.",
+    "writtenAliases": [
+      "országgyűlés",
+      "parlament",
+      "a parlament"
+    ]
+  },
+  {
+    "id": 261,
+    "chapter": 4,
+    "hu": "Ki oszlathatja fel az Országgyűlést az Alaptörvényben meghatározott esetekben?",
+    "ru": "Кто может распустить парламент в предусмотренных Основным законом случаях?",
+    "answer": "A köztársasági elnök.",
+    "translation": "Президент республики.",
+    "writtenAliases": [
+      "köztársasági elnök",
+      "az államfő"
+    ]
+  },
+  {
+    "id": 262,
+    "chapter": 5,
+    "hu": "Melyik generációhoz tartozik a sztrájkhoz való jog?",
+    "ru": "К какому поколению относится право на забастовку?",
+    "answer": "A másodikhoz.",
+    "translation": "Ко второму.",
+    "writtenAliases": [
+      "második",
+      "második generáció",
+      "2"
+    ]
+  },
+  {
+    "id": 263,
+    "chapter": 5,
+    "hu": "Melyik generációhoz sorolja a segédanyag a betegjogokat?",
+    "ru": "К какому поколению пособие относит права пациентов?",
+    "answer": "A harmadikhoz.",
+    "translation": "К третьему.",
+    "writtenAliases": [
+      "harmadik",
+      "harmadik generáció",
+      "3"
+    ]
+  },
+  {
+    "id": 264,
+    "chapter": 6,
+    "hu": "Nevezzen meg két tavat a Balatonon kívül!",
+    "ru": "Назовите два озера, кроме Балатона.",
+    "answer": "Fertő tó és Velencei-tó.",
+    "translation": "Фертё и Веленце."
+  },
+  {
+    "id": 265,
+    "chapter": 6,
+    "hu": "Nevezzen meg két folyót a Dunán és a Tiszán kívül!",
+    "ru": "Назовите две реки, кроме Дуная и Тисы.",
+    "answer": "Dráva és Rába.",
+    "translation": "Драва и Раба."
+  },
+  {
+    "id": 266,
+    "chapter": 6,
+    "hu": "Hány elismert nemzetiség van Magyarországon?",
+    "ru": "Сколько признанных национальных меньшинств в Венгрии?",
+    "answer": "13.",
+    "translation": "13.",
+    "writtenAliases": [
+      "tizenhárom",
+      "13 nemzetiség"
+    ]
+  },
+  {
+    "id": 267,
+    "chapter": 6,
+    "hu": "Nevezzen meg három budapesti nevezetességet!",
+    "ru": "Назовите три достопримечательности Будапешта.",
+    "answer": "Szent István-bazilika, Halászbástya, Hősök tere.",
+    "translation": "Базилика Святого Иштвана, Рыбацкий бастион, площадь Героев."
+  },
+  {
+    "id": 268,
+    "chapter": 6,
+    "hu": "Nevezzen meg két magyar ételkülönlegességet!",
+    "ru": "Назовите два венгерских кулинарных деликатеса.",
+    "answer": "Dobostorta és bajai halászlé.",
+    "translation": "Торт «Добош» и рыбный суп по-байски."
+  },
+  {
+    "id": 269,
+    "chapter": 6,
+    "hu": "Melyik város híres a hagymájáról?",
+    "ru": "Какой город славится луком?",
+    "answer": "Makó.",
+    "translation": "Мако."
+  },
+  {
+    "id": 270,
+    "chapter": 6,
+    "hu": "Nevezzen meg három magyar pásztorkutyafajtát!",
+    "ru": "Назовите три венгерские пастушьи породы собак.",
+    "answer": "Puli, komondor, kuvasz.",
+    "translation": "Пули, комондор, кувас."
+  },
+  {
+    "id": 271,
+    "chapter": 6,
+    "hu": "Nevezzen meg három magyar szentet!",
+    "ru": "Назовите трёх венгерских святых.",
+    "answer": "Szent István, Szent László, Szent Imre.",
+    "translation": "Святые Иштван, Ласло, Имре."
+  },
+  {
+    "id": 272,
+    "chapter": 6,
+    "hu": "Nevezzen meg három fontos uniós intézményt!",
+    "ru": "Назовите три важных института ЕС.",
+    "answer": "Európai Bizottság, Európai Parlament, Európai Tanács.",
+    "translation": "Европейская комиссия, Европейский парламент, Европейский совет."
+  },
+  {
+    "id": 273,
+    "chapter": 6,
+    "hu": "Melyik várost említi a segédanyag az EU központjaként?",
+    "ru": "Какой город пособие называет центром ЕС?",
+    "answer": "Brüsszelt.",
+    "translation": "Брюссель.",
+    "writtenAliases": [
+      "Brüsszel"
+    ]
   }
 ]
