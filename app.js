@@ -36,6 +36,7 @@ function home() {
     const typed=save.sessions['typed-'+c.slug];
     return Number.isFinite(save.best[c.slug]) || (typed?.at===6 && typed.ids?.length===6);
   }).length;
+  app.insertAdjacentHTML('beforeend','<section class="pane"><h2>Свой тест · Saját teszt</h2><p>Выберите темы и уроки, количество вопросов и формат. Тренируйтесь письменно или с выбором ответа.</p>'+link('#/custom','Создать свой тест →','button primary')+'</section>');
   app.insertAdjacentHTML('beforeend','<div class="section-head"><h2>Темы курса</h2><span class="muted">Темы с завершённым тестом: '+total+' из 6</span></div><div class="grid">'+course.chapters.map(c=>link(base(c)+'read','<span class="num">0'+c.id+'</span><span><strong>'+hu(c.hu)+'</strong><small>'+escape(c.ru)+'</small></span><span class="next" aria-hidden="true">›</span>','topic')).join('')+'</div><section class="pane final-panel"><h2>Итоговый тест</h2><p>12 вопросов на венгерском: по два из каждой темы.</p>'+link('#/final','Тест с выбором ответа →','button')+formats(null)+link('#/all','Все '+cards.length+' вопросов →','button primary')+'</section>');
 }
 function topic(c,tab) {
@@ -136,11 +137,99 @@ function allQuestions(){
   get('all-reset').onclick=()=>{if(window.confirm('Удалить все введённые ответы?')){save.allAnswers={};persist();allQuestions();}};
 }
 
+
+/* Learner-selected topic/lesson practice. The chapter-wide option retains the full bank. */
+const customUnitIds = {"1":[[1,2,3,4,5,6,109],[7,8,131],[30,31,32,33,34,97,108],[9,17,18,19,139],[130,140]],"2":[[10,11,12,13,14,89,115],[15,20,27,28,141,142,143,144,145,146,147,148],[29,112,133,149,151,152,153,154,156],[21,22,23,24,113],[110,114,161,165],[25,26,111,168,169,170],[132]],"3":[[40,41,42,43,44,116],[35,37,88,118],[39,171,172],[38,45,96,98,117,134],[35,88],[40,116,118,37]],"4":[[46,47,48,107,174],[49,50,51,119,120,173],[52,92,94,95,121,175],[53,54,55,56,57,103,122]],"5":[[59,67,101,104,125],[60,61,62,63,106,126,177],[64,65,66,90,102,123,124,176],[64,66,90,126]],"6":[[68,69,70,71,72,73,74,129,179,182],[75,76,86,87,127,180],[81,82,83,85,128],[77,78,79,80,93],[72,129],[78,93]]};
+function customQuiz(){
+  const norm=s=>String(s??'').normalize('NFC').toLocaleLowerCase('hu').replace(/[.,!?;:()„”"]/g,' ').replace(/[‐‑–—-]/g,' ').trim().replace(/\s+/g,' ');
+  const choiceOK=q=>Array.isArray(q.wrong)&&q.wrong.length===2&&new Set([q.answer,...q.wrong].map(norm)).size===3;
+  const byId=new Map(cards.map(q=>[q.id,q]));
+  const keys=course.chapters.flatMap(ch=>[String(ch.id),...ch.units.map((_,i)=>ch.id+'-'+i)]);
+  const config=save.customConfig&&typeof save.customConfig==='object'?save.customConfig:{};
+  let selected=new Set(Array.isArray(config.selected)?config.selected.filter(x=>keys.includes(x)):course.chapters.map(ch=>String(ch.id)));
+  let mode=['choice','written','mixed'].includes(config.mode)?config.mode:'mixed';
+  let count=['5','10','12','20','30','all'].includes(config.count)?config.count:'12';
+  let hints=config.hints===true;
+  let state=save.customTest;
+  const remember=()=>{save.customConfig={selected:[...selected],mode,count,hints};save.customTest=state;persist();};
+  const pool=()=>cards.filter(q=>{
+    const whole=selected.has(String(q.chapter));
+    const units=(customUnitIds[q.chapter]||[]).some((ids,i)=>selected.has(q.chapter+'-'+i)&&ids.includes(q.id));
+    return (whole||units)&&(mode!=='choice'||choiceOK(q));
+  });
+  const valid=s=>s&&Array.isArray(s.items)&&s.items.length>0&&s.items.length<=cards.length&&new Set(s.items.map(x=>x.id)).size===s.items.length&&s.items.every(x=>byId.has(x.id)&&['choice','written'].includes(x.kind)&&(x.kind==='written'||(choiceOK(byId.get(x.id))&&Array.isArray(x.order)&&x.order.slice().sort().join(',')==='0,1,2')))&&Array.isArray(s.answers)&&s.answers.length===s.items.length&&s.answers.every(x=>typeof x==='string')&&Array.isArray(s.self)&&typeof s.done==='boolean';
+  if(!valid(state))state=null;
+  function balanced(list,n){
+    const groups=course.chapters.map(ch=>shuffled(list.filter(q=>q.chapter===ch.id)));
+    const out=[];while(out.length<n&&groups.some(g=>g.length)){for(const group of shuffled(groups)){if(group.length&&out.length<n)out.push(group.pop());}}
+    return shuffled(out);
+  }
+  function begin(list=null, retry=false){
+    const p=pool(),n=count==='all'?p.length:Math.min(Number(count),p.length);
+    if(!list&&!n)return;
+    const qs=list?shuffled(list.map(x=>byId.get(x.id))):balanced(p,n);
+    if(!retry&&mode==='mixed'&&qs.length>1&&!qs.some(choiceOK)){
+      const substitute=p.find(q=>choiceOK(q)&&!qs.includes(q));if(substitute)qs[0]=substitute;
+    }
+    const items=qs.map(q=>({id:q.id,kind:retry?list.find(x=>x.id===q.id).kind:mode==='choice'?'choice':'written',order:shuffled([0,1,2])}));
+    if(!retry&&mode==='mixed'){
+      const eligible=shuffled(items.filter(x=>choiceOK(byId.get(x.id))));
+      eligible.slice(0,Math.min(eligible.length,Math.floor(items.length/2))).forEach(x=>x.kind='choice');
+    }
+    state={items,answers:items.map(()=>''),self:[],done:false,hints:retry?state.hints:hints};
+    remember();draw();
+  }
+  function setup(){
+    layout(back()+'<section class="pane"><p class="eyebrow">Magyar kulturális ismeretek</p><h1>Свой тест · Saját teszt</h1><p>Выберите одну или несколько тем или отдельные уроки. Вопросы будут на венгерском языке.</p><div class="actions">'+button('custom-all','Все темы')+button('custom-none','Снять выбор')+'</div><div id="custom-topics">'+course.chapters.map(ch=>'<section class="passage"><label><input type="checkbox" data-topic="'+ch.id+'" '+(selected.has(String(ch.id))?'checked':'')+'> <strong>'+hu(ch.hu)+'</strong> · '+escape(ch.ru)+'</label><details '+(ch.units.some((_,i)=>selected.has(ch.id+'-'+i))?'open':'')+'><summary>Отдельные уроки</summary>'+ch.units.map((u,i)=>'<label style="display:block;margin:.5rem 0;padding-left:.7rem"><input type="checkbox" data-unit="'+ch.id+'-'+i+'" '+(selected.has(ch.id+'-'+i)?'checked':'')+'> '+hu(u.hu)+' · '+escape(u.ru)+'</label>').join('')+'</details></section>').join('')+'</div><fieldset><legend>Формат теста</legend>'+[['mixed','Смешанный: выбор и письменные ответы'],['written','Письменный: введите ответ сами'],['choice','Выбор ответа']].map(([v,t])=>'<label style="display:block;margin:.5rem 0"><input type="radio" name="custom-mode" value="'+v+'" '+(mode===v?'checked':'')+'> '+t+'</label>').join('')+'</fieldset><p><label>Количество вопросов: <select id="custom-count">'+['5','10','12','20','30','all'].map(v=>'<option value="'+v+'" '+(count===v?'selected':'')+'>'+(v==='all'?'Все доступные':v)+'</option>').join('')+'</select></label></p><label><input type="checkbox" id="custom-hints" '+(hints?'checked':'')+'> Разрешить перевод вопросов (режим обучения)</label><p id="custom-count-info" role="status"></p><div class="actions">'+button('custom-start','Начать тест →','primary')+(state?button('custom-resume',state.done?'Последний результат':'Продолжить сохранённый тест'):'')+'</div><small>В отдельных уроках используются только связанные вопросы из банка; выбор всей темы включает все её вопросы.</small></section>');
+    function refresh(){
+      const p=pool(),n=count==='all'?p.length:Math.min(Number(count),p.length);
+      get('custom-count-info').textContent='Доступно: '+p.length+' вопросов. В тесте: '+n+'.'+(mode==='mixed'&&p.filter(choiceOK).length===0?' Для этого выбора доступны только письменные вопросы.':'');
+      get('custom-start').disabled=!n;remember();
+    }
+    get('custom-all').onclick=()=>{selected=new Set(course.chapters.map(ch=>String(ch.id)));setup();};
+    get('custom-none').onclick=()=>{selected.clear();setup();};
+    app.querySelectorAll('[data-topic]').forEach(x=>x.onchange=()=>{const id=x.dataset.topic;if(x.checked){selected.add(id);for(const k of [...selected])if(k.startsWith(id+'-'))selected.delete(k);}else selected.delete(id);setup();});
+    app.querySelectorAll('[data-unit]').forEach(x=>x.onchange=()=>{const k=x.dataset.unit,id=k.split('-')[0];if(x.checked){selected.delete(id);selected.add(k);}else selected.delete(k);setup();});
+    app.querySelectorAll('[name="custom-mode"]').forEach(x=>x.onchange=()=>{mode=x.value;refresh();});
+    get('custom-count').onchange=e=>{count=e.target.value;refresh();};
+    get('custom-hints').onchange=e=>{hints=e.target.checked;refresh();};
+    get('custom-start').onclick=()=>{if(state&&!state.done&&state.answers.some(x=>x.trim())&&!confirm('Начать новый тест вместо сохранённого?'))return;begin();};
+    if(state)get('custom-resume').onclick=draw;
+    refresh();
+  }
+  function recognized(i){
+    const item=state.items[i],q=byId.get(item.id),val=state.answers[i];
+    return !!val.trim()&&(item.kind==='choice'?val==='0':[q.answer,...(q.writtenAliases||[])].some(a=>norm(a)===norm(val)));
+  }
+  function passed(i){return recognized(i)||(state.items[i].kind==='written'&&state.answers[i].trim()&&state.self.includes(i));}
+  function draw(){
+    if(!state){setup();return;}
+    if(state.done){review();return;}
+    layout(back()+'<section class="pane"><h1>Тренировочный тест</h1><p id="custom-progress" role="status"></p><progress id="custom-bar" max="'+state.items.length+'" value="0"></progress><p>В письменных заданиях отвечайте по-венгерски. Правильные ответы появятся после сдачи.</p><details><summary>Венгерские буквы</summary><p>Нажмите на букву после выбора поля ответа.</p><div class="actions">'+[...'áéíóöőúüű'].map(ch=>'<button type="button" data-accent="'+ch+'">'+ch+'</button>').join('')+'</div></details><form id="custom-form">'+state.items.map((item,i)=>{const q=byId.get(item.id);return '<section class="passage"><h3>'+hu((i+1)+'. '+q.hu)+'</h3>'+(state.hints?'<details><summary>Перевод вопроса</summary><p>'+escape(q.ru)+'</p></details>':'')+(item.kind==='choice'?'<fieldset><legend>Выберите ответ</legend>'+item.order.map(k=>'<label style="display:block;padding:.4rem"><input type="radio" name="q'+i+'" data-i="'+i+'" value="'+k+'" '+(state.answers[i]===String(k)?'checked':'')+'> '+hu([q.answer,...q.wrong][k])+'</label>').join('')+'</fieldset>':'<label for="custom-answer-'+i+'">Ваш ответ:</label><textarea id="custom-answer-'+i+'" data-i="'+i+'" lang="hu" rows="2" maxlength="1000" spellcheck="false" placeholder="Írd ide a válaszodat!">'+escape(state.answers[i])+'</textarea>')+'</section>';}).join('')+'<div class="actions"><button type="submit" class="primary">Сдать и проверить тест</button>'+button('custom-config','Изменить темы')+'</div></form></section>');
+    let target=null;
+    const progress=()=>{const n=state.answers.filter(x=>x.trim()).length;get('custom-progress').textContent='Заполнено: '+n+' / '+state.items.length;get('custom-bar').value=n;};
+    app.querySelectorAll('textarea[data-i],input[data-i]').forEach(x=>{x.oninput=()=>{state.answers[Number(x.dataset.i)]=x.value;remember();progress();};if(x.tagName==='TEXTAREA')x.onfocus=()=>target=x;});
+    app.querySelectorAll('[data-accent]').forEach(x=>x.onclick=()=>{if(!target)return;const start=target.selectionStart,end=target.selectionEnd;if(target.value.length-(end-start)>=1000)return;target.setRangeText(x.dataset.accent,start,end,'end');target.focus();target.oninput();});
+    get('custom-form').onsubmit=e=>{e.preventDefault();if(state.answers.some(x=>!x.trim())&&!confirm('Некоторые вопросы без ответа. Сдать тест?'))return;state.done=true;remember();review();window.scrollTo(0,0);};
+    get('custom-config').onclick=setup;progress();window.scrollTo(0,0);
+  }
+  function review(){
+    const automatic=state.items.filter((_,i)=>recognized(i)).length,self=state.items.filter((_,i)=>!recognized(i)&&passed(i)).length;
+    const errors=state.items.filter((_,i)=>!passed(i));
+    layout(back()+'<section class="pane"><h1>Результат: '+(automatic+self)+' / '+state.items.length+' · '+Math.round((automatic+self)*100/state.items.length)+'%</h1><p>Автоматически: '+automatic+'; по вашей самопроверке: '+self+'. Это тренировочный результат, не официальная оценка экзамена.</p><h2>По темам</h2>'+course.chapters.map(ch=>{const inds=state.items.map((x,i)=>byId.get(x.id).chapter===ch.id?i:-1).filter(i=>i>=0);return inds.length?'<p>'+hu(ch.hu)+': '+inds.filter(passed).length+' / '+inds.length+' · '+link(base(ch)+'read','Повторить уроки')+'</p>':'';}).join('')+'<div class="actions">'+button('custom-retry','Повторить незачтённые ('+errors.length+')','primary')+button('custom-config','Новый тест')+'</div><h2>Разбор ответов</h2>'+state.items.map((item,i)=>{const q=byId.get(item.id),val=state.answers[i],ok=recognized(i),checked=passed(i);return '<section class="passage"><h3>'+hu((i+1)+'. '+q.hu)+'</h3><p>'+escape(q.ru)+'</p><p><strong>'+(ok?'✓ Совпало с ответом':checked?'✓ Самопроверка':!val.trim()?'Нет ответа':item.kind==='choice'?'✗ Неверно':'Сравните по смыслу')+'</strong></p><p>Ваш ответ: '+hu(item.kind==='choice'&&val!==''?[q.answer,...q.wrong][Number(val)]??'':val)+'</p><p>Образец: <strong>'+hu(q.answer)+'</strong><br>'+escape(q.translation)+'</p>'+(!ok&&item.kind==='written'&&val.trim()?'<label><input type="checkbox" data-self="'+i+'" '+(checked?'checked':'')+'> Мой вариант верен по смыслу</label>':'')+'</section>';}).join('')+'</section>');
+    get('custom-retry').disabled=!errors.length;get('custom-retry').onclick=()=>begin(errors,true);
+    get('custom-config').onclick=()=>{setup();window.scrollTo(0,0);};
+    app.querySelectorAll('[data-self]').forEach(x=>x.onchange=()=>{const i=Number(x.dataset.self);state.self=state.self.filter(v=>v!==i);if(x.checked)state.self.push(i);remember();const y=window.scrollY;review();window.scrollTo(0,y);});
+  }
+  setup();
+}
+
 function render(){
   const [,route,slug,tab]=location.hash.replace(/^#/,'').split('/');
   const c=course.chapters.find(x=>x.slug===slug);
   if(route==='tema'&&c)topic(c,Object.hasOwn(tabs,tab)?tab:'read');
   else if(route==='final'){layout('');if(slug==='written'||slug==='paper')written(null,slug==='paper');else quiz(null);}
+  else if(route==='custom')customQuiz();
   else if(route==='all')allQuestions();
   else if(route==='sources')sources();
   else home();
