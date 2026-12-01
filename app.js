@@ -44,7 +44,7 @@ function topic(c,tab) {
   layout(back()+'<p class="eyebrow">Тема '+c.id+' из 6</p><h1 class="page-title">'+hu(c.hu)+'</h1><p>'+escape(c.ru)+'</p><nav class="tabs" aria-label="Разделы темы">'+Object.entries(tabs).map(([k,title])=>'<a '+(k===tab?'aria-current="page" ':'')+'href="'+base(c)+k+'">'+title+'</a>').join('')+'</nav><div id="panel"></div>');
   const panel=get('panel');
   if(tab==='read') {
-    panel.innerHTML='<div class="switches"><label><input id="ru" type="checkbox" '+(save.ru!==false?'checked':'')+'> Перевод на русский</label></div>'+c.units.map(u=>'<article class="pane"><h3>'+hu(u.hu)+'</h3><p class="ru translate">'+escape(u.ru)+'</p>'+u.lines.map(l=>'<div class="passage"><p class="hu">'+hu(l.hu)+'</p><p class="ru translate">'+escape(l.ru)+'</p></div>').join('')+link(PDF+'#page='+u.page,'Пособие, с. '+u.page,'minor')+'</article>').join('')+'<div class="actions">'+link(base(c)+'words','Повторить слова','button')+link(base(c)+'test','Проверить себя →','button primary')+'</div>';
+    panel.innerHTML='<div class="switches"><label><input id="ru" type="checkbox" '+(save.ru!==false?'checked':'')+'> Перевод на русский</label></div>'+c.units.map(u=>'<article class="pane"><h3>'+hu(u.hu)+'</h3><p class="ru translate">'+escape(u.ru)+'</p>'+u.lines.map(l=>'<div class="passage"><p class="hu">'+hu(l.hu)+'</p><p class="ru translate">'+escape(l.ru)+'</p></div>').join('')+'</article>').join('')+'<div class="actions">'+link(base(c)+'words','Повторить слова','button')+link(base(c)+'test','Проверить себя →','button primary')+'</div>';
     const apply=()=>{panel.querySelectorAll('.translate').forEach(x=>x.hidden=!get('ru').checked);};
     for(const key of ['ru']) get(key).onchange=()=>{save[key]=get(key).checked;persist();apply();};
     apply();
