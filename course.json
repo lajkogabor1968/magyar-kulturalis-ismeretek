@@ -16,18 +16,38 @@
           "lines": [
             {
               "level": "A1",
-              "hu": "A zászlón három szín van. Felül piros, középen fehér, alul zöld.",
-              "ru": "На флаге три цвета. Сверху красный, посередине белый, снизу зелёный."
+              "hu": "A zászlón három szín van.",
+              "ru": "На флаге три цвета."
+            },
+            {
+              "level": "A1",
+              "hu": "Felül piros, középen fehér, alul zöld.",
+              "ru": "Сверху красный, посередине белый, снизу зелёный."
             },
             {
               "level": "A2",
-              "hu": "A piros az erőt, a fehér a hűséget, a zöld a reményt jelképezi. A zászló másik neve lobogó.",
-              "ru": "Красный означает силу, белый — верность, зелёный — надежду. Другое венгерское название флага — lobogó."
+              "hu": "A piros az erőt, a fehér a hűséget, a zöld a reményt jelképezi.",
+              "ru": "Красный означает силу, белый — верность, зелёный — надежду."
             },
             {
               "level": "A2",
-              "hu": "A címer tetején a Szent Korona van. Ha a képet nézed, balra vörös és ezüst sávokat látsz. Jobbra zöld hármas halom, aranykorona és ezüst kettős kereszt van.",
-              "ru": "Наверху герба — Святая корона. Слева от зрителя — красные и серебряные полосы. Справа — три зелёных холма, золотая корона и серебряный двойной крест."
+              "hu": "A zászló másik neve lobogó.",
+              "ru": "Другое венгерское название флага — lobogó."
+            },
+            {
+              "level": "A2",
+              "hu": "A címer tetején a Szent Korona van.",
+              "ru": "Наверху герба — Святая корона."
+            },
+            {
+              "level": "A2",
+              "hu": "Ha a képet nézed, balra vörös és ezüst sávokat látsz.",
+              "ru": "Слева от зрителя — красные и серебряные полосы."
+            },
+            {
+              "level": "A2",
+              "hu": "Jobbra zöld hármas halom, aranykorona és ezüst kettős kereszt van.",
+              "ru": "Справа — три зелёных холма, золотая корона и серебряный двойной крест."
             }
           ]
         },
@@ -43,8 +63,18 @@
             },
             {
               "level": "A2",
-              "hu": "A koronázási jelvények közé tartozik a korona, a jogar, az országalma, a kard és a palást. Régi koronázóváros például Székesfehérvár, Esztergom, Buda, Sopron és Pozsony. Pozsony ma Bratislava, Szlovákia fővárosa.",
-              "ru": "К коронационным регалиям относятся корона, скипетр, держава, меч и мантия. Среди городов коронации — Секешфехервар, Эстергом, Буда, Шопрон и Пожонь. Пожонь — нынешняя Братислава, столица Словакии."
+              "hu": "A koronázási jelvények közé tartozik a korona, a jogar, az országalma, a kard és a palást.",
+              "ru": "К коронационным регалиям относятся корона, скипетр, держава, меч и мантия."
+            },
+            {
+              "level": "A2",
+              "hu": "Régi koronázóváros például Székesfehérvár, Esztergom, Buda, Sopron és Pozsony.",
+              "ru": "Среди городов коронации — Секешфехервар, Эстергом, Буда, Шопрон и Пожонь."
+            },
+            {
+              "level": "A2",
+              "hu": "Pozsony ma Bratislava, Szlovákia fővárosa.",
+              "ru": "Пожонь — нынешняя Братислава, столица Словакии."
             }
           ]
         },
@@ -55,13 +85,33 @@
           "lines": [
             {
               "level": "A1",
-              "hu": "A Himnusz szövegét Kölcsey Ferenc írta 1823-ban. A zenét Erkel Ferenc szerezte.",
-              "ru": "Текст гимна Венгрии написал Ференц Кёльчеи в 1823 году. Музыку сочинил Ференц Эркель."
+              "hu": "A Himnusz szövegét Kölcsey Ferenc írta 1823-ban.",
+              "ru": "Текст гимна Венгрии написал Ференц Кёльчеи в 1823 году."
+            },
+            {
+              "level": "A1",
+              "hu": "A zenét Erkel Ferenc szerezte.",
+              "ru": "Музыку сочинил Ференц Эркель."
             },
             {
               "level": "A2",
-              "hu": "A Szózat egy másik híres vers. Vörösmarty Mihály írta 1836-ban. Egressy Béni zenésítette meg. Ünnepeken gyakran mindkét művet éneklik.",
-              "ru": "«Воззвание» — другое известное стихотворение. Его написал Михай Вёрёшмарти в 1836 году, а музыку сочинил Бени Эгрешши. В праздники часто исполняют оба произведения."
+              "hu": "A Szózat egy másik híres vers.",
+              "ru": "«Воззвание» — другое известное стихотворение."
+            },
+            {
+              "level": "A2",
+              "hu": "Vörösmarty Mihály írta 1836-ban.",
+              "ru": "Его написал Михай Вёрёшмарти в 1836 году."
+            },
+            {
+              "level": "A2",
+              "hu": "Egressy Béni zenésítette meg.",
+              "ru": "Музыку к нему сочинил Бени Эгрешши."
+            },
+            {
+              "level": "A2",
+              "hu": "Ünnepeken gyakran mindkét művet éneklik.",
+              "ru": "В праздники часто исполняют оба произведения."
             }
           ]
         },
@@ -72,13 +122,28 @@
           "lines": [
             {
               "level": "A1",
-              "hu": "Március 15-én az 1848-as forradalomra emlékezünk. Augusztus 20-án Szent Istvánt és az államalapítást ünnepeljük. Október 23-án az 1956-os forradalomra emlékezünk.",
-              "ru": "15 марта вспоминают революцию 1848 года. 20 августа отмечают день Святого Иштвана и основание государства. 23 октября вспоминают революцию 1956 года."
+              "hu": "Március 15-én az 1848-as forradalomra emlékezünk.",
+              "ru": "15 марта вспоминают революцию 1848 года."
+            },
+            {
+              "level": "A1",
+              "hu": "Augusztus 20-án Szent Istvánt és az államalapítást ünnepeljük.",
+              "ru": "20 августа отмечают день Святого Иштвана и основание государства."
+            },
+            {
+              "level": "A1",
+              "hu": "Október 23-án az 1956-os forradalomra emlékezünk.",
+              "ru": "23 октября вспоминают революцию 1956 года."
             },
             {
               "level": "A2",
-              "hu": "Nemzeti ünnepeken az Országház előtt ünnepélyesen felvonják a magyar zászlót. Március 15-én sokan piros-fehér-zöld kokárdát viselnek.",
-              "ru": "В национальные праздники перед парламентом торжественно поднимают флаг. 15 марта многие носят красно-бело-зелёную кокарду."
+              "hu": "Nemzeti ünnepeken az Országház előtt ünnepélyesen felvonják a magyar zászlót.",
+              "ru": "В национальные праздники перед парламентом торжественно поднимают флаг."
+            },
+            {
+              "level": "A2",
+              "hu": "Március 15-én sokan piros-fehér-zöld kokárdát viselnek.",
+              "ru": "15 марта многие носят красно-бело-зелёную кокарду."
             }
           ]
         },
@@ -90,12 +155,27 @@
             {
               "level": "A1",
               "hu": "A Himnusz első sora: „Isten, áldd meg a magyart”.",
-              "ru": "Первая строка гимна означает: «Боже, благослови венгра». Слово áldd — просьба благословить."
+              "ru": "Первая строка гимна означает: «Боже, благослови венгра»."
+            },
+            {
+              "level": "A1",
+              "hu": "Az áldd szóval áldást kérünk.",
+              "ru": "Слово áldd — просьба благословить."
             },
             {
               "level": "A2",
-              "hu": "A Szózat kezdete: „Hazádnak rendületlenül légy híve, ó magyar”. A hazád azt jelenti: a te hazád. A rendületlenül jelentése: kitartóan, hűségesen.",
-              "ru": "Смысл начала «Воззвания»: «Будь непоколебимо верен своей родине, венгр». Hazád — «твоя родина», rendületlenül — «непоколебимо»."
+              "hu": "A Szózat kezdete: „Hazádnak rendületlenül légy híve, ó magyar”.",
+              "ru": "Смысл начала «Воззвания»: «Будь непоколебимо верен своей родине, венгр»."
+            },
+            {
+              "level": "A2",
+              "hu": "A hazád azt jelenti: a te hazád.",
+              "ru": "Hazád означает «твоя родина»."
+            },
+            {
+              "level": "A2",
+              "hu": "A rendületlenül jelentése: kitartóan, hűségesen.",
+              "ru": "Rendületlenül означает «непоколебимо», «преданно»."
             }
           ]
         }
@@ -173,13 +253,38 @@
           "lines": [
             {
               "level": "A1",
-              "hu": "895–896-ban a magyar törzsek megérkeztek a Kárpát-medencébe. Vezetőjük Árpád volt. Ezt az eseményt honfoglalásnak nevezzük.",
-              "ru": "В 895–896 годах венгерские племена пришли в Карпатский бассейн. Их предводителем был Арпад. Это событие называют обретением родины."
+              "hu": "895–896-ban a magyar törzsek megérkeztek a Kárpát-medencébe.",
+              "ru": "В 895–896 годах венгерские племена пришли в Карпатский бассейн."
+            },
+            {
+              "level": "A1",
+              "hu": "Vezetőjük Árpád volt.",
+              "ru": "Их предводителем был Арпад."
+            },
+            {
+              "level": "A1",
+              "hu": "Ezt az eseményt honfoglalásnak nevezzük.",
+              "ru": "Это событие называют обретением родины."
             },
             {
               "level": "A2",
-              "hu": "Szent István volt az első keresztény magyar király. A vizsgaanyag a koronázás napjaként 1001. január 1-jét adja meg. István vármegyéket szervezett és tíz egyházmegyét alapított. Az ország a nyugati kereszténységhez csatlakozott.",
-              "ru": "Святой Иштван был первым христианским королём Венгрии. В экзаменационном пособии датой коронации указано 1 января 1001 года. Он организовал комитаты и основал десять епархий. Страна приняла западное христианство."
+              "hu": "Szent István volt az első keresztény magyar király.",
+              "ru": "Святой Иштван был первым христианским королём Венгрии."
+            },
+            {
+              "level": "A2",
+              "hu": "A vizsgaanyag a koronázás napjaként 1001. január 1-jét adja meg.",
+              "ru": "В экзаменационном пособии датой коронации указано 1 января 1001 года."
+            },
+            {
+              "level": "A2",
+              "hu": "István vármegyéket szervezett és tíz egyházmegyét alapított.",
+              "ru": "Он организовал комитаты и основал десять епархий."
+            },
+            {
+              "level": "A2",
+              "hu": "Az ország a nyugati kereszténységhez csatlakozott.",
+              "ru": "Страна приняла западное христианство."
             }
           ]
         },
@@ -190,13 +295,38 @@
           "lines": [
             {
               "level": "A1",
-              "hu": "István után Szent László és Könyves Kálmán is fontos király volt. II. András 1222-ben kiadta az Aranybullát.",
-              "ru": "После Иштвана важными правителями были Святой Ласло и Кальман Книжник. В 1222 году Андраш II издал Золотую буллу."
+              "hu": "István után Szent László és Könyves Kálmán is fontos király volt.",
+              "ru": "После Иштвана важными правителями были Святой Ласло и Кальман Книжник."
+            },
+            {
+              "level": "A1",
+              "hu": "II. András 1222-ben kiadta az Aranybullát.",
+              "ru": "В 1222 году Андраш II издал Золотую буллу."
             },
             {
               "level": "A2",
-              "hu": "1241–1242-ben a tatárjárás sok falut elpusztított. IV. Béla újjáépítette az országot. Az Árpád-ház férfiága 1301-ben kihalt. Hunyadi János 1456-ban Nándorfehérvárnál győzött. Fia, Mátyás király idején virágzott a reneszánsz.",
-              "ru": "В 1241–1242 годах монгольское нашествие разорило многие селения. Бела IV восстанавливал страну. В 1301 году пресеклась мужская линия Арпадов. В 1456 году Янош Хуньяди одержал победу у Белграда. При его сыне, короле Матьяше, расцвела культура Возрождения."
+              "hu": "1241–1242-ben a tatárjárás sok falut elpusztított.",
+              "ru": "В 1241–1242 годах монгольское нашествие разорило многие селения."
+            },
+            {
+              "level": "A2",
+              "hu": "IV. Béla újjáépítette az országot.",
+              "ru": "Бела IV восстанавливал страну."
+            },
+            {
+              "level": "A2",
+              "hu": "Az Árpád-ház férfiága 1301-ben kihalt.",
+              "ru": "В 1301 году пресеклась мужская линия Арпадов."
+            },
+            {
+              "level": "A2",
+              "hu": "Hunyadi János 1456-ban Nándorfehérvárnál győzött.",
+              "ru": "В 1456 году Янош Хуньяди одержал победу у Белграда."
+            },
+            {
+              "level": "A2",
+              "hu": "Fia, Mátyás király idején virágzott a reneszánsz.",
+              "ru": "При его сыне, короле Матьяше, расцвела культура Возрождения."
             }
           ]
         },
@@ -207,13 +337,38 @@
           "lines": [
             {
               "level": "A1",
-              "hu": "1526-ban a magyar sereg vereséget szenvedett Mohácsnál. 1541-ben a törökök elfoglalták Budát. 1686-ban Buda felszabadult a török uralom alól.",
-              "ru": "В 1526 году венгерская армия потерпела поражение при Мохаче. В 1541 году османы заняли Буду. В 1686 году Буду освободили от османского владычества."
+              "hu": "1526-ban a magyar sereg vereséget szenvedett Mohácsnál.",
+              "ru": "В 1526 году венгерская армия потерпела поражение при Мохаче."
+            },
+            {
+              "level": "A1",
+              "hu": "1541-ben a törökök elfoglalták Budát.",
+              "ru": "В 1541 году османы заняли Буду."
+            },
+            {
+              "level": "A1",
+              "hu": "1686-ban Buda felszabadult a török uralom alól.",
+              "ru": "В 1686 году Буду освободили от османского владычества."
             },
             {
               "level": "A2",
-              "hu": "1552-ben Eger védői megvédték a várat. Később a Habsburgok uralkodtak. II. Rákóczi Ferenc 1703 és 1711 között szabadságharcot vezetett. A reformkorban (1825–1848) Széchenyi István támogatta az Akadémiát és a Lánchíd építését.",
-              "ru": "В 1552 году защитники Эгера отстояли крепость. Позже правили Габсбурги. В 1703–1711 годах Ференц II Ракоци возглавлял освободительную борьбу. В эпоху реформ (1825–1848) Иштван Сечени поддержал создание Академии и строительство Цепного моста."
+              "hu": "1552-ben Eger védői megvédték a várat.",
+              "ru": "В 1552 году защитники Эгера отстояли крепость."
+            },
+            {
+              "level": "A2",
+              "hu": "Később a Habsburgok uralkodtak.",
+              "ru": "Позже правили Габсбурги."
+            },
+            {
+              "level": "A2",
+              "hu": "II. Rákóczi Ferenc 1703 és 1711 között szabadságharcot vezetett.",
+              "ru": "В 1703–1711 годах Ференц II Ракоци возглавлял освободительную борьбу."
+            },
+            {
+              "level": "A2",
+              "hu": "A reformkorban (1825–1848) Széchenyi István támogatta az Akadémiát és a Lánchíd építését.",
+              "ru": "В эпоху реформ (1825–1848) Иштван Сечени поддержал создание Академии и строительство Цепного моста."
             }
           ]
         },
@@ -224,13 +379,43 @@
           "lines": [
             {
               "level": "A1",
-              "hu": "1848. március 15-én Pesten kitört a forradalom. A márciusi ifjak 12 pontban írták le, mit akarnak. Petőfi Sándor is velük volt. Az első felelős magyar kormányt Batthyány Lajos vezette.",
-              "ru": "15 марта 1848 года в Пеште началась революция. Участники мартовского движения изложили свои требования в 12 пунктах. Среди них был Шандор Петёфи. Первое венгерское правительство, ответственное перед парламентом, возглавил Лайош Баттьяни."
+              "hu": "1848. március 15-én Pesten kitört a forradalom.",
+              "ru": "15 марта 1848 года в Пеште началась революция."
+            },
+            {
+              "level": "A1",
+              "hu": "A márciusi ifjak 12 pontban írták le, mit akarnak.",
+              "ru": "Участники мартовского движения изложили свои требования в 12 пунктах."
+            },
+            {
+              "level": "A1",
+              "hu": "Petőfi Sándor is velük volt.",
+              "ru": "Среди них был Шандор Петёфи."
+            },
+            {
+              "level": "A1",
+              "hu": "Az első felelős magyar kormányt Batthyány Lajos vezette.",
+              "ru": "Первое венгерское правительство, ответственное перед парламентом, возглавил Лайош Баттьяни."
             },
             {
               "level": "A2",
-              "hu": "1849. augusztus 13-án Görgei Artúr Világosnál letette a fegyvert. Október 6-án Aradon tizenhárom honvédtisztet, Pesten Batthyányt végezték ki. Deák Ferenc fontos szerepet játszott az 1867-es kiegyezésben. Létrejött az Osztrák–Magyar Monarchia.",
-              "ru": "13 августа 1849 года Артур Гёргеи сложил оружие у Вилагоша. 6 октября в Араде казнили тринадцать офицеров, в Пеште — Баттьяни. Ференц Деак сыграл важную роль в соглашении 1867 года. Возникла Австро-Венгрия."
+              "hu": "1849. augusztus 13-án Görgei Artúr Világosnál letette a fegyvert.",
+              "ru": "13 августа 1849 года Артур Гёргеи сложил оружие у Вилагоша."
+            },
+            {
+              "level": "A2",
+              "hu": "Október 6-án Aradon tizenhárom honvédtisztet, Pesten Batthyányt végezték ki.",
+              "ru": "6 октября в Араде казнили тринадцать офицеров, в Пеште — Баттьяни."
+            },
+            {
+              "level": "A2",
+              "hu": "Deák Ferenc fontos szerepet játszott az 1867-es kiegyezésben.",
+              "ru": "Ференц Деак сыграл важную роль в соглашении 1867 года."
+            },
+            {
+              "level": "A2",
+              "hu": "Létrejött az Osztrák–Magyar Monarchia.",
+              "ru": "Возникла Австро-Венгрия."
             }
           ]
         },
@@ -241,13 +426,43 @@
           "lines": [
             {
               "level": "A1",
-              "hu": "Az első világháború 1914-től 1918-ig tartott. A trianoni békeszerződést 1920. június 4-én írták alá. Sok magyar az új határokon kívül élt tovább.",
-              "ru": "Первая мировая война продолжалась с 1914 по 1918 год. Трианонский мирный договор подписали 4 июня 1920 года. Многие венгры оказались за пределами новых границ страны."
+              "hu": "Az első világháború 1914-től 1918-ig tartott.",
+              "ru": "Первая мировая война продолжалась с 1914 по 1918 год."
+            },
+            {
+              "level": "A1",
+              "hu": "A trianoni békeszerződést 1920. június 4-én írták alá.",
+              "ru": "Трианонский мирный договор подписали 4 июня 1920 года."
+            },
+            {
+              "level": "A1",
+              "hu": "Sok magyar az új határokon kívül élt tovább.",
+              "ru": "Многие венгры оказались за пределами новых границ страны."
             },
             {
               "level": "A2",
-              "hu": "A második világháború 1939-ben kezdődött és 1945-ben ért véget. Magyarország 1941-ben lépett háborúba a tengelyhatalmak oldalán. 1943-ban a Donnál súlyos veszteség érte a magyar hadsereget. 1944. március 19-én Németország megszállta Magyarországot. A holokausztban több százezer magyarországi zsidót meggyilkoltak.",
-              "ru": "Вторая мировая война началась в 1939 году и закончилась в 1945 году. В 1941 году Венгрия вступила в войну на стороне держав оси. В 1943 году венгерская армия понесла тяжёлые потери на Дону. 19 марта 1944 года Германия оккупировала Венгрию. Во время Холокоста были убиты сотни тысяч венгерских евреев."
+              "hu": "A második világháború 1939-ben kezdődött és 1945-ben ért véget.",
+              "ru": "Вторая мировая война началась в 1939 году и закончилась в 1945 году."
+            },
+            {
+              "level": "A2",
+              "hu": "Magyarország 1941-ben lépett háborúba a tengelyhatalmak oldalán.",
+              "ru": "В 1941 году Венгрия вступила в войну на стороне держав оси."
+            },
+            {
+              "level": "A2",
+              "hu": "1943-ban a Donnál súlyos veszteség érte a magyar hadsereget.",
+              "ru": "В 1943 году венгерская армия понесла тяжёлые потери на Дону."
+            },
+            {
+              "level": "A2",
+              "hu": "1944. március 19-én Németország megszállta Magyarországot.",
+              "ru": "19 марта 1944 года Германия оккупировала Венгрию."
+            },
+            {
+              "level": "A2",
+              "hu": "A holokausztban több százezer magyarországi zsidót meggyilkoltak.",
+              "ru": "Во время Холокоста были убиты сотни тысяч венгерских евреев."
             }
           ]
         },
@@ -258,13 +473,53 @@
           "lines": [
             {
               "level": "A1",
-              "hu": "1956. október 23-án Budapesten diákok tüntettek. Elkezdődött a forradalom. A kormányt Nagy Imre vezette. November 4-én a szovjet hadsereg megtámadta Budapestet.",
-              "ru": "23 октября 1956 года в Будапеште студенты вышли на демонстрацию. Началась революция. Правительство возглавил Имре Надь. 4 ноября советская армия начала наступление на Будапешт."
+              "hu": "1956. október 23-án Budapesten diákok tüntettek.",
+              "ru": "23 октября 1956 года в Будапеште студенты вышли на демонстрацию."
+            },
+            {
+              "level": "A1",
+              "hu": "Elkezdődött a forradalom.",
+              "ru": "Началась революция."
+            },
+            {
+              "level": "A1",
+              "hu": "A kormányt Nagy Imre vezette.",
+              "ru": "Правительство возглавил Имре Надь."
+            },
+            {
+              "level": "A1",
+              "hu": "November 4-én a szovjet hadsereg megtámadta Budapestet.",
+              "ru": "4 ноября советская армия начала наступление на Будапешт."
             },
             {
               "level": "A2",
-              "hu": "A forradalmat leverték. 1989–1990-ben békés rendszerváltás történt. Az egypártrendszer helyét többpártrendszer vette át. 1990-ben szabad országgyűlési választást tartottak. Antall József miniszterelnök, Göncz Árpád köztársasági elnök lett. Az utolsó szovjet katonák 1991-ben távoztak.",
-              "ru": "Революция была подавлена. В 1989–1990 годах произошла мирная смена политического строя. Однопартийную систему сменила многопартийная. В 1990 году прошли свободные парламентские выборы. Йожеф Анталл стал премьер-министром, Арпад Гёнц — президентом. Последние советские военные ушли в 1991 году."
+              "hu": "A forradalmat leverték.",
+              "ru": "Революция была подавлена."
+            },
+            {
+              "level": "A2",
+              "hu": "1989–1990-ben békés rendszerváltás történt.",
+              "ru": "В 1989–1990 годах произошла мирная смена политического строя."
+            },
+            {
+              "level": "A2",
+              "hu": "Az egypártrendszer helyét többpártrendszer vette át.",
+              "ru": "Однопартийную систему сменила многопартийная."
+            },
+            {
+              "level": "A2",
+              "hu": "1990-ben szabad országgyűlési választást tartottak.",
+              "ru": "В 1990 году прошли свободные парламентские выборы."
+            },
+            {
+              "level": "A2",
+              "hu": "Antall József miniszterelnök, Göncz Árpád köztársasági elnök lett.",
+              "ru": "Йожеф Анталл стал премьер-министром, Арпад Гёнц — президентом."
+            },
+            {
+              "level": "A2",
+              "hu": "Az utolsó szovjet katonák 1991-ben távoztak.",
+              "ru": "Последние советские военные ушли в 1991 году."
             }
           ]
         },
@@ -275,13 +530,33 @@
           "lines": [
             {
               "level": "A1",
-              "hu": "1849-ben a Habsburgok az orosz cár hadseregétől is segítséget kaptak. A magyar szabadságharc vereséggel végződött.",
-              "ru": "В 1849 году Габсбурги получили помощь от армии российского императора. Венгерская освободительная борьба закончилась поражением."
+              "hu": "1849-ben a Habsburgok az orosz cár hadseregétől is segítséget kaptak.",
+              "ru": "В 1849 году Габсбурги получили помощь от армии российского императора."
+            },
+            {
+              "level": "A1",
+              "hu": "A magyar szabadságharc vereséggel végződött.",
+              "ru": "Венгерская освободительная борьба закончилась поражением."
             },
             {
               "level": "A2",
-              "hu": "A második világháború nagy részében Horthy Miklós volt a kormányzó. Az 1950-es évek elején Rákosi Mátyás vezette a kommunista diktatúrát. Az 1956-os forradalom leverése után Nagy Imrét 1958-ban kivégezték. 1989-ben ünnepélyesen újratemették.",
-              "ru": "На протяжении большей части Второй мировой войны регентом был Миклош Хорти. В начале 1950-х годов коммунистическую диктатуру возглавлял Матьяш Ракоши. После подавления революции 1956 года Имре Надя казнили в 1958 году. В 1989 году состоялось его торжественное перезахоронение."
+              "hu": "A második világháború nagy részében Horthy Miklós volt a kormányzó.",
+              "ru": "На протяжении большей части Второй мировой войны регентом был Миклош Хорти."
+            },
+            {
+              "level": "A2",
+              "hu": "Az 1950-es évek elején Rákosi Mátyás vezette a kommunista diktatúrát.",
+              "ru": "В начале 1950-х годов коммунистическую диктатуру возглавлял Матьяш Ракоши."
+            },
+            {
+              "level": "A2",
+              "hu": "Az 1956-os forradalom leverése után Nagy Imrét 1958-ban kivégezték.",
+              "ru": "После подавления революции 1956 года Имре Надя казнили в 1958 году."
+            },
+            {
+              "level": "A2",
+              "hu": "1989-ben ünnepélyesen újratemették.",
+              "ru": "В 1989 году состоялось его торжественное перезахоронение."
             }
           ]
         }
@@ -359,13 +634,38 @@
           "lines": [
             {
               "level": "A1",
-              "hu": "Bartók Béla és Kodály Zoltán falvakban népdalokat gyűjtöttek. Liszt Ferenc zeneszerző volt. Ő írta a Magyar rapszódiákat.",
-              "ru": "Бела Барток и Золтан Кодай собирали в деревнях народные песни. Ференц Лист был композитором. Он написал «Венгерские рапсодии»."
+              "hu": "Bartók Béla és Kodály Zoltán falvakban népdalokat gyűjtöttek.",
+              "ru": "Бела Барток и Золтан Кодай собирали в деревнях народные песни."
+            },
+            {
+              "level": "A1",
+              "hu": "Liszt Ferenc zeneszerző volt.",
+              "ru": "Ференц Лист был композитором."
+            },
+            {
+              "level": "A1",
+              "hu": "Ő írta a Magyar rapszódiákat.",
+              "ru": "Он написал «Венгерские рапсодии»."
             },
             {
               "level": "A2",
-              "hu": "A Bánk bán című drámát Katona József írta. Az azonos című opera zenéjét Erkel Ferenc szerezte. Bartók operája A kékszakállú herceg vára. Kodály daljátéka a Háry János.",
-              "ru": "Драму «Банк бан» написал Йожеф Катона, а музыку одноимённой оперы — Ференц Эркель. «Замок герцога Синяя Борода» — опера Бартока. «Хари Янош» — музыкально-сценическое произведение Кодая."
+              "hu": "A Bánk bán című drámát Katona József írta.",
+              "ru": "Драму «Банк бан» написал Йожеф Катона."
+            },
+            {
+              "level": "A2",
+              "hu": "Az azonos című opera zenéjét Erkel Ferenc szerezte.",
+              "ru": "Музыку одноимённой оперы сочинил Ференц Эркель."
+            },
+            {
+              "level": "A2",
+              "hu": "Bartók operája A kékszakállú herceg vára.",
+              "ru": "«Замок герцога Синяя Борода» — опера Бартока."
+            },
+            {
+              "level": "A2",
+              "hu": "Kodály daljátéka a Háry János.",
+              "ru": "«Хари Янош» — музыкально-сценическое произведение Кодая."
             }
           ]
         },
@@ -376,13 +676,48 @@
           "lines": [
             {
               "level": "A1",
-              "hu": "Petőfi Sándor költő volt. Ő írta a Nemzeti dalt. Arany János műve A walesi bárdok. Jókai Mór regényeket írt.",
-              "ru": "Шандор Петёфи был поэтом. Он написал «Национальную песню». «Уэльские барды» — произведение Яноша Араня. Мор Йокаи писал романы."
+              "hu": "Petőfi Sándor költő volt.",
+              "ru": "Шандор Петёфи был поэтом."
+            },
+            {
+              "level": "A1",
+              "hu": "Ő írta a Nemzeti dalt.",
+              "ru": "Он написал «Национальную песню»."
+            },
+            {
+              "level": "A1",
+              "hu": "Arany János műve A walesi bárdok.",
+              "ru": "«Уэльские барды» — произведение Яноша Араня."
+            },
+            {
+              "level": "A1",
+              "hu": "Jókai Mór regényeket írt.",
+              "ru": "Мор Йокаи писал романы."
             },
             {
               "level": "A2",
-              "hu": "Janus Pannonius és Balassi Bálint a reneszánsz költői. Zrínyi Miklós műve a Szigeti veszedelem. Kazinczy Ferenc a nyelvújítás vezéralakja. Madách Imre írta Az ember tragédiáját. Jókai egyik regénye A kőszívű ember fiai.",
-              "ru": "Янус Паннониус и Балинт Балашши — поэты Возрождения. Миклош Зриньи написал поэму о Сигетваре. Ференц Казинци возглавлял движение за обновление венгерского языка. Имре Мадач написал «Трагедию человека». Один из романов Йокаи — «Сыновья человека с каменным сердцем»."
+              "hu": "Janus Pannonius és Balassi Bálint a reneszánsz költői.",
+              "ru": "Янус Паннониус и Балинт Балашши — поэты Возрождения."
+            },
+            {
+              "level": "A2",
+              "hu": "Zrínyi Miklós műve a Szigeti veszedelem.",
+              "ru": "Миклош Зриньи написал поэму о Сигетваре."
+            },
+            {
+              "level": "A2",
+              "hu": "Kazinczy Ferenc a nyelvújítás vezéralakja.",
+              "ru": "Ференц Казинци возглавлял движение за обновление венгерского языка."
+            },
+            {
+              "level": "A2",
+              "hu": "Madách Imre írta Az ember tragédiáját.",
+              "ru": "Имре Мадач написал «Трагедию человека»."
+            },
+            {
+              "level": "A2",
+              "hu": "Jókai egyik regénye A kőszívű ember fiai.",
+              "ru": "Один из романов Йокаи — «Сыновья человека с каменным сердцем»."
             }
           ]
         },
@@ -393,13 +728,38 @@
           "lines": [
             {
               "level": "A1",
-              "hu": "Ady Endre verset írt. Egy híres verse az Elbocsátó, szép üzenet. Kosztolányi Dezső regényének címe Édes Anna.",
-              "ru": "Эндре Ади писал стихи. Одно из них — «Elbocsátó, szép üzenet». «Анна Эдеш» — роман Дежё Костолани."
+              "hu": "Ady Endre verset írt.",
+              "ru": "Эндре Ади писал стихи."
+            },
+            {
+              "level": "A1",
+              "hu": "Egy híres verse az Elbocsátó, szép üzenet.",
+              "ru": "Одно из них — «Elbocsátó, szép üzenet»."
+            },
+            {
+              "level": "A1",
+              "hu": "Kosztolányi Dezső regényének címe Édes Anna.",
+              "ru": "«Анна Эдеш» — роман Дежё Костолани."
             },
             {
               "level": "A2",
-              "hu": "József Attila verse a Tiszta szívvel. Radnóti Miklós verse a Nem tudhatom… Móricz Zsigmond regénye a Rokonok. A magyar könyvekben a családnév áll elöl: Petőfi a családnév, Sándor a keresztnév.",
-              "ru": "Аттила Йожеф написал стихотворение «Tiszta szívvel», Миклош Радноти — «Nem tudhatom…». Жигмонд Мориц написал роман «Родственники». В венгерских именах сначала идёт фамилия: Петёфи — фамилия, Шандор — имя."
+              "hu": "József Attila verse a Tiszta szívvel.",
+              "ru": "Аттила Йожеф написал стихотворение «Tiszta szívvel»."
+            },
+            {
+              "level": "A2",
+              "hu": "Radnóti Miklós verse a Nem tudhatom…",
+              "ru": "Миклош Радноти написал стихотворение «Nem tudhatom…»."
+            },
+            {
+              "level": "A2",
+              "hu": "Móricz Zsigmond regénye a Rokonok.",
+              "ru": "Жигмонд Мориц написал роман «Родственники»."
+            },
+            {
+              "level": "A2",
+              "hu": "A magyar könyvekben a családnév áll elöl: Petőfi a családnév, Sándor a keresztnév.",
+              "ru": "В венгерских именах сначала идёт фамилия: Петёфи — фамилия, Шандор — имя."
             }
           ]
         },
@@ -410,13 +770,43 @@
           "lines": [
             {
               "level": "A1",
-              "hu": "Shakespeare angol író volt. Ő írta a Rómeó és Júliát. Mozart operája A varázsfuvola. Csajkovszkij balettje A hattyúk tava.",
-              "ru": "Шекспир был английским писателем. Он написал «Ромео и Джульетту». «Волшебная флейта» — опера Моцарта. «Лебединое озеро» — балет Чайковского."
+              "hu": "Shakespeare angol író volt.",
+              "ru": "Шекспир был английским писателем."
+            },
+            {
+              "level": "A1",
+              "hu": "Ő írta a Rómeó és Júliát.",
+              "ru": "Он написал «Ромео и Джульетту»."
+            },
+            {
+              "level": "A1",
+              "hu": "Mozart operája A varázsfuvola.",
+              "ru": "«Волшебная флейта» — опера Моцарта."
+            },
+            {
+              "level": "A1",
+              "hu": "Csajkovszkij balettje A hattyúk tava.",
+              "ru": "«Лебединое озеро» — балет Чайковского."
             },
             {
               "level": "A2",
-              "hu": "Goethe műve a Faust. Voltaire írta a Candide-ot. Az Európai Unió himnuszának dallama Beethoven IX. szimfóniájából származik. A dallamot Örömódának hívjuk.",
-              "ru": "«Фауст» — произведение Гёте. «Кандид» написал Вольтер. Мелодия гимна Европейского союза взята из Девятой симфонии Бетховена. Она известна как «Ода к радости»."
+              "hu": "Goethe műve a Faust.",
+              "ru": "«Фауст» — произведение Гёте."
+            },
+            {
+              "level": "A2",
+              "hu": "Voltaire írta a Candide-ot.",
+              "ru": "«Кандид» написал Вольтер."
+            },
+            {
+              "level": "A2",
+              "hu": "Az Európai Unió himnuszának dallama Beethoven IX. szimfóniájából származik.",
+              "ru": "Мелодия гимна Европейского союза взята из Девятой симфонии Бетховена."
+            },
+            {
+              "level": "A2",
+              "hu": "A dallamot Örömódának hívjuk.",
+              "ru": "Она известна как «Ода к радости»."
             }
           ]
         },
@@ -427,13 +817,38 @@
           "lines": [
             {
               "level": "A1",
-              "hu": "Janus Pannonius verse a Pannónia dicsérete. Zrínyi Miklós műve a Szigeti veszedelem.",
-              "ru": "Янус Паннониус написал стихотворение о Паннонии. Автор поэмы об осаде Сигетвара — Миклош Зрини."
+              "hu": "Janus Pannonius verse a Pannónia dicsérete.",
+              "ru": "Янус Паннониус написал стихотворение о Паннонии."
+            },
+            {
+              "level": "A1",
+              "hu": "Zrínyi Miklós műve a Szigeti veszedelem.",
+              "ru": "Автор поэмы об осаде Сигетвара — Миклош Зрини."
             },
             {
               "level": "A2",
-              "hu": "Balassi Bálint versének címe Hogy Júliára talála, így köszöne néki. Csokonai Vitéz Mihály írta A reményhez című verset. Batsányi János műve A franciaországi változásokra. Berzsenyi Dániel verse Az első szerelem. Kazinczy Ferenc a magyar nyelvújítás egyik vezetője volt.",
-              "ru": "Стихотворение о встрече с Юлией написал Балинт Балашши. Автор стихотворения «К надежде» — Михай Чоконаи Витез. Янош Бачаньи писал о переменах во Франции, Даниэль Бержени — о первой любви. Ференц Казинци был одним из главных деятелей обновления венгерского языка."
+              "hu": "Balassi Bálint versének címe Hogy Júliára talála, így köszöne néki.",
+              "ru": "Стихотворение о встрече с Юлией написал Балинт Балашши."
+            },
+            {
+              "level": "A2",
+              "hu": "Csokonai Vitéz Mihály írta A reményhez című verset.",
+              "ru": "Автор стихотворения «К надежде» — Михай Чоконаи Витез."
+            },
+            {
+              "level": "A2",
+              "hu": "Batsányi János műve A franciaországi változásokra.",
+              "ru": "Янош Бачаньи написал стихотворение «О переменах во Франции»."
+            },
+            {
+              "level": "A2",
+              "hu": "Berzsenyi Dániel verse Az első szerelem.",
+              "ru": "Даниэль Бержени написал стихотворение «Первая любовь»."
+            },
+            {
+              "level": "A2",
+              "hu": "Kazinczy Ferenc a magyar nyelvújítás egyik vezetője volt.",
+              "ru": "Ференц Казинци был одним из главных деятелей обновления венгерского языка."
             }
           ]
         },
@@ -444,13 +859,38 @@
           "lines": [
             {
               "level": "A1",
-              "hu": "Katona József drámát írt. Erkel Ferenc operát írt. A cím mindkét esetben Bánk bán.",
-              "ru": "Йожеф Катона написал драму, а Ференц Эркель — оперу. У них одно название: «Банк-бан»."
+              "hu": "Katona József drámát írt.",
+              "ru": "Йожеф Катона написал драму."
+            },
+            {
+              "level": "A1",
+              "hu": "Erkel Ferenc operát írt.",
+              "ru": "Ференц Эркель написал оперу."
+            },
+            {
+              "level": "A1",
+              "hu": "A cím mindkét esetben Bánk bán.",
+              "ru": "У них одно название: «Банк-бан»."
             },
             {
               "level": "A2",
-              "hu": "Petőfi Sándor verse a Nemzeti dal. Arany János balladája A walesi bárdok. Jókai Mór regénye A kőszívű ember fiai. Madách Imre műve Az ember tragédiája.",
-              "ru": "«Национальная песня» — стихотворение Шандора Петёфи. «Валлийские барды» — баллада Яноша Араня. «Сыновья человека с каменным сердцем» — роман Мора Йокаи. «Трагедия человека» — произведение Имре Мадача."
+              "hu": "Petőfi Sándor verse a Nemzeti dal.",
+              "ru": "«Национальная песня» — стихотворение Шандора Петёфи."
+            },
+            {
+              "level": "A2",
+              "hu": "Arany János balladája A walesi bárdok.",
+              "ru": "«Валлийские барды» — баллада Яноша Араня."
+            },
+            {
+              "level": "A2",
+              "hu": "Jókai Mór regénye A kőszívű ember fiai.",
+              "ru": "«Сыновья человека с каменным сердцем» — роман Мора Йокаи."
+            },
+            {
+              "level": "A2",
+              "hu": "Madách Imre műve Az ember tragédiája.",
+              "ru": "«Трагедия человека» — произведение Имре Мадача."
             }
           ]
         }
@@ -524,13 +964,33 @@
           "lines": [
             {
               "level": "A1",
-              "hu": "Magyarország köztársaság. Az ország alkotmánya az Alaptörvény. Ez az ország legmagasabb szintű jogi szabálya.",
-              "ru": "Венгрия — республика. Её конституция называется Основным законом. Это закон высшей юридической силы."
+              "hu": "Magyarország köztársaság.",
+              "ru": "Венгрия — республика."
+            },
+            {
+              "level": "A1",
+              "hu": "Az ország alkotmánya az Alaptörvény.",
+              "ru": "Её конституция называется Основным законом."
+            },
+            {
+              "level": "A1",
+              "hu": "Ez az ország legmagasabb szintű jogi szabálya.",
+              "ru": "Это закон высшей юридической силы."
             },
             {
               "level": "A2",
-              "hu": "Az Országgyűlés 2011. április 18-án elfogadta az Alaptörvényt. Az Alaptörvény 2012. január 1-jén lépett hatályba. Az elfogadás és a hatálybalépés két külön dátum.",
-              "ru": "Парламент принял Основной закон 18 апреля 2011 года. Он вступил в силу 1 января 2012 года. Принятие закона и вступление в силу — два разных события."
+              "hu": "Az Országgyűlés 2011. április 18-án elfogadta az Alaptörvényt.",
+              "ru": "Парламент принял Основной закон 18 апреля 2011 года."
+            },
+            {
+              "level": "A2",
+              "hu": "Az Alaptörvény 2012. január 1-jén lépett hatályba.",
+              "ru": "Он вступил в силу 1 января 2012 года."
+            },
+            {
+              "level": "A2",
+              "hu": "Az elfogadás és a hatálybalépés két külön dátum.",
+              "ru": "Принятие закона и вступление в силу — два разных события."
             }
           ]
         },
@@ -541,13 +1001,33 @@
           "lines": [
             {
               "level": "A1",
-              "hu": "A választópolgárok választják az országgyűlési képviselőket. Az Országgyűlésben 199 képviselő dolgozik. A képviselőket négy évre választják.",
-              "ru": "Избиратели выбирают депутатов парламента. В венгерском парламенте 199 депутатов. Их избирают на четыре года."
+              "hu": "A választópolgárok választják az országgyűlési képviselőket.",
+              "ru": "Избиратели выбирают депутатов парламента."
+            },
+            {
+              "level": "A1",
+              "hu": "Az Országgyűlésben 199 képviselő dolgozik.",
+              "ru": "В венгерском парламенте 199 депутатов."
+            },
+            {
+              "level": "A1",
+              "hu": "A képviselőket négy évre választják.",
+              "ru": "Их избирают на четыре года."
             },
             {
               "level": "A2",
-              "hu": "Az Országgyűlés törvényeket alkot. Elfogadja az ország költségvetését. A miniszterelnököt a köztársasági elnök javaslatára az Országgyűlés választja meg.",
-              "ru": "Парламент принимает законы и государственный бюджет. Премьер-министра избирает парламент по предложению президента."
+              "hu": "Az Országgyűlés törvényeket alkot.",
+              "ru": "Парламент принимает законы."
+            },
+            {
+              "level": "A2",
+              "hu": "Elfogadja az ország költségvetését.",
+              "ru": "Он принимает государственный бюджет."
+            },
+            {
+              "level": "A2",
+              "hu": "A miniszterelnököt a köztársasági elnök javaslatára az Országgyűlés választja meg.",
+              "ru": "Премьер-министра избирает парламент по предложению президента."
             }
           ]
         },
@@ -558,13 +1038,38 @@
           "lines": [
             {
               "level": "A1",
-              "hu": "A Kormány tagjai a miniszterelnök és a miniszterek. A miniszterelnök vezeti a Kormányt. Ő képviseli Magyarországot az Európai Tanácsban.",
-              "ru": "В правительство входят премьер-министр и министры. Премьер-министр возглавляет правительство и представляет Венгрию в Европейском совете."
+              "hu": "A Kormány tagjai a miniszterelnök és a miniszterek.",
+              "ru": "В правительство входят премьер-министр и министры."
+            },
+            {
+              "level": "A1",
+              "hu": "A miniszterelnök vezeti a Kormányt.",
+              "ru": "Премьер-министр возглавляет правительство."
+            },
+            {
+              "level": "A1",
+              "hu": "Ő képviseli Magyarországot az Európai Tanácsban.",
+              "ru": "Он представляет Венгрию в Европейском совете."
             },
             {
               "level": "A2",
-              "hu": "A Kormány a végrehajtó hatalmat gyakorolja. Irányítja a közigazgatást, és gondoskodik például az állami egészségügy működéséről. A 2026. őszi vizsgaanyagban a miniszterelnök Magyar Péter. A kulturális ügyekért a Társadalmi Kapcsolatokért és Kultúráért Felelős Minisztérium felel.",
-              "ru": "Правительство осуществляет исполнительную власть. Оно руководит государственным управлением и обеспечивает, например, работу системы здравоохранения. В пособии осени 2026 года премьер-министр — Петер Мадьяр. За сферу культуры отвечает министерство общественных связей и культуры."
+              "hu": "A Kormány a végrehajtó hatalmat gyakorolja.",
+              "ru": "Правительство осуществляет исполнительную власть."
+            },
+            {
+              "level": "A2",
+              "hu": "Irányítja a közigazgatást, és gondoskodik például az állami egészségügy működéséről.",
+              "ru": "Оно руководит государственным управлением и обеспечивает, например, работу системы здравоохранения."
+            },
+            {
+              "level": "A2",
+              "hu": "A 2026. őszi vizsgaanyagban a miniszterelnök Magyar Péter.",
+              "ru": "В пособии осени 2026 года премьер-министр — Петер Мадьяр."
+            },
+            {
+              "level": "A2",
+              "hu": "A kulturális ügyekért a Társadalmi Kapcsolatokért és Kultúráért Felelős Minisztérium felel.",
+              "ru": "За сферу культуры отвечает министерство общественных связей и культуры."
             }
           ]
         },
@@ -575,18 +1080,48 @@
           "lines": [
             {
               "level": "A1",
-              "hu": "A köztársasági elnök az államfő. Az Országgyűlés titkos szavazással választja meg öt évre. Egyszer újra lehet választani.",
-              "ru": "Президент — глава государства. Его избирает парламент тайным голосованием на пять лет. Допускается одно переизбрание."
-            },
-            {
-              "level": "A2",
-              "hu": "Az elnök a nemzet egységét fejezi ki. Ő a Magyar Honvédség főparancsnoka. Összehívja az új Országgyűlés első ülését. A 2026. őszi vizsgaanyagban az államfő Baka András.",
-              "ru": "Президент олицетворяет единство нации. Он верховный главнокомандующий вооружёнными силами Венгрии и созывает первое заседание нового парламента. В пособии осени 2026 года глава государства — Андраш Бака."
+              "hu": "A köztársasági elnök az államfő.",
+              "ru": "Президент — глава государства."
             },
             {
               "level": "A1",
-              "hu": "2026. december 1-jén Magyarország köztársasági elnöke dr. Baka András. 2026. augusztus 19-én lépett hivatalba.",
-              "ru": "На 1 декабря 2026 года президент Венгрии — доктор Андраш Бака. Он вступил в должность 19 августа 2026 года."
+              "hu": "Az Országgyűlés titkos szavazással választja meg öt évre.",
+              "ru": "Его избирает парламент тайным голосованием на пять лет."
+            },
+            {
+              "level": "A1",
+              "hu": "Egyszer újra lehet választani.",
+              "ru": "Допускается одно переизбрание."
+            },
+            {
+              "level": "A2",
+              "hu": "Az elnök a nemzet egységét fejezi ki.",
+              "ru": "Президент олицетворяет единство нации."
+            },
+            {
+              "level": "A2",
+              "hu": "Ő a Magyar Honvédség főparancsnoka.",
+              "ru": "Он верховный главнокомандующий вооружёнными силами Венгрии."
+            },
+            {
+              "level": "A2",
+              "hu": "Összehívja az új Országgyűlés első ülését.",
+              "ru": "Он созывает первое заседание нового парламента."
+            },
+            {
+              "level": "A2",
+              "hu": "A 2026. őszi vizsgaanyagban az államfő Baka András.",
+              "ru": "В пособии осени 2026 года глава государства — Андраш Бака."
+            },
+            {
+              "level": "A1",
+              "hu": "2026. december 1-jén Magyarország köztársasági elnöke dr. Baka András.",
+              "ru": "На 1 декабря 2026 года президент Венгрии — доктор Андраш Бака."
+            },
+            {
+              "level": "A1",
+              "hu": "2026. augusztus 19-én lépett hivatalba.",
+              "ru": "Он вступил в должность 19 августа 2026 года."
             }
           ]
         },
@@ -597,8 +1132,13 @@
           "lines": [
             {
               "level": "A1",
-              "hu": "Magyarországon 16 minisztérium van a 2026. december 1-jén ellenőrzött névsor szerint. A következő felsorolás röviden mutatja be a fő szakterületeket.",
-              "ru": "По списку, проверенному 1 декабря 2026 года, в Венгрии 16 министерств. Ниже кратко представлены основные сферы их деятельности."
+              "hu": "Magyarországon 16 minisztérium van a 2026. december 1-jén ellenőrzött névsor szerint.",
+              "ru": "По списку, проверенному 1 декабря 2026 года, в Венгрии 16 министерств."
+            },
+            {
+              "level": "A1",
+              "hu": "A következő felsorolás röviden mutatja be a fő szakterületeket.",
+              "ru": "Ниже кратко представлены основные сферы их деятельности."
             },
             {
               "level": "A1",
@@ -689,8 +1229,13 @@
           "lines": [
             {
               "level": "A1",
-              "hu": "A miniszterelnök Magyar Péter. A miniszterelnök-helyettesek Orbán Anita és Ruff Bálint.",
-              "ru": "Премьер-министр — Петер Мадьяр. Заместители премьер-министра — Анита Орбан и Балинт Руфф."
+              "hu": "A miniszterelnök Magyar Péter.",
+              "ru": "Премьер-министр — Петер Мадьяр."
+            },
+            {
+              "level": "A1",
+              "hu": "A miniszterelnök-helyettesek Orbán Anita és Ruff Bálint.",
+              "ru": "Заместители премьер-министра — Анита Орбан и Балинт Руфф."
             },
             {
               "level": "A1",
@@ -920,13 +1465,33 @@
           "lines": [
             {
               "level": "A1",
-              "hu": "Minden ember egyenlő a törvény előtt. Mindenkinek joga van az élethez és az emberi méltósághoz.",
-              "ru": "Все люди равны перед законом. Каждый имеет право на жизнь и человеческое достоинство."
+              "hu": "Minden ember egyenlő a törvény előtt.",
+              "ru": "Все люди равны перед законом."
+            },
+            {
+              "level": "A1",
+              "hu": "Mindenkinek joga van az élethez és az emberi méltósághoz.",
+              "ru": "Каждый имеет право на жизнь и человеческое достоинство."
             },
             {
               "level": "A2",
-              "hu": "Az angol Magna Carta 1215-ben született. A magyar Aranybullát 1222-ben adták ki. Franciaországban 1789-ben fogadták el az Emberi és polgári jogok nyilatkozatát. Az Emberi Jogok Európai Egyezménye 1950-ből származik.",
-              "ru": "Английская Великая хартия вольностей появилась в 1215 году, венгерская Золотая булла — в 1222 году. Во Франции в 1789 году приняли Декларацию прав человека и гражданина. Европейская конвенция о правах человека датируется 1950 годом."
+              "hu": "Az angol Magna Carta 1215-ben született.",
+              "ru": "Английская Великая хартия вольностей появилась в 1215 году."
+            },
+            {
+              "level": "A2",
+              "hu": "A magyar Aranybullát 1222-ben adták ki.",
+              "ru": "Венгерская Золотая булла была издана в 1222 году."
+            },
+            {
+              "level": "A2",
+              "hu": "Franciaországban 1789-ben fogadták el az Emberi és polgári jogok nyilatkozatát.",
+              "ru": "Во Франции в 1789 году приняли Декларацию прав человека и гражданина."
+            },
+            {
+              "level": "A2",
+              "hu": "Az Emberi Jogok Európai Egyezménye 1950-ből származik.",
+              "ru": "Европейская конвенция о правах человека датируется 1950 годом."
             }
           ]
         },
@@ -937,13 +1502,33 @@
           "lines": [
             {
               "level": "A1",
-              "hu": "Szabadon elmondhatom a véleményemet. Szabadon választhatok vallást. Jogom van a tanuláshoz.",
-              "ru": "Я могу свободно высказывать своё мнение и выбирать религию. У меня есть право на образование."
+              "hu": "Szabadon elmondhatom a véleményemet.",
+              "ru": "Я могу свободно высказывать своё мнение."
+            },
+            {
+              "level": "A1",
+              "hu": "Szabadon választhatok vallást.",
+              "ru": "Я могу свободно выбирать религию."
+            },
+            {
+              "level": "A1",
+              "hu": "Jogom van a tanuláshoz.",
+              "ru": "У меня есть право на образование."
             },
             {
               "level": "A2",
-              "hu": "A vizsgaanyag az élethez való jogot és a vallásszabadságot az első csoportba sorolja. A munkához, az oktatáshoz és a szociális biztonsághoz való jog a második csoportban van. Az egészséges környezethez való jog a harmadikban van.",
-              "ru": "В пособии право на жизнь и свобода вероисповедания относятся к первому поколению прав. Права на труд, образование и социальное обеспечение — ко второму. Право на здоровую окружающую среду — к третьему."
+              "hu": "A vizsgaanyag az élethez való jogot és a vallásszabadságot az első csoportba sorolja.",
+              "ru": "В пособии право на жизнь и свобода вероисповедания относятся к первому поколению прав."
+            },
+            {
+              "level": "A2",
+              "hu": "A munkához, az oktatáshoz és a szociális biztonsághoz való jog a második csoportban van.",
+              "ru": "Права на труд, образование и социальное обеспечение — ко второму."
+            },
+            {
+              "level": "A2",
+              "hu": "Az egészséges környezethez való jog a harmadikban van.",
+              "ru": "Право на здоровую окружающую среду — к третьему."
             }
           ]
         },
@@ -954,13 +1539,38 @@
           "lines": [
             {
               "level": "A1",
-              "hu": "A törvény védi a személyes adataimat. Jogom van békésen gyülekezni. A törvényeket be kell tartani.",
-              "ru": "Закон защищает мои персональные данные. Я имею право на мирные собрания. Законы нужно соблюдать."
+              "hu": "A törvény védi a személyes adataimat.",
+              "ru": "Закон защищает мои персональные данные."
+            },
+            {
+              "level": "A1",
+              "hu": "Jogom van békésen gyülekezni.",
+              "ru": "Я имею право на мирные собрания."
+            },
+            {
+              "level": "A1",
+              "hu": "A törvényeket be kell tartani.",
+              "ru": "Законы нужно соблюдать."
             },
             {
               "level": "A2",
-              "hu": "A tisztességes eljárás alapvető jog. Az Alkotmánybíróság 1990-ben alkotmányellenesnek nyilvánította a halálbüntetést. A közös kiadásokhoz teherbíró képességünk szerint járulunk hozzá, például adót fizetünk. A szülők kötelesek gondoskodni kiskorú gyermekükről.",
-              "ru": "Справедливое разбирательство — основное право. В 1990 году Конституционный суд признал смертную казнь неконституционной. Мы участвуем в общих расходах соразмерно нашим возможностям, например платим налоги. Родители обязаны заботиться о своём несовершеннолетнем ребёнке."
+              "hu": "A tisztességes eljárás alapvető jog.",
+              "ru": "Справедливое разбирательство — основное право."
+            },
+            {
+              "level": "A2",
+              "hu": "Az Alkotmánybíróság 1990-ben alkotmányellenesnek nyilvánította a halálbüntetést.",
+              "ru": "В 1990 году Конституционный суд признал смертную казнь неконституционной."
+            },
+            {
+              "level": "A2",
+              "hu": "A közös kiadásokhoz teherbíró képességünk szerint járulunk hozzá, például adót fizetünk.",
+              "ru": "Мы участвуем в общих расходах соразмерно нашим возможностям, например платим налоги."
+            },
+            {
+              "level": "A2",
+              "hu": "A szülők kötelesek gondoskodni kiskorú gyermekükről.",
+              "ru": "Родители обязаны заботиться о своём несовершеннолетнем ребёнке."
             }
           ]
         },
@@ -971,13 +1581,38 @@
           "lines": [
             {
               "level": "A1",
-              "hu": "Jogom van az élethez. Jogom van a saját véleményemhez. Az állam védi a személyes adataimat.",
-              "ru": "Я имею право на жизнь и на собственное мнение. Государство защищает мои персональные данные."
+              "hu": "Jogom van az élethez.",
+              "ru": "Я имею право на жизнь."
+            },
+            {
+              "level": "A1",
+              "hu": "Jogom van a saját véleményemhez.",
+              "ru": "Я имею право на собственное мнение."
+            },
+            {
+              "level": "A1",
+              "hu": "Az állam védi a személyes adataimat.",
+              "ru": "Государство защищает мои персональные данные."
             },
             {
               "level": "A2",
-              "hu": "Vallásszabadság: megválaszthatom a vallásomat. Gyülekezési szabadság: békés gyűlésen vehetek részt. Az Alaptörvény védi a tulajdont és az örökléshez való jogot is. Magyarországon 1990-ben törölték el a halálbüntetést.",
-              "ru": "Свобода вероисповедания означает, что я могу выбирать религию. Свобода собраний позволяет мне участвовать в мирном собрании. Основной закон защищает собственность и право наследования. В 1990 году в Венгрии отменили смертную казнь."
+              "hu": "Vallásszabadság: megválaszthatom a vallásomat.",
+              "ru": "Свобода вероисповедания означает, что я могу выбирать религию."
+            },
+            {
+              "level": "A2",
+              "hu": "Gyülekezési szabadság: békés gyűlésen vehetek részt.",
+              "ru": "Свобода собраний позволяет мне участвовать в мирном собрании."
+            },
+            {
+              "level": "A2",
+              "hu": "Az Alaptörvény védi a tulajdont és az örökléshez való jogot is.",
+              "ru": "Основной закон защищает собственность и право наследования."
+            },
+            {
+              "level": "A2",
+              "hu": "Magyarországon 1990-ben törölték el a halálbüntetést.",
+              "ru": "В 1990 году в Венгрии отменили смертную казнь."
             }
           ]
         }
@@ -1047,13 +1682,48 @@
           "lines": [
             {
               "level": "A1",
-              "hu": "Magyarország fővárosa Budapest. A hivatalos nyelv a magyar. A pénznem a forint. A legnagyobb tó a Balaton. Két nagy folyó a Duna és a Tisza.",
-              "ru": "Столица Венгрии — Будапешт. Официальный язык — венгерский, валюта — форинт. Самое большое озеро — Балатон. Две крупные реки — Дунай и Тиса."
+              "hu": "Magyarország fővárosa Budapest.",
+              "ru": "Столица Венгрии — Будапешт."
+            },
+            {
+              "level": "A1",
+              "hu": "A hivatalos nyelv a magyar.",
+              "ru": "Официальный язык — венгерский."
+            },
+            {
+              "level": "A1",
+              "hu": "A pénznem a forint.",
+              "ru": "Денежная единица — форинт."
+            },
+            {
+              "level": "A1",
+              "hu": "A legnagyobb tó a Balaton.",
+              "ru": "Самое большое озеро — Балатон."
+            },
+            {
+              "level": "A1",
+              "hu": "Két nagy folyó a Duna és a Tisza.",
+              "ru": "Две крупные реки — Дунай и Тиса."
             },
             {
               "level": "A2",
-              "hu": "Az ország területe körülbelül 93 000 négyzetkilométer. Hét szomszédja van: Ausztria, Szlovákia, Ukrajna, Románia, Szerbia, Horvátország és Szlovénia. Tizenkilenc vármegye van. Tájegység például az Alföld, a Kisalföld és az Alpokalja.",
-              "ru": "Площадь страны — около 93 000 км². Семь соседей Венгрии — Австрия, Словакия, Украина, Румыния, Сербия, Хорватия и Словения. В стране 19 комитатов. Альфёльд, Кишальфёльд и предгорья Альп — примеры географических областей."
+              "hu": "Az ország területe körülbelül 93 000 négyzetkilométer.",
+              "ru": "Площадь страны — около 93 000 км²."
+            },
+            {
+              "level": "A2",
+              "hu": "Hét szomszédja van: Ausztria, Szlovákia, Ukrajna, Románia, Szerbia, Horvátország és Szlovénia.",
+              "ru": "Семь соседей Венгрии — Австрия, Словакия, Украина, Румыния, Сербия, Хорватия и Словения."
+            },
+            {
+              "level": "A2",
+              "hu": "Tizenkilenc vármegye van.",
+              "ru": "В стране 19 комитатов."
+            },
+            {
+              "level": "A2",
+              "hu": "Tájegység például az Alföld, a Kisalföld és az Alpokalja.",
+              "ru": "Альфёльд, Кишальфёльд и предгорья Альп — примеры географических областей."
             }
           ]
         },
@@ -1064,13 +1734,43 @@
           "lines": [
             {
               "level": "A1",
-              "hu": "Budapest a Duna két partján fekszik. A jobb parton van Buda, a bal parton Pest. Az Országház Pesten áll. A magyar fővárosnak 23 kerülete van.",
-              "ru": "Будапешт лежит по обоим берегам Дуная. На правом берегу — Буда, на левом — Пешт. Здание парламента находится в Пеште. В столице 23 района."
+              "hu": "Budapest a Duna két partján fekszik.",
+              "ru": "Будапешт лежит по обоим берегам Дуная."
+            },
+            {
+              "level": "A1",
+              "hu": "A jobb parton van Buda, a bal parton Pest.",
+              "ru": "На правом берегу — Буда, на левом — Пешт."
+            },
+            {
+              "level": "A1",
+              "hu": "Az Országház Pesten áll.",
+              "ru": "Здание парламента находится в Пеште."
+            },
+            {
+              "level": "A1",
+              "hu": "A magyar fővárosnak 23 kerülete van.",
+              "ru": "В столице 23 района."
             },
             {
               "level": "A2",
-              "hu": "1873. november 17-én Pest, Buda és Óbuda egyesült. A Lánchíd Budát és Pestet köti össze. A Budai Vár a Várhegyen van. A Magyar Állami Operaházat az Andrássy úton találjuk.",
-              "ru": "17 ноября 1873 года Пешт, Буда и Обуда объединились. Цепной мост соединяет Буду и Пешт. Будайская крепость находится на Крепостной горе, а Венгерская государственная опера — на проспекте Андраши."
+              "hu": "1873. november 17-én Pest, Buda és Óbuda egyesült.",
+              "ru": "17 ноября 1873 года Пешт, Буда и Обуда объединились."
+            },
+            {
+              "level": "A2",
+              "hu": "A Lánchíd Budát és Pestet köti össze.",
+              "ru": "Цепной мост соединяет Буду и Пешт."
+            },
+            {
+              "level": "A2",
+              "hu": "A Budai Vár a Várhegyen van.",
+              "ru": "Будайская крепость находится на Крепостной горе."
+            },
+            {
+              "level": "A2",
+              "hu": "A Magyar Állami Operaházat az Andrássy úton találjuk.",
+              "ru": "Венгерская государственная опера находится на проспекте Андраши."
             }
           ]
         },
@@ -1081,13 +1781,38 @@
           "lines": [
             {
               "level": "A1",
-              "hu": "A gulyásleves magyar étel. Kalocsa és Szeged a fűszerpaprikáról híres. A tokaji aszú bor. A busójárás mohácsi népszokás.",
-              "ru": "Гуляш — венгерский суп. Калоча и Сегед славятся паприкой. Токайское асу — вино. Бушояраш — народный обычай города Мохач."
+              "hu": "A gulyásleves magyar étel.",
+              "ru": "Гуляш — венгерский суп."
+            },
+            {
+              "level": "A1",
+              "hu": "Kalocsa és Szeged a fűszerpaprikáról híres.",
+              "ru": "Калоча и Сегед славятся паприкой."
+            },
+            {
+              "level": "A1",
+              "hu": "A tokaji aszú bor.",
+              "ru": "Токайское асу — вино."
+            },
+            {
+              "level": "A1",
+              "hu": "A busójárás mohácsi népszokás.",
+              "ru": "Бушояраш — народный обычай города Мохач."
             },
             {
               "level": "A2",
-              "hu": "A hungarikum kiemelkedő magyar érték, amely bekerült a Hungarikumok Gyűjteményébe. A magyar történelmi keresztény egyházak közé tartozik a katolikus, a református és az evangélikus egyház. Karácsonykor Jézus születését, húsvétkor a feltámadását ünneplik.",
-              "ru": "Хунгарикум — выдающаяся венгерская ценность, внесённая в специальный официальный перечень. К историческим христианским церквям Венгрии относятся католическая, реформатская и лютеранская. На Рождество празднуют рождение Иисуса, на Пасху — его воскресение."
+              "hu": "A hungarikum kiemelkedő magyar érték, amely bekerült a Hungarikumok Gyűjteményébe.",
+              "ru": "Хунгарикум — выдающаяся венгерская ценность, внесённая в специальный официальный перечень."
+            },
+            {
+              "level": "A2",
+              "hu": "A magyar történelmi keresztény egyházak közé tartozik a katolikus, a református és az evangélikus egyház.",
+              "ru": "К историческим христианским церквям Венгрии относятся католическая, реформатская и лютеранская."
+            },
+            {
+              "level": "A2",
+              "hu": "Karácsonykor Jézus születését, húsvétkor a feltámadását ünneplik.",
+              "ru": "На Рождество празднуют рождение Иисуса, на Пасху — его воскресение."
             }
           ]
         },
@@ -1098,13 +1823,38 @@
           "lines": [
             {
               "level": "A1",
-              "hu": "Magyarország 2004. május 1-jén lett az Európai Unió tagja. Az EU-nak 27 tagállama van. A magyar pénznem ma is a forint.",
-              "ru": "Венгрия стала членом Европейского союза 1 мая 2004 года. В ЕС 27 государств-членов. Венгерская валюта по-прежнему форинт."
+              "hu": "Magyarország 2004. május 1-jén lett az Európai Unió tagja.",
+              "ru": "Венгрия стала членом Европейского союза 1 мая 2004 года."
+            },
+            {
+              "level": "A1",
+              "hu": "Az EU-nak 27 tagállama van.",
+              "ru": "В ЕС 27 государств-членов."
+            },
+            {
+              "level": "A1",
+              "hu": "A magyar pénznem ma is a forint.",
+              "ru": "Венгерская валюта по-прежнему форинт."
             },
             {
               "level": "A2",
-              "hu": "Magyarország 2007-ben csatlakozott a schengeni övezethez. Az Európai Parlament képviselőit ötévente választják. Magyarországnak 21 helye van az Európai Parlamentben. Az Európai Tanácsban a tagállamok állam- vagy kormányfői találkoznak.",
-              "ru": "Венгрия вошла в Шенгенскую зону в 2007 году. Депутатов Европарламента выбирают раз в пять лет. У Венгрии в Европарламенте 21 место. В Европейском совете встречаются главы государств или правительств стран ЕС."
+              "hu": "Magyarország 2007-ben csatlakozott a schengeni övezethez.",
+              "ru": "Венгрия вошла в Шенгенскую зону в 2007 году."
+            },
+            {
+              "level": "A2",
+              "hu": "Az Európai Parlament képviselőit ötévente választják.",
+              "ru": "Депутатов Европарламента выбирают раз в пять лет."
+            },
+            {
+              "level": "A2",
+              "hu": "Magyarországnak 21 helye van az Európai Parlamentben.",
+              "ru": "У Венгрии в Европарламенте 21 место."
+            },
+            {
+              "level": "A2",
+              "hu": "Az Európai Tanácsban a tagállamok állam- vagy kormányfői találkoznak.",
+              "ru": "В Европейском совете встречаются главы государств или правительств стран ЕС."
             }
           ]
         },
@@ -1115,13 +1865,28 @@
           "lines": [
             {
               "level": "A1",
-              "hu": "A vármegye az ország egyik területi egysége. Magyarországon 19 vármegye van. Budapest a főváros.",
-              "ru": "Медье — административная единица страны. В Венгрии 19 медье. Будапешт — столица."
+              "hu": "A vármegye az ország egyik területi egysége.",
+              "ru": "Медье — административная единица страны."
+            },
+            {
+              "level": "A1",
+              "hu": "Magyarországon 19 vármegye van.",
+              "ru": "В Венгрии 19 медье."
+            },
+            {
+              "level": "A1",
+              "hu": "Budapest a főváros.",
+              "ru": "Будапешт — столица."
             },
             {
               "level": "A2",
               "hu": "A 19 név: Bács-Kiskun, Baranya, Békés, Borsod-Abaúj-Zemplén, Csongrád-Csanád, Fejér, Győr-Moson-Sopron, Hajdú-Bihar, Heves, Jász-Nagykun-Szolnok, Komárom-Esztergom, Nógrád, Pest, Somogy, Szabolcs-Szatmár-Bereg, Tolna, Vas, Veszprém és Zala.",
-              "ru": "Названия 19 медье приведены по-венгерски. Bács-Kiskun, Baranya, Békés, Borsod-Abaúj-Zemplén, Csongrád-Csanád, Fejér, Győr-Moson-Sopron, Hajdú-Bihar, Heves, Jász-Nagykun-Szolnok, Komárom-Esztergom, Nógrád, Pest, Somogy, Szabolcs-Szatmár-Bereg, Tolna, Vas, Veszprém és Zala. Найдите своё медье на карте пособия."
+              "ru": "Названия 19 медье: Bács-Kiskun, Baranya, Békés, Borsod-Abaúj-Zemplén, Csongrád-Csanád, Fejér, Győr-Moson-Sopron, Hajdú-Bihar, Heves, Jász-Nagykun-Szolnok, Komárom-Esztergom, Nógrád, Pest, Somogy, Szabolcs-Szatmár-Bereg, Tolna, Vas, Veszprém és Zala."
+            },
+            {
+              "level": "A2",
+              "hu": "Keresd meg a vármegyédet a segédanyag térképén!",
+              "ru": "Найдите своё медье на карте пособия."
             }
           ]
         },
@@ -1132,8 +1897,18 @@
           "lines": [
             {
               "level": "A1",
-              "hu": "Magyarország az Európai Unió tagja. Ausztria és Szlovákia is tag. Mindkét ország Magyarország szomszédja.",
-              "ru": "Венгрия входит в Европейский союз. Австрия и Словакия тоже входят в него. Обе страны граничат с Венгрией."
+              "hu": "Magyarország az Európai Unió tagja.",
+              "ru": "Венгрия входит в Европейский союз."
+            },
+            {
+              "level": "A1",
+              "hu": "Ausztria és Szlovákia is tag.",
+              "ru": "Австрия и Словакия тоже входят в него."
+            },
+            {
+              "level": "A1",
+              "hu": "Mindkét ország Magyarország szomszédja.",
+              "ru": "Обе страны граничат с Венгрией."
             },
             {
               "level": "A2",
