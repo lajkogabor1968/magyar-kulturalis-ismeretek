@@ -2688,5 +2688,131 @@
     ],
     "id": 219,
     "chapter": 4
+  },
+  {
+    "id": 220,
+    "chapter": 1,
+    "hu": "Nevezze meg a Himnusz szövegíróját, zeneszerzőjét és a szöveg keletkezésének évét!",
+    "ru": "Назовите автора текста гимна, композитора и год написания текста.",
+    "answer": "Kölcsey Ferenc; Erkel Ferenc; 1823.",
+    "translation": "Ференц Кёльчеи; Ференц Эркель; 1823.",
+    "hard": true
+  },
+  {
+    "id": 221,
+    "chapter": 1,
+    "hu": "Sorolja fel a három nemzeti ünnep dátumát és a hozzájuk tartozó történelmi eseményt!",
+    "ru": "Назовите даты трёх национальных праздников и соответствующие исторические события.",
+    "answer": "Március 15. – 1848-as forradalom; augusztus 20. – Szent István és az államalapítás; október 23. – 1956-os forradalom.",
+    "translation": "15 марта — революция 1848 года; 20 августа — Святой Иштван и основание государства; 23 октября — революция 1956 года.",
+    "hard": true
+  },
+  {
+    "id": 222,
+    "chapter": 2,
+    "hu": "Ki adta ki az Aranybullát, és melyik évben? Ki építette újjá az országot a tatárjárás után?",
+    "ru": "Кто и в каком году издал Золотую буллу? Кто восстановил страну после монгольского нашествия?",
+    "answer": "II. András; 1222; IV. Béla.",
+    "translation": "Андраш II; 1222; Бела IV.",
+    "hard": true
+  },
+  {
+    "id": 223,
+    "chapter": 2,
+    "hu": "Mikor kezdődött az 1848-as forradalom, ki vezette az első felelős magyar kormányt, és hol tették le a fegyvert 1849-ben?",
+    "ru": "Когда началась революция 1848 года, кто возглавил первое ответственное правительство и где сложили оружие в 1849 году?",
+    "answer": "1848. március 15.; Batthyány Lajos; Világos.",
+    "translation": "15 марта 1848 года; Лайош Баттьяни; Вилагош.",
+    "hard": true
+  },
+  {
+    "id": 224,
+    "chapter": 3,
+    "hu": "Ki írta a Bánk bán drámát, ki szerezte az operát, és ki írta Az ember tragédiáját?",
+    "ru": "Кто написал драму «Банк бан», кто сочинил оперу и кто написал «Трагедию человека»?",
+    "answer": "Katona József; Erkel Ferenc; Madách Imre.",
+    "translation": "Йожеф Катона; Ференц Эркель; Имре Мадач.",
+    "hard": true
+  },
+  {
+    "id": 225,
+    "chapter": 3,
+    "hu": "Nevezze meg A kékszakállú herceg vára és a Háry János zeneszerzőjét!",
+    "ru": "Назовите композиторов «Замка герцога Синяя Борода» и «Хари Яноша».",
+    "answer": "Bartók Béla; Kodály Zoltán.",
+    "translation": "Бела Барток; Золтан Кодай.",
+    "hard": true
+  },
+  {
+    "id": 226,
+    "chapter": 4,
+    "hu": "Kik a Kormány tagjai, ki vezeti a Kormányt, és milyen hatalmat gyakorol?",
+    "ru": "Кто входит в правительство, кто его возглавляет и какую власть оно осуществляет?",
+    "answer": "A miniszterelnök és a miniszterek; a miniszterelnök; a végrehajtó hatalmat.",
+    "translation": "Премьер-министр и министры; премьер-министр; исполнительную власть.",
+    "hard": true
+  },
+  {
+    "id": 227,
+    "chapter": 4,
+    "hu": "Ki választja meg a köztársasági elnököt, hány évre, és hányszor választható újra?",
+    "ru": "Кто избирает президента, на какой срок и сколько раз его можно переизбрать?",
+    "answer": "Az Országgyűlés; öt évre; legfeljebb egyszer.",
+    "translation": "Парламент; на пять лет; не более одного раза.",
+    "hard": true
+  },
+  {
+    "id": 228,
+    "chapter": 4,
+    "hu": "Nevezze meg az oktatással, az egészségüggyel és a honvédelemmel foglalkozó minisztériumokat a 2026. december 1-jei tananyag szerint!",
+    "ru": "Назовите министерства образования, здравоохранения и обороны по материалу на 1 декабря 2026 года.",
+    "answer": "Oktatási és Gyermekügyi Minisztérium; Egészségügyi Minisztérium; Honvédelmi Minisztérium.",
+    "translation": "Министерство образования и по делам детей; Министерство здравоохранения; Министерство обороны.",
+    "hard": true
+  },
+  {
+    "id": 229,
+    "chapter": 4,
+    "hu": "Ki vezeti a 2026. december 1-jei tananyag szerint az egészségügyi, a külügyi és az oktatási tárcát?",
+    "ru": "Кто возглавляет министерства здравоохранения, иностранных дел и образования по материалу на 1 декабря 2026 года?",
+    "answer": "Hegedűs Zsolt; Orbán Anita; Lannert Judit.",
+    "translation": "Жолт Хегедюш; Анита Орбан; Юдит Ланнерт.",
+    "hard": true
+  },
+  {
+    "id": 230,
+    "chapter": 5,
+    "hu": "Mondjon egy-egy példát az emberi jogok első, második és harmadik generációjára!",
+    "ru": "Приведите по одному примеру прав первого, второго и третьего поколения.",
+    "answer": "Vallásszabadság; oktatáshoz való jog; egészséges környezethez való jog.",
+    "translation": "Свобода вероисповедания; право на образование; право на здоровую окружающую среду.",
+    "hard": true
+  },
+  {
+    "id": 231,
+    "chapter": 5,
+    "hu": "Melyik testület és melyik évben nyilvánította alkotmányellenesnek a halálbüntetést?",
+    "ru": "Какой орган и в каком году признал смертную казнь неконституционной?",
+    "answer": "Az Alkotmánybíróság; 1990.",
+    "translation": "Конституционный суд; 1990.",
+    "hard": true
+  },
+  {
+    "id": 232,
+    "chapter": 6,
+    "hu": "Melyik három város egyesült 1873-ban, és melyik folyó két partján fekszik a főváros?",
+    "ru": "Какие три города объединились в 1873 году и на берегах какой реки находится столица?",
+    "answer": "Pest, Buda és Óbuda; Duna.",
+    "translation": "Пешт, Буда и Обуда; Дунай.",
+    "hard": true
+  },
+  {
+    "id": 233,
+    "chapter": 6,
+    "hu": "Mikor csatlakozott Magyarország az Európai Unióhoz és a schengeni övezethez, és mi az ország pénzneme?",
+    "ru": "Когда Венгрия вступила в ЕС и Шенгенскую зону, и как называется её валюта?",
+    "answer": "2004. május 1.; 2007; forint.",
+    "translation": "1 мая 2004 года; 2007; форинт.",
+    "hard": true
   }
 ]
