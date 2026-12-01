@@ -2255,5 +2255,438 @@
     "ru": "Какое преимущество даёт Шенгенская зона?",
     "answer": "A belső határokon általában nincs határellenőrzés.",
     "translation": "На внутренних границах обычно нет пограничного контроля."
+  },
+  {
+    "hu": "Hány minisztérium van Magyarországon a 2026. december 1-jei névsor szerint?",
+    "ru": "Сколько министерств в Венгрии по списку на 1 декабря 2026 года?",
+    "answer": "16.",
+    "translation": "16.",
+    "wrong": [
+      "13.",
+      "15."
+    ],
+    "writtenAliases": [
+      "tizenhat",
+      "16 minisztérium"
+    ],
+    "id": 185,
+    "chapter": 4
+  },
+  {
+    "hu": "Melyik minisztérium nevéhez kapcsolódik ez a szakterület: mezőgazdaság és élelmiszergazdaság?",
+    "ru": "С названием какого министерства связана эта сфера: сельское хозяйство и продовольственная экономика?",
+    "answer": "Agrár- és Élelmiszergazdaságért Felelős Minisztérium",
+    "translation": "Министерство сельского хозяйства и продовольственной экономики",
+    "wrong": [
+      "Honvédelmi Minisztérium",
+      "Miniszterelnökség"
+    ],
+    "id": 186,
+    "chapter": 4
+  },
+  {
+    "hu": "Ki vezeti ezt a minisztériumot a 2026. december 1-jei névsor szerint: Agrár- és Élelmiszergazdaságért Felelős Minisztérium?",
+    "ru": "Кто возглавляет это министерство по списку на 1 декабря 2026 года: Министерство сельского хозяйства и продовольственной экономики?",
+    "answer": "Bóna Szabolcs",
+    "translation": "Сабольч Бона",
+    "wrong": [
+      "Ruszin-Szendi Romulusz",
+      "Ruff Bálint"
+    ],
+    "id": 187,
+    "chapter": 4
+  },
+  {
+    "hu": "Melyik minisztérium nevéhez kapcsolódik ez a szakterület: rendészet és közbiztonság?",
+    "ru": "С названием какого министерства связана эта сфера: правопорядок и общественная безопасность?",
+    "answer": "Belügyminisztérium",
+    "translation": "Министерство внутренних дел",
+    "wrong": [
+      "Igazságügyi Minisztérium",
+      "Oktatási és Gyermekügyi Minisztérium"
+    ],
+    "id": 188,
+    "chapter": 4
+  },
+  {
+    "hu": "Ki vezeti ezt a minisztériumot a 2026. december 1-jei névsor szerint: Belügyminisztérium?",
+    "ru": "Кто возглавляет это министерство по списку на 1 декабря 2026 года: Министерство внутренних дел?",
+    "answer": "Pósfai Gábor",
+    "translation": "Габор Пошфаи",
+    "wrong": [
+      "Görög Márta",
+      "Lannert Judit"
+    ],
+    "id": 189,
+    "chapter": 4
+  },
+  {
+    "hu": "Melyik minisztérium nevéhez kapcsolódik ez a szakterület: egészségügy?",
+    "ru": "С названием какого министерства связана эта сфера: здравоохранение?",
+    "answer": "Egészségügyi Minisztérium",
+    "translation": "Министерство здравоохранения",
+    "wrong": [
+      "Közlekedési és Beruházási Minisztérium",
+      "Pénzügyminisztérium"
+    ],
+    "id": 190,
+    "chapter": 4
+  },
+  {
+    "hu": "Ki vezeti ezt a minisztériumot a 2026. december 1-jei névsor szerint: Egészségügyi Minisztérium?",
+    "ru": "Кто возглавляет это министерство по списку на 1 декабря 2026 года: Министерство здравоохранения?",
+    "answer": "Hegedűs Zsolt",
+    "translation": "Жолт Хегедюш",
+    "wrong": [
+      "Vitézy Dávid",
+      "Kármán András"
+    ],
+    "id": 191,
+    "chapter": 4
+  },
+  {
+    "hu": "Melyik minisztérium nevéhez kapcsolódik ez a szakterület: természetvédelem?",
+    "ru": "С названием какого министерства связана эта сфера: охрана природы?",
+    "answer": "Élő Környezetért Felelős Minisztérium",
+    "translation": "Министерство охраны живой природы",
+    "wrong": [
+      "Külügyminisztérium",
+      "Szociális és Családügyi Minisztérium"
+    ],
+    "id": 192,
+    "chapter": 4
+  },
+  {
+    "hu": "Ki vezeti ezt a minisztériumot a 2026. december 1-jei névsor szerint: Élő Környezetért Felelős Minisztérium?",
+    "ru": "Кто возглавляет это министерство по списку на 1 декабря 2026 года: Министерство охраны живой природы?",
+    "answer": "Gajdos László",
+    "translation": "Ласло Гайдош",
+    "wrong": [
+      "Orbán Anita",
+      "Kátai-Németh Vilmos"
+    ],
+    "id": 193,
+    "chapter": 4
+  },
+  {
+    "hu": "Melyik minisztérium nevéhez kapcsolódik ez a szakterület: gazdaság és energia?",
+    "ru": "С названием какого министерства связана эта сфера: экономика и энергетика?",
+    "answer": "Gazdasági és Energetikai Minisztérium",
+    "translation": "Министерство экономики и энергетики",
+    "wrong": [
+      "Miniszterelnökség",
+      "Társadalmi Kapcsolatokért és Kultúráért Felelős Minisztérium"
+    ],
+    "id": 194,
+    "chapter": 4
+  },
+  {
+    "hu": "Ki vezeti ezt a minisztériumot a 2026. december 1-jei névsor szerint: Gazdasági és Energetikai Minisztérium?",
+    "ru": "Кто возглавляет это министерство по списку на 1 декабря 2026 года: Министерство экономики и энергетики?",
+    "answer": "Kapitány István",
+    "translation": "Иштван Капитань",
+    "wrong": [
+      "Ruff Bálint",
+      "Tarr Zoltán"
+    ],
+    "id": 195,
+    "chapter": 4
+  },
+  {
+    "hu": "Melyik minisztérium nevéhez kapcsolódik ez a szakterület: honvédelem?",
+    "ru": "С названием какого министерства связана эта сфера: оборона?",
+    "answer": "Honvédelmi Minisztérium",
+    "translation": "Министерство обороны",
+    "wrong": [
+      "Oktatási és Gyermekügyi Minisztérium",
+      "Tudományos és Technológiai Minisztérium"
+    ],
+    "id": 196,
+    "chapter": 4
+  },
+  {
+    "hu": "Ki vezeti ezt a minisztériumot a 2026. december 1-jei névsor szerint: Honvédelmi Minisztérium?",
+    "ru": "Кто возглавляет это министерство по списку на 1 декабря 2026 года: Министерство обороны?",
+    "answer": "Ruszin-Szendi Romulusz",
+    "translation": "Ромулус Русин-Сенди",
+    "wrong": [
+      "Lannert Judit",
+      "Tanács Zoltán"
+    ],
+    "id": 197,
+    "chapter": 4
+  },
+  {
+    "hu": "Melyik minisztérium nevéhez kapcsolódik ez a szakterület: igazságügy?",
+    "ru": "С названием какого министерства связана эта сфера: юстиция?",
+    "answer": "Igazságügyi Minisztérium",
+    "translation": "Министерство юстиции",
+    "wrong": [
+      "Pénzügyminisztérium",
+      "Vidék- és Településfejlesztési Minisztérium"
+    ],
+    "id": 198,
+    "chapter": 4
+  },
+  {
+    "hu": "Ki vezeti ezt a minisztériumot a 2026. december 1-jei névsor szerint: Igazságügyi Minisztérium?",
+    "ru": "Кто возглавляет это министерство по списку на 1 декабря 2026 года: Министерство юстиции?",
+    "answer": "Görög Márta",
+    "translation": "Марта Гёрёг",
+    "wrong": [
+      "Kármán András",
+      "Lőrincz Viktória"
+    ],
+    "id": 199,
+    "chapter": 4
+  },
+  {
+    "hu": "Melyik minisztérium nevéhez kapcsolódik ez a szakterület: közlekedés és beruházások?",
+    "ru": "С названием какого министерства связана эта сфера: транспорт и инвестиции?",
+    "answer": "Közlekedési és Beruházási Minisztérium",
+    "translation": "Министерство транспорта и инвестиций",
+    "wrong": [
+      "Szociális és Családügyi Minisztérium",
+      "Agrár- és Élelmiszergazdaságért Felelős Minisztérium"
+    ],
+    "id": 200,
+    "chapter": 4
+  },
+  {
+    "hu": "Ki vezeti ezt a minisztériumot a 2026. december 1-jei névsor szerint: Közlekedési és Beruházási Minisztérium?",
+    "ru": "Кто возглавляет это министерство по списку на 1 декабря 2026 года: Министерство транспорта и инвестиций?",
+    "answer": "Vitézy Dávid",
+    "translation": "Давид Витези",
+    "wrong": [
+      "Kátai-Németh Vilmos",
+      "Bóna Szabolcs"
+    ],
+    "id": 201,
+    "chapter": 4
+  },
+  {
+    "hu": "Melyik minisztérium nevéhez kapcsolódik ez a szakterület: külpolitika?",
+    "ru": "С названием какого министерства связана эта сфера: внешняя политика?",
+    "answer": "Külügyminisztérium",
+    "translation": "Министерство иностранных дел",
+    "wrong": [
+      "Társadalmi Kapcsolatokért és Kultúráért Felelős Minisztérium",
+      "Belügyminisztérium"
+    ],
+    "id": 202,
+    "chapter": 4
+  },
+  {
+    "hu": "Ki vezeti ezt a minisztériumot a 2026. december 1-jei névsor szerint: Külügyminisztérium?",
+    "ru": "Кто возглавляет это министерство по списку на 1 декабря 2026 года: Министерство иностранных дел?",
+    "answer": "Orbán Anita",
+    "translation": "Анита Орбан",
+    "wrong": [
+      "Tarr Zoltán",
+      "Pósfai Gábor"
+    ],
+    "id": 203,
+    "chapter": 4
+  },
+  {
+    "hu": "Melyik minisztérium nevéhez kapcsolódik ez a szakterület: kormányzati koordináció?",
+    "ru": "С названием какого министерства связана эта сфера: координация работы правительства?",
+    "answer": "Miniszterelnökség",
+    "translation": "Канцелярия премьер-министра",
+    "wrong": [
+      "Tudományos és Technológiai Minisztérium",
+      "Egészségügyi Minisztérium"
+    ],
+    "id": 204,
+    "chapter": 4
+  },
+  {
+    "hu": "Ki vezeti ezt a minisztériumot a 2026. december 1-jei névsor szerint: Miniszterelnökség?",
+    "ru": "Кто возглавляет это министерство по списку на 1 декабря 2026 года: Канцелярия премьер-министра?",
+    "answer": "Ruff Bálint",
+    "translation": "Балинт Руфф",
+    "wrong": [
+      "Tanács Zoltán",
+      "Hegedűs Zsolt"
+    ],
+    "id": 205,
+    "chapter": 4
+  },
+  {
+    "hu": "Melyik minisztérium nevéhez kapcsolódik ez a szakterület: oktatás és gyermekügy?",
+    "ru": "С названием какого министерства связана эта сфера: образование и вопросы, связанные с детьми?",
+    "answer": "Oktatási és Gyermekügyi Minisztérium",
+    "translation": "Министерство образования и по делам детей",
+    "wrong": [
+      "Vidék- és Településfejlesztési Minisztérium",
+      "Élő Környezetért Felelős Minisztérium"
+    ],
+    "id": 206,
+    "chapter": 4
+  },
+  {
+    "hu": "Ki vezeti ezt a minisztériumot a 2026. december 1-jei névsor szerint: Oktatási és Gyermekügyi Minisztérium?",
+    "ru": "Кто возглавляет это министерство по списку на 1 декабря 2026 года: Министерство образования и по делам детей?",
+    "answer": "Lannert Judit",
+    "translation": "Юдит Ланнерт",
+    "wrong": [
+      "Lőrincz Viktória",
+      "Gajdos László"
+    ],
+    "id": 207,
+    "chapter": 4
+  },
+  {
+    "hu": "Melyik minisztérium nevéhez kapcsolódik ez a szakterület: állami pénzügyek?",
+    "ru": "С названием какого министерства связана эта сфера: государственные финансы?",
+    "answer": "Pénzügyminisztérium",
+    "translation": "Министерство финансов",
+    "wrong": [
+      "Agrár- és Élelmiszergazdaságért Felelős Minisztérium",
+      "Gazdasági és Energetikai Minisztérium"
+    ],
+    "id": 208,
+    "chapter": 4
+  },
+  {
+    "hu": "Ki vezeti ezt a minisztériumot a 2026. december 1-jei névsor szerint: Pénzügyminisztérium?",
+    "ru": "Кто возглавляет это министерство по списку на 1 декабря 2026 года: Министерство финансов?",
+    "answer": "Kármán András",
+    "translation": "Андраш Карман",
+    "wrong": [
+      "Bóna Szabolcs",
+      "Kapitány István"
+    ],
+    "id": 209,
+    "chapter": 4
+  },
+  {
+    "hu": "Melyik minisztérium nevéhez kapcsolódik ez a szakterület: szociális és családügy?",
+    "ru": "С названием какого министерства связана эта сфера: социальные вопросы и семейная политика?",
+    "answer": "Szociális és Családügyi Minisztérium",
+    "translation": "Министерство социальных вопросов и по делам семьи",
+    "wrong": [
+      "Belügyminisztérium",
+      "Honvédelmi Minisztérium"
+    ],
+    "id": 210,
+    "chapter": 4
+  },
+  {
+    "hu": "Ki vezeti ezt a minisztériumot a 2026. december 1-jei névsor szerint: Szociális és Családügyi Minisztérium?",
+    "ru": "Кто возглавляет это министерство по списку на 1 декабря 2026 года: Министерство социальных вопросов и по делам семьи?",
+    "answer": "Kátai-Németh Vilmos",
+    "translation": "Вильмош Катаи-Немет",
+    "wrong": [
+      "Pósfai Gábor",
+      "Ruszin-Szendi Romulusz"
+    ],
+    "id": 211,
+    "chapter": 4
+  },
+  {
+    "hu": "Melyik minisztérium nevéhez kapcsolódik ez a szakterület: kultúra és társadalmi kapcsolatok?",
+    "ru": "С названием какого министерства связана эта сфера: культура и общественные связи?",
+    "answer": "Társadalmi Kapcsolatokért és Kultúráért Felelős Minisztérium",
+    "translation": "Министерство общественных связей и культуры",
+    "wrong": [
+      "Egészségügyi Minisztérium",
+      "Igazságügyi Minisztérium"
+    ],
+    "id": 212,
+    "chapter": 4
+  },
+  {
+    "hu": "Ki vezeti ezt a minisztériumot a 2026. december 1-jei névsor szerint: Társadalmi Kapcsolatokért és Kultúráért Felelős Minisztérium?",
+    "ru": "Кто возглавляет это министерство по списку на 1 декабря 2026 года: Министерство общественных связей и культуры?",
+    "answer": "Tarr Zoltán",
+    "translation": "Золтан Тарр",
+    "wrong": [
+      "Hegedűs Zsolt",
+      "Görög Márta"
+    ],
+    "id": 213,
+    "chapter": 4
+  },
+  {
+    "hu": "Melyik minisztérium nevéhez kapcsolódik ez a szakterület: tudomány és technológia?",
+    "ru": "С названием какого министерства связана эта сфера: наука и технологии?",
+    "answer": "Tudományos és Technológiai Minisztérium",
+    "translation": "Министерство науки и технологий",
+    "wrong": [
+      "Élő Környezetért Felelős Minisztérium",
+      "Közlekedési és Beruházási Minisztérium"
+    ],
+    "id": 214,
+    "chapter": 4
+  },
+  {
+    "hu": "Ki vezeti ezt a minisztériumot a 2026. december 1-jei névsor szerint: Tudományos és Technológiai Minisztérium?",
+    "ru": "Кто возглавляет это министерство по списку на 1 декабря 2026 года: Министерство науки и технологий?",
+    "answer": "Tanács Zoltán",
+    "translation": "Золтан Танач",
+    "wrong": [
+      "Gajdos László",
+      "Vitézy Dávid"
+    ],
+    "id": 215,
+    "chapter": 4
+  },
+  {
+    "hu": "Melyik minisztérium nevéhez kapcsolódik ez a szakterület: vidék- és településfejlesztés?",
+    "ru": "С названием какого министерства связана эта сфера: развитие сельских территорий и населённых пунктов?",
+    "answer": "Vidék- és Településfejlesztési Minisztérium",
+    "translation": "Министерство развития сельских территорий и населённых пунктов",
+    "wrong": [
+      "Gazdasági és Energetikai Minisztérium",
+      "Külügyminisztérium"
+    ],
+    "id": 216,
+    "chapter": 4
+  },
+  {
+    "hu": "Ki vezeti ezt a minisztériumot a 2026. december 1-jei névsor szerint: Vidék- és Településfejlesztési Minisztérium?",
+    "ru": "Кто возглавляет это министерство по списку на 1 декабря 2026 года: Министерство развития сельских территорий и населённых пунктов?",
+    "answer": "Lőrincz Viktória",
+    "translation": "Виктория Лёринц",
+    "wrong": [
+      "Kapitány István",
+      "Orbán Anita"
+    ],
+    "id": 217,
+    "chapter": 4
+  },
+  {
+    "hu": "Ki Magyarország köztársasági elnöke 2026. december 1-jén?",
+    "ru": "Кто президент Венгрии на 1 декабря 2026 года?",
+    "answer": "Baka András.",
+    "translation": "Андраш Бака.",
+    "wrong": [
+      "Magyar Péter.",
+      "Ruff Bálint."
+    ],
+    "writtenAliases": [
+      "dr. Baka András",
+      "András Baka"
+    ],
+    "id": 218,
+    "chapter": 4
+  },
+  {
+    "hu": "Mikor lépett hivatalba Baka András köztársasági elnök?",
+    "ru": "Когда президент Андраш Бака вступил в должность?",
+    "answer": "2026. augusztus 19-én.",
+    "translation": "19 августа 2026 года.",
+    "wrong": [
+      "2026. május 13-án.",
+      "2026. szeptember 1-jén."
+    ],
+    "writtenAliases": [
+      "2026. augusztus 19.",
+      "2026 augusztus 19",
+      "augusztus 19-én"
+    ],
+    "id": 219,
+    "chapter": 4
   }
 ]
