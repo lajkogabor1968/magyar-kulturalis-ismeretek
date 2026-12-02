@@ -1,4 +1,4 @@
-import {writingPractice, matchesAnswer, answerFeedback} from './written.js?v=20261201-instant6';
+import {writingPractice, matchesAnswer, answerFeedback} from './written.js?v=20261202-audio2';
 import {controls, stopReading} from './reading-audio.js?v=1';
 const app = document.querySelector('#app');
 const PDF = 'https://kormanyhivatalok.hu/sites/default/files/2026-09/kiv_segedanyag_bfkh_honlapra_aug.pdf';
@@ -118,8 +118,10 @@ function quiz(c){
     if(!state){intro();return;} if(state.at===n){review();return;}
     const i=state.at,q=question(state.ids[i]),answered=state.picks.length>i;
     holder.innerHTML=(final?back():'')+'<section class="pane quizbox"><p class="eyebrow">'+(final?'Итоговый тест':'Тест по теме')+' · '+(i+1)+' / '+n+'</p><progress max="'+n+'" value="'+i+'" aria-label="Завершённые вопросы"></progress><h2>'+hu(q.hu)+'</h2>'+(!final?'<details><summary>Перевод вопроса</summary><p>'+escape(q.ru)+'</p></details>':'')+'<div class="choices">'+state.orders[i].map(k=>'<button type="button" data-choice="'+k+'" '+(answered?'disabled':'')+' class="'+(answered?(k===0?'correct':k===state.picks[i]?'wrong':''):'')+'">'+hu(choices(q)[k])+'</button>').join('')+'</div><div id="message" aria-live="polite"></div></section>';
+    stopReading();
+    holder.querySelector('h2').after(controls(q.hu));
     function next(){state.at++;persist();draw();holder.querySelector('h2')?.scrollIntoView({block:'center'});}
-    if(answered){get('message').innerHTML='<div class="feedback '+(state.picks[i]===0?'':'error')+'"><strong>'+(state.picks[i]===0?'Верно.':'Правильный ответ:')+'</strong> '+hu(q.answer)+'<br>'+escape(q.translation)+'</div>'+button('next',i+1===n?'Показать результат':'Следующий вопрос →','primary');get('next').onclick=next;}
+    if(answered){get('message').innerHTML='<div class="feedback '+(state.picks[i]===0?'':'error')+'"><strong>'+(state.picks[i]===0?'Верно.':'Правильный ответ:')+'</strong> '+hu(q.answer)+'<br>'+escape(q.translation)+'</div>'+button('next',i+1===n?'Показать результат':'Следующий вопрос →','primary');get('message').querySelector('.feedback').append(controls(q.answer));get('next').onclick=next;}
     else holder.querySelectorAll('[data-choice]').forEach(el=>el.onclick=()=>{if(state.picks.length!==i)return;state.picks.push(Number(el.dataset.choice));persist();draw();get('next').focus();});
   }
   draw();
@@ -137,9 +139,10 @@ function allQuestions(){
   layout(back()+'<h1 class="page-title">Все вопросы · '+list.length+'</h1><p>Введите ответы по-венгерски. Можно возвращаться к заданию: ответы сохраняются на этом устройстве.</p><div class="pane"><p id="all-count" role="status"></p><div class="actions">'+button('all-check','Проверить ответы','primary')+button('all-reset','Очистить ответы')+'</div><p id="all-result" aria-live="polite"></p><nav aria-label="Темы">'+course.chapters.map(ch=>'<button type="button" data-jump="'+ch.id+'">'+escape(ch.ru)+'</button>').join(' ')+'</nav></div>'+course.chapters.map(ch=>'<section class="pane" id="all-ch-'+ch.id+'"><h2>'+hu(ch.hu)+'</h2><p>'+escape(ch.ru)+'</p>'+list.filter(q=>q.chapter===ch.id).map(q=>'<div class="passage"><h3><label for="all-entry-'+q.id+'">'+hu((list.indexOf(q)+1)+'. '+q.hu)+'</label></h3><details><summary>Перевод вопроса</summary><p>'+escape(q.ru)+'</p></details><textarea id="all-entry-'+q.id+'" data-all-entry="'+q.id+'" lang="hu" rows="2" maxlength="1000" placeholder="Írd ide a válaszodat!">'+escape(answers[q.id]||'')+'</textarea><button type="button" data-all-check="'+q.id+'">Проверить ответ</button><div id="all-feedback-'+q.id+'" aria-live="polite" hidden></div></div>').join('')+'</section>').join('')+'<div class="actions">'+button('all-check-bottom','Проверить ответы','primary')+'</div>');
   function progress(){get('all-count').textContent='Заполнено: '+count()+' / '+list.length;}
   progress();
+  list.forEach(q=>get('all-entry-'+q.id).before(controls(q.hu)));
   app.querySelectorAll('[data-jump]').forEach(b=>b.onclick=()=>get('all-ch-'+b.dataset.jump).scrollIntoView({block:'start'}));
   app.querySelectorAll('[data-all-entry]').forEach(input=>input.oninput=()=>{answers[input.dataset.allEntry]=input.value;persist();progress();get('all-feedback-'+input.dataset.allEntry).hidden=true;get('all-result').textContent='';});
-  function checkOne(q){const v=String(answers[q.id]||'');if(!v.trim()){get('all-entry-'+q.id).focus();return false;}const f=get('all-feedback-'+q.id);f.hidden=false;f.className='feedback';f.innerHTML=answerFeedback(q,v,escape,hu);return matchesAnswer(q,v);}
+  function checkOne(q){const v=String(answers[q.id]||'');if(!v.trim()){get('all-entry-'+q.id).focus();return false;}const f=get('all-feedback-'+q.id);f.hidden=false;f.className='feedback';f.innerHTML=answerFeedback(q,v,escape,hu);f.append(controls(q.answer));return matchesAnswer(q,v);}
   app.querySelectorAll('[data-all-check]').forEach(b=>b.onclick=()=>checkOne(list.find(q=>q.id===Number(b.dataset.allCheck))));
   function check(){let matched=0;for(const q of list)if(String(answers[q.id]||'').trim()&&checkOne(q))matched++;get('all-result').textContent='Совпало с образцом: '+matched+' / '+count()+' заполненных. Другие правильные формулировки сравните по смыслу.';get('all-result').scrollIntoView({block:'center'});}
   get('all-check').onclick=check;get('all-check-bottom').onclick=check;
@@ -215,6 +218,7 @@ function customQuiz(){
     if(!state){setup();return;}
     if(state.done){review();return;}
     layout(back()+'<section class="pane"><h1>Тренировочный тест</h1><p id="custom-progress" role="status"></p><progress id="custom-bar" max="'+state.items.length+'" value="0"></progress><p>В письменных заданиях отвечайте по-венгерски. Проверяйте каждый ответ сразу. После проверки ответ фиксируется.</p><details><summary>Венгерские буквы</summary><p>Нажмите на букву после выбора поля ответа.</p><div class="actions">'+[...'áéíóöőúüű'].map(ch=>'<button type="button" data-accent="'+ch+'">'+ch+'</button>').join('')+'</div></details><form id="custom-form">'+state.items.map((item,i)=>{const q=byId.get(item.id);return '<section class="passage"><h3>'+hu((i+1)+'. '+q.hu)+'</h3>'+(state.hints?'<details><summary>Перевод вопроса</summary><p>'+escape(q.ru)+'</p></details>':'')+(item.kind==='choice'?'<fieldset><legend>Выберите ответ</legend>'+item.order.map(k=>'<label style="display:block;padding:.4rem"><input type="radio" name="q'+i+'" data-i="'+i+'" value="'+k+'" '+(state.answers[i]===String(k)?'checked':'')+'> '+hu([q.answer,...q.wrong][k])+'</label>').join('')+'</fieldset>':'<label for="custom-answer-'+i+'">Ваш ответ:</label><textarea id="custom-answer-'+i+'" data-i="'+i+'" lang="hu" rows="2" maxlength="1000" spellcheck="false" placeholder="Írd ide a válaszodat!">'+escape(state.answers[i])+'</textarea>')+'<button type="button" data-custom-check="'+i+'">Проверить ответ</button><div id="custom-feedback-'+i+'" aria-live="polite" hidden></div></section>';}).join('')+'<div class="actions"><button type="submit" class="primary">Сдать и проверить тест</button>'+button('custom-config','Изменить темы')+'</div></form></section>');
+    app.querySelectorAll('#custom-form > section > h3').forEach((h,i)=>h.after(controls(byId.get(state.items[i].id).hu)));
     if(!Array.isArray(state.checked))state.checked=[];
     function checkOne(i){
       const v=state.answers[i],item=state.items[i],q=byId.get(item.id);
@@ -224,6 +228,7 @@ function customQuiz(){
       const b=app.querySelector('[data-custom-check="'+i+'"]');b.disabled=true;
       const f=get('custom-feedback-'+i);f.hidden=false;f.className='feedback';
       f.innerHTML=item.kind==='written'?answerFeedback(q,v,escape,hu):'<strong>'+(v==='0'?'✓ Верно':'✗ Неверно')+'</strong><p>'+hu(q.answer)+'</p><p>'+escape(q.translation)+'</p>';
+      f.append(controls(q.answer));
       remember();
     }
     app.querySelectorAll('[data-custom-check]').forEach(b=>b.onclick=()=>checkOne(Number(b.dataset.customCheck)));
