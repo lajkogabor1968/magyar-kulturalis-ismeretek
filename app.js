@@ -1,4 +1,5 @@
 import {writingPractice, matchesAnswer, answerFeedback} from './written.js?v=20261201-instant6';
+import {controls, stopReading} from './reading-audio.js?v=1';
 const app = document.querySelector('#app');
 const PDF = 'https://kormanyhivatalok.hu/sites/default/files/2026-09/kiv_segedanyag_bfkh_honlapra_aug.pdf';
 const INFO = 'https://kormanyhivatalok.hu/sites/default/files/2025-01/magyar-kulturalis-ismereti-vizsga-tajekoztato.pdf';
@@ -23,6 +24,7 @@ const base = c => '#/tema/'+c.slug+'/';
 const back = () => link('#/','← Все темы','breadcrumb');
 const best = id => typeof save.best?.[id] === 'number' ? save.best[id]+'%' : '—';
 function layout(html) {
+  stopReading();
   app.innerHTML = html;
   if (!storageOK) app.insertAdjacentHTML('afterbegin','<p role="status">Сохранение на устройстве недоступно. Курс работает до закрытия страницы.</p>');
 }
@@ -48,8 +50,11 @@ function topic(c,tab) {
     const apply=()=>{panel.querySelectorAll('.translate').forEach(x=>x.hidden=!get('ru').checked);};
     for(const key of ['ru']) get(key).onchange=()=>{save[key]=get(key).checked;persist();apply();};
     apply();
+    panel.querySelectorAll('article .passage .hu').forEach(p=>p.after(controls(p.textContent)));
+    panel.querySelectorAll('article').forEach((article,i)=>article.querySelector('h3').after(controls(c.units[i].lines.map(l=>l.hu).join(' '))));
   } else if(tab==='words'){
     panel.innerHTML='<div class="pane"><h2>Словарь темы</h2><table class="lex"><thead><tr><th lang="hu">Magyar</th><th>Русский</th></tr></thead><tbody>'+c.words.map(([h,r])=>'<tr><td>'+hu(h)+'</td><td>'+escape(r)+'</td></tr>').join('')+'</tbody></table></div>'+link(base(c)+'cards','К карточкам →','button primary');
+    panel.querySelectorAll('tbody tr td:first-child').forEach(td=>td.append(controls(td.textContent)));
   } else if(tab==='cards') flash(c);
   else if(tab==='written'||tab==='paper') written(c,tab==='paper');
   else quiz(c);
@@ -61,8 +66,10 @@ function flash(c) {
   function draw(){
     const q=list[i];
     get('panel').innerHTML='<div class="pane quizbox"><p class="eyebrow">Письменная практика · '+(i+1)+' / '+list.length+'</p><h2>'+hu(q.hu)+'</h2><details><summary>Перевод вопроса</summary><p>'+escape(q.ru)+'</p></details><p><label for="writing">Попробуйте ответить по-венгерски. Затем сравните с образцом.</label></p><textarea lang="hu" id="writing" rows="2"></textarea><div class="actions">'+button('show','Проверить ответ','primary')+'</div><div id="model" hidden class="feedback"><strong>Возможный ответ</strong><p>'+hu(q.answer)+'</p><p>'+escape(q.translation)+'</p><small>Допустимы другие верные формулировки.</small></div><div class="actions">'+button('prev','← Назад')+button('nextcard',i===list.length-1?'С начала ↺':'Дальше →')+'</div></div>'+link(base(c)+'test','К тесту по теме →','button');
+    stopReading();
+    get('panel').querySelector('h2').after(controls(q.hu));
     get('prev').disabled=i===0;
-    get('show').onclick=()=>{const v=get('writing').value.trim();if(!v){get('writing').focus();return;}get('model').innerHTML=answerFeedback(q,v,escape,hu);get('model').hidden=false;get('show').hidden=true;get('writing').readOnly=true;};
+    get('show').onclick=()=>{const v=get('writing').value.trim();if(!v){get('writing').focus();return;}get('model').innerHTML=answerFeedback(q,v,escape,hu);get('model').hidden=false;get('model').append(controls(q.answer));get('show').hidden=true;get('writing').readOnly=true;};
     const go=j=>{i=j;save[key]=i;persist();draw();get('writing').focus();};
     get('prev').onclick=()=>go(i-1);get('nextcard').onclick=()=>go((i+1)%list.length);
   }
