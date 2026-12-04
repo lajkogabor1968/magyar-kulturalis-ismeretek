@@ -13,3 +13,5 @@
  .ruled{height:13mm;border-top:1px dotted #888;border-bottom:1px dotted #888;background:none}
  .paper-sheet h2{font-size:16pt}
 }
+
+.reading-controls{display:flex;flex-wrap:wrap;gap:.45rem;align-items:center;margin:.35rem 0 .75rem}.reading-controls button{min-height:44px;font-size:.88rem;padding:.38rem .65rem}.reading-controls small{color:var(--soft);font-size:.84rem;min-height:1em}.reading-controls small:empty{display:none}.switches+.reading-controls{padding:.75rem;border:1px solid var(--rule);border-radius:.7rem}.reading-controls button:first-child{font-weight:650}@media print{.reading-controls{display:none}}

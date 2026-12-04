@@ -1,4 +1,4 @@
-import {controls, stopReading} from './reading-audio.js?v=1';
+import {controls, stopReading} from './reading-audio.js?v=20261204-culture';
 // A typed answer may be correct even when it uses phrasing outside the alias list.
 const normal = s => s.normalize('NFC').toLocaleLowerCase('hu').replace(/[.,!?;:()„”"]/g,' ').replace(/[‐‑–—-]/g,' ').trim().replace(/\s+/g,' ');
 export function matchesAnswer(q,v){

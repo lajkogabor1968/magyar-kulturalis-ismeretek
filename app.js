@@ -1,5 +1,5 @@
-import {writingPractice, matchesAnswer, answerFeedback} from './written.js?v=20261202-audio2';
-import {controls, stopReading} from './reading-audio.js?v=1';
+import {writingPractice, matchesAnswer, answerFeedback} from './written.js?v=20261204-culture';
+import {controls, stopReading} from './reading-audio.js?v=20261204-culture';
 const app = document.querySelector('#app');
 const PDF = 'https://kormanyhivatalok.hu/sites/default/files/2026-09/kiv_segedanyag_bfkh_honlapra_aug.pdf';
 const INFO = 'https://kormanyhivatalok.hu/sites/default/files/2025-01/magyar-kulturalis-ismereti-vizsga-tajekoztato.pdf';
@@ -50,8 +50,10 @@ function topic(c,tab) {
     const apply=()=>{panel.querySelectorAll('.translate').forEach(x=>x.hidden=!get('ru').checked);};
     for(const key of ['ru']) get(key).onchange=()=>{save[key]=get(key).checked;persist();apply();};
     apply();
-    panel.querySelectorAll('article .passage .hu').forEach(p=>p.after(controls(p.textContent)));
-    panel.querySelectorAll('article').forEach((article,i)=>article.querySelector('h3').after(controls(c.units[i].lines.map(l=>l.hu).join(' '))));
+    const sectionParts = u => [u.hu,...u.lines.map(l=>l.hu)];
+    panel.querySelector('.switches').after(controls([c.hu,...c.units.flatMap(sectionParts)],{label:'Слушать всю тему',name:'Слушать всю тему'}));
+    panel.querySelectorAll('article .passage .hu').forEach(p=>p.after(controls(p.textContent,{name:'Слушать предложение'})));
+    panel.querySelectorAll('article').forEach((article,i)=>article.querySelector('h3').after(controls(sectionParts(c.units[i]),{label:'Слушать раздел',name:'Слушать раздел: '+c.units[i].ru})));
   } else if(tab==='words'){
     panel.innerHTML='<div class="pane"><h2>Словарь темы</h2><table class="lex"><thead><tr><th lang="hu">Magyar</th><th>Русский</th></tr></thead><tbody>'+c.words.map(([h,r])=>'<tr><td>'+hu(h)+'</td><td>'+escape(r)+'</td></tr>').join('')+'</tbody></table></div>'+link(base(c)+'cards','К карточкам →','button primary');
     panel.querySelectorAll('tbody tr td:first-child').forEach(td=>td.append(controls(td.textContent)));
