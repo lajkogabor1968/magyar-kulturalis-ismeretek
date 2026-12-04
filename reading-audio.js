@@ -3,11 +3,12 @@ const origin='https://lajkogabor1968.github.io/magyar-orosz/';
 const pathPattern=/^audio\/elevenlabs\/[a-f0-9]{32}\.mp3$/;
 const clean=t=>String(t).normalize('NFC').replace(/\s+/gu,' ').trim();
 const key=text=>JSON.stringify(['female',text]);
-let media=null, generation=0, statusNode=null, manifestRequest=null;
+let media=null, generation=0, statusNode=null, manifestRequest=null, cachedClips=null;
 function manifest(){
  if(!manifestRequest)manifestRequest=fetch(origin+'audio/elevenlabs-pilot.js?culture='+Math.floor(Date.now()/60000),{cache:'no-store',credentials:'omit'})
   .then(r=>{if(!r.ok)throw Error('audio index');return r.text();})
   .then(data=>JSON.parse(data.replace(/^window\.TanuloElevenLabsPilot\s*=\s*/,'').trim().replace(/;$/,'')).clips)
+  .then(clips=>cachedClips=clips||{})
   .catch(()=>{manifestRequest=null;return {};});
  return manifestRequest;
 }
@@ -27,7 +28,7 @@ export async function readHungarian(text,rate,status){
  const alive=()=>token===generation&&status.isConnected;
  const show=s=>{if(alive())status.textContent=s;};
  show('Подготовка аудио…');
- const clips=await manifest();
+ const clips=cachedClips||await manifest();
  if(!alive())return;
  let at=0, usedFallback=false;
  const a=new Audio();
@@ -65,7 +66,7 @@ export async function readHungarian(text,rate,status){
   a.src=origin+source;
   a.defaultPlaybackRate=rate/.94;
   a.playbackRate=rate/.94;
-  try{a.play().catch(fail);}catch{fail();}
+  try{a.play().catch(error=>{if(error?.name==='NotAllowedError'){if(!alive()||settled)return;settled=true;media=null;statusNode=null;show('Браузер заблокировал запуск. Нажмите «Слушать» ещё раз.');return;}fail();});}catch{fail();}
  }
  play();
 }
@@ -81,3 +82,4 @@ export function controls(text,{label='Слушать',name=label}={}){
 }
 window.addEventListener('pagehide',stopReading);
 window.speechSynthesis?.getVoices();
+void manifest();
