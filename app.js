@@ -114,7 +114,13 @@ function quiz(c){
     const correct=state.picks.filter(p=>p===0).length;
     const percent=Math.round(correct*100/n);save.best[id]=Math.max(save.best[id]||0,percent);persist();
     holder.innerHTML=(final?back():'')+'<section class="pane quizbox"><p class="eyebrow">Тест завершён</p><h2>'+correct+' из '+n+' · '+percent+'%</h2><p>Лучший результат на этом устройстве: '+best(id)+'.</p><div class="actions">'+button('again','Новый вариант','primary')+link(c&&c.id<6?base(course.chapters[c.id])+'read':final?'#/':'#/final',c&&c.id<6?'Следующая тема →':final?'К темам':'К итоговому тесту →','button')+'</div><h3>Разбор ответов</h3>'+state.ids.map((k,i)=>{const q=question(k),p=state.picks[i],ch=course.chapters[q.chapter-1];return '<div class="passage"><strong>'+(p===0?'✓ Верно':'✗ Ошибка')+'</strong><p>'+hu(q.hu)+'</p><small>'+escape(q.ru)+'</small>'+(p===0?'':'<p>Ваш ответ: '+hu(choices(q)[p])+'</p>')+'<p>Правильный ответ: <strong>'+hu(q.answer)+'</strong><br>'+escape(q.translation)+'</p>'+link(base(ch)+'read','Повторить тему '+ch.id,'minor')+'</div>';}).join('')+'</section>';
-    get('again').onclick=begin;
+    holder.querySelectorAll('.passage').forEach((item,i)=>{
+      const q=question(state.ids[i]);
+      item.querySelector('p').after(controls(q.hu,{label:'Слушать вопрос',name:'Слушать вопрос '+(i+1)}));
+      const answer=item.querySelector('a');
+      answer.before(controls(q.answer,{label:'Слушать образец',name:'Слушать образец ответа '+(i+1)}));
+    });
+    get('again').onclick=()=>{stopReading();begin();};
   }
   function draw(){
     if(!state){intro();return;} if(state.at===n){review();return;}
