@@ -1,4 +1,7 @@
 import {controls, stopReading} from './reading-audio.js?v=20261204-culture';
+// The Russian study aid is a native, keyboard-operable disclosure.
+export const translation = (text, esc, {label='Перевод на русский', line=false, name=''}={}) =>
+  '<details class="russian-translation'+(line?' ru-line':'')+'"><summary'+(name?' aria-label="'+esc(name)+'"':'')+'>'+label+'</summary><p lang="ru">'+esc(text)+'</p></details>';
 // A typed answer may be correct even when it uses phrasing outside the alias list.
 const normal = s => s.normalize('NFC').toLocaleLowerCase('hu').replace(/[.,!?;:()„”"]/g,' ').replace(/[‐‑–—-]/g,' ').trim().replace(/\s+/g,' ');
 export function matchesAnswer(q,v){
@@ -8,7 +11,7 @@ export function matchesAnswer(q,v){
 }
 export function answerFeedback(q,v,esc,hu){
   const ok=matchesAnswer(q,v);
-  return '<strong>'+(ok?'✓ Верно · Helyes':'Сравните по смыслу · Ellenőrizd a jelentést')+'</strong><p>Образец: '+hu(q.answer)+'</p><p>'+esc(q.translation)+'</p>'+(!ok?'<small>Другие верные формулировки тоже возможны. Автоматическая проверка не оценивает смысл всех свободных ответов.</small>':'');
+  return '<strong>'+(ok?'✓ Верно · Helyes':'Сравните по смыслу · Ellenőrizd a jelentést')+'</strong><p>Образец: '+hu(q.answer)+'</p>'+translation(q.translation,esc,{label:'Перевод ответа'})+(!ok?'<small>Другие верные формулировки тоже возможны. Автоматическая проверка не оценивает смысл всех свободных ответов.</small>':'');
 }
 export function writingPractice({holder, c, chapters, cards, save, persist, esc, hu, link, shuffle, paper}) {
   const final=!c, n=final?12:6, key=(paper?'paper-':'typed-')+(c?.slug||'final');
@@ -32,14 +35,14 @@ export function writingPractice({holder, c, chapters, cards, save, persist, esc,
   function auto(i){const q=question(i);return matchesAnswer(q,state.entries[i]);}
   function reviewItem(i){
     const q=question(i),recognized=auto(i);
-    return '<div class="passage"><h3>'+hu(q.hu)+'</h3><p>'+esc(q.ru)+'</p><p>Ваш ответ: '+hu(state.entries[i])+'</p><p>Образец: <strong>'+hu(q.answer)+'</strong><br>'+esc(q.translation)+'</p><p>'+(recognized?'✓ Ответ совпал с образцом.':state.overrides[i]?'✓ Вы засчитали свой вариант.':'Проверьте смысл: формулировка отличается от образца.')+'</p>'+(!recognized&&state.entries[i].trim()?btn('override-'+i,state.overrides[i]?'Отменить самозачёт':'Мой ответ верен по смыслу'):'')+'</div>';
+    return '<div class="passage"><h3>'+hu(q.hu)+'</h3>'+translation(q.ru,esc,{label:'Перевод вопроса'})+'<p>Ваш ответ: '+hu(state.entries[i])+'</p><p>Образец: <strong>'+hu(q.answer)+'</strong></p>'+translation(q.translation,esc,{label:'Перевод ответа'})+'<p>'+(recognized?'✓ Ответ совпал с образцом.':state.overrides[i]?'✓ Вы засчитали свой вариант.':'Проверьте смысл: формулировка отличается от образца.')+'</p>'+(!recognized&&state.entries[i].trim()?btn('override-'+i,state.overrides[i]?'Отменить самозачёт':'Мой ответ верен по смыслу'):'')+'</div>';
   }
   function wireOverride(i){bind('override-'+i,()=>{state.overrides[i]=!state.overrides[i];remember();draw();});}
   function results(){
     const matched=state.ids.filter((_,i)=>auto(i)).length;
     const checked=state.ids.filter((_,i)=>!auto(i)&&state.overrides[i]).length;
     holder.innerHTML=back+'<section class="pane quizbox"><p class="eyebrow">'+title+'</p><h2>Результат: '+(matched+checked)+' из '+n+'</h2><p>Автоматически засчитано: '+matched+'. По вашей самопроверке: '+checked+'.</p>'+state.ids.map((_,i)=>reviewItem(i)).join('')+'<div class="actions">'+btn('again-written','Новый вариант',true)+link('#/','К темам','button')+'</div></section>';
-    holder.querySelectorAll('.passage').forEach((p,i)=>{p.querySelector('h3').after(controls(question(i).hu));p.append(controls(question(i).answer));});
+    holder.querySelectorAll('.passage').forEach((p,i)=>{p.querySelector('h3 + .russian-translation').after(controls(question(i).hu));p.append(controls(question(i).answer));});
     state.ids.forEach((_,i)=>wireOverride(i));bind('again-written',begin);
   }
   function sheet(){
@@ -55,8 +58,8 @@ export function writingPractice({holder, c, chapters, cards, save, persist, esc,
     stopReading();
     if(paper){sheet();return;} if(state.at===n){results();return;}
     const i=state.at,q=question(i);
-    holder.innerHTML=back+'<section class="pane quizbox"><p class="eyebrow">'+title+' · '+(i+1)+' / '+n+'</p><progress max="'+n+'" value="'+i+'" aria-label="Отвечено"></progress><h2>'+hu(q.hu)+'</h2>'+(!final?'<details><summary>Перевод вопроса</summary><p>'+esc(q.ru)+'</p></details>':'')+(state.locked?'<div aria-live="polite">'+reviewItem(i)+'</div>'+btn('typed-next',i+1===n?'Показать результат':'Следующий вопрос →',true):'<form id="typed-form"><p><label for="typed-input">Напишите ответ по-венгерски.</label></p><textarea required maxlength="1000" lang="hu" autocapitalize="sentences" autocomplete="off" spellcheck="false" rows="2" id="typed-input">'+esc(state.entries[i])+'</textarea>'+accents+'<div class="actions"><button class="primary" type="submit" id="typed-send">'+'Проверить ответ'+'</button></div></form>')+'</section>';
-    holder.querySelector('h2').after(controls(q.hu));
+    holder.innerHTML=back+'<section class="pane quizbox"><p class="eyebrow">'+title+' · '+(i+1)+' / '+n+'</p><progress max="'+n+'" value="'+i+'" aria-label="Отвечено"></progress><h2>'+hu(q.hu)+'</h2>'+(!final?translation(q.ru,esc,{label:'Перевод вопроса'}):'')+(state.locked?'<div aria-live="polite">'+reviewItem(i)+'</div>'+btn('typed-next',i+1===n?'Показать результат':'Следующий вопрос →',true):'<form id="typed-form"><p><label for="typed-input">Напишите ответ по-венгерски.</label></p><textarea required maxlength="1000" lang="hu" autocapitalize="sentences" autocomplete="off" spellcheck="false" rows="2" id="typed-input">'+esc(state.entries[i])+'</textarea>'+accents+'<div class="actions"><button class="primary" type="submit" id="typed-send">'+'Проверить ответ'+'</button></div></form>')+'</section>';
+    (holder.querySelector('h2 + .russian-translation')||holder.querySelector('h2')).after(controls(q.hu));
     if(state.locked)holder.querySelector('.passage').append(controls(q.answer));
     function advance(){state.at++;state.locked=false;remember();draw();const focus=el('typed-input')||holder.querySelector('h2');if(focus){focus.tabIndex=focus.tagName==='TEXTAREA'?0:-1;focus.focus();}}
     if(state.locked){wireOverride(i);bind('typed-next',advance);return;}

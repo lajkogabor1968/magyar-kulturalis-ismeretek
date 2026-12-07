@@ -15,3 +15,5 @@
 }
 
 .reading-controls{display:flex;flex-wrap:wrap;gap:.45rem;align-items:center;margin:.35rem 0 .75rem}.reading-controls button{min-height:44px;font-size:.88rem;padding:.38rem .65rem}.reading-controls small{color:var(--soft);font-size:.84rem;min-height:1em}.reading-controls small:empty{display:none}.switches+.reading-controls{padding:.75rem;border:1px solid var(--rule);border-radius:.7rem}.reading-controls button:first-child{font-weight:650}@media print{.reading-controls{display:none}}
+
+.russian-translation{margin:.1rem 0 .45rem}.russian-translation summary{min-height:44px;padding:.55rem .1rem}.russian-translation>p{margin:.05rem 0 .4rem;padding:.4rem .65rem;background:var(--tint);border-inline-start:3px solid #79998b;color:var(--ink);overflow-wrap:anywhere}.word-entry:first-of-type{border-top:0}
