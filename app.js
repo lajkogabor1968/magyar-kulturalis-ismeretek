@@ -46,10 +46,10 @@ function topic(c,tab) {
   layout(back()+'<p class="eyebrow">Тема '+c.id+' из 6</p><h1 class="page-title">'+hu(c.hu)+'</h1><p>'+escape(c.ru)+'</p><nav class="tabs" aria-label="Разделы темы">'+Object.entries(tabs).map(([k,title])=>'<a '+(k===tab?'aria-current="page" ':'')+'href="'+base(c)+k+'">'+title+'</a>').join('')+'</nav><div id="panel"></div>');
   const panel=get('panel');
   if(tab==='read') {
-    panel.innerHTML='<div class="switches"><label><input id="ru" type="checkbox" '+(save.ru!==false?'checked':'')+'> Перевод на русский</label></div>'+c.units.map(u=>'<article class="pane"><h3>'+hu(u.hu)+'</h3><p class="ru translate">'+escape(u.ru)+'</p>'+u.lines.map(l=>'<div class="passage"><p class="hu">'+hu(l.hu)+'</p><p class="ru translate">'+escape(l.ru)+'</p></div>').join('')+'</article>').join('')+'<div class="actions">'+link(base(c)+'words','Повторить слова','button')+link(base(c)+'test','Проверить себя →','button primary')+'</div>';
-    const apply=()=>{panel.querySelectorAll('.translate').forEach(x=>x.hidden=!get('ru').checked);};
-    for(const key of ['ru']) get(key).onchange=()=>{save[key]=get(key).checked;persist();apply();};
-    apply();
+    panel.innerHTML='<div class="switches"><label><input id="ru" type="checkbox" '+(save.huReadingOpen===true?'checked':'')+'> Раскрыть все переводы на венгерский</label></div>'+c.units.map(u=>'<article class="pane"><h3>'+hu(u.hu)+'</h3><p class="ru translate">'+escape(u.ru)+'</p>'+u.lines.map((l,i)=>'<div class="passage"><p lang="ru">'+escape(l.ru)+'</p><details class="hu-line" '+(save.huReadingOpen===true?'open':'')+'><summary aria-label="Венгерский перевод предложения '+(i+1)+'">Magyar fordítás / По-венгерски</summary><p class="hu">'+hu(l.hu)+'</p></details></div>').join('')+'</article>').join('')+'<div class="actions">'+link(base(c)+'words','Повторить слова','button')+link(base(c)+'test','Проверить себя →','button primary')+'</div>';
+    const toggler=get('ru');
+    toggler.onchange=()=>{save.huReadingOpen=toggler.checked;persist();panel.querySelectorAll('.hu-line').forEach(x=>x.open=toggler.checked);};
+    panel.addEventListener('toggle',event=>{if(!event.target.matches?.('.hu-line'))return;const all=[...panel.querySelectorAll('.hu-line')];const open=all.filter(x=>x.open).length;toggler.checked=open===all.length;toggler.indeterminate=open>0&&open<all.length;},true);
     const sectionParts = u => [u.hu,...u.lines.map(l=>l.hu)];
     panel.querySelector('.switches').after(controls([c.hu,...c.units.flatMap(sectionParts)],{label:'Слушать всю тему',name:'Слушать всю тему'}));
     panel.querySelectorAll('article .passage .hu').forEach(p=>p.after(controls(p.textContent,{name:'Слушать предложение'})));
