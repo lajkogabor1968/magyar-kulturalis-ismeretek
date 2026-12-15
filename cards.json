@@ -3535,5 +3535,416 @@
       "öt év",
       "ötévente"
     ]
+  },
+  {
+    "id": 304,
+    "chapter": 1,
+    "hu": "Mi a március 15-i ünnep hagyományos viseleti jelképe?",
+    "ru": "Какой традиционный символ носят на праздник 15 марта?",
+    "answer": "A kokárda.",
+    "translation": "Кокарда.",
+    "writtenAliases": [
+      "kokárda"
+    ],
+    "wrong": [
+      "A Szent Korona.",
+      "A koronázási palást."
+    ]
+  },
+  {
+    "id": 305,
+    "chapter": 1,
+    "hu": "Hol található a híres esztergomi bazilika?",
+    "ru": "Где находится знаменитая базилика Эстергома?",
+    "answer": "Esztergomban.",
+    "translation": "В Эстергоме.",
+    "writtenAliases": [
+      "Esztergom"
+    ],
+    "wrong": [
+      "Pécsett.",
+      "Debrecenben."
+    ]
+  },
+  {
+    "id": 306,
+    "chapter": 1,
+    "hu": "Mely hegyeket jelképezi a hagyományos értelmezés szerint a címer hármas halma?",
+    "ru": "Какие горы символизируют три холма герба согласно традиционному толкованию?",
+    "answer": "A Tátrát, a Mátrát és a Fátrát.",
+    "translation": "Татры, Матру и Фатру.",
+    "writtenAliases": [
+      "Tátra Mátra Fátra",
+      "Mátra Tátra Fátra"
+    ]
+  },
+  {
+    "id": 307,
+    "chapter": 2,
+    "hu": "Ki volt Szent István király felesége?",
+    "ru": "Кем была супруга короля Святого Иштвана?",
+    "answer": "Bajor Gizella.",
+    "translation": "Гизела Баварская.",
+    "writtenAliases": [
+      "Gizella",
+      "Gizella királyné"
+    ],
+    "wrong": [
+      "Árpád-házi Szent Erzsébet.",
+      "Beatrix királyné."
+    ]
+  },
+  {
+    "id": 308,
+    "chapter": 2,
+    "hu": "Miért bukott el az 1848–49-es magyar szabadságharc?",
+    "ru": "Почему потерпела поражение венгерская борьба за свободу 1848–1849 годов?",
+    "answer": "A Habsburgok az orosz cári hadsereg segítségével leverték.",
+    "translation": "Габсбурги подавили её при помощи российской царской армии."
+  },
+  {
+    "id": 309,
+    "chapter": 2,
+    "hu": "Mi volt a magyar revíziós politika célja a két világháború között?",
+    "ru": "Какова была цель венгерской ревизионистской политики между мировыми войнами?",
+    "answer": "A trianoni békeszerződéssel megállapított határok felülvizsgálata.",
+    "translation": "Пересмотр границ, установленных Трианонским договором."
+  },
+  {
+    "id": 310,
+    "chapter": 2,
+    "hu": "Melyik ország támadta meg Lengyelországot 1939. szeptember 1-jén?",
+    "ru": "Какая страна напала на Польшу 1 сентября 1939 года?",
+    "answer": "Németország.",
+    "translation": "Германия.",
+    "writtenAliases": [
+      "Németország"
+    ],
+    "wrong": [
+      "Olaszország.",
+      "Japán."
+    ]
+  },
+  {
+    "id": 311,
+    "chapter": 2,
+    "hu": "Hol szenvedett súlyos vereséget a 2. magyar hadsereg 1943 januárjában?",
+    "ru": "Где потерпела тяжёлое поражение 2-я венгерская армия в январе 1943 года?",
+    "answer": "A Don-kanyarnál.",
+    "translation": "В излучине Дона.",
+    "writtenAliases": [
+      "Don-kanyar",
+      "Donnál",
+      "Don kanyar"
+    ],
+    "wrong": [
+      "A Balatonnál.",
+      "Mohácsnál."
+    ]
+  },
+  {
+    "id": 312,
+    "chapter": 2,
+    "hu": "Mi volt a holokauszt?",
+    "ru": "Что такое Холокост?",
+    "answer": "Az európai zsidóság náci Németország és szövetségesei által végrehajtott üldözése és népirtása.",
+    "translation": "Преследование и геноцид европейских евреев нацистской Германией и её союзниками."
+  },
+  {
+    "id": 313,
+    "chapter": 2,
+    "hu": "Meddig tartott a Kádár-korszak Magyarországon?",
+    "ru": "Как долго продолжалась эпоха Кадара в Венгрии?",
+    "answer": "1956-tól az 1980-as évek végéig.",
+    "translation": "С 1956 года до конца 1980-х годов.",
+    "writtenAliases": [
+      "1956-1989",
+      "1956–1989",
+      "1956-1988"
+    ]
+  },
+  {
+    "id": 314,
+    "chapter": 2,
+    "hu": "Melyik birodalom terjeszkedése vezetett a magyarországi török hódoltsághoz?",
+    "ru": "Экспансия какой империи привела к османскому господству в Венгрии?",
+    "answer": "Az Oszmán Birodalomé.",
+    "translation": "Османской империи.",
+    "writtenAliases": [
+      "Oszmán Birodalom",
+      "Török Birodalom"
+    ],
+    "wrong": [
+      "A Római Birodalomé.",
+      "A Brit Birodalomé."
+    ]
+  },
+  {
+    "id": 315,
+    "chapter": 3,
+    "hu": "Mi volt Bartók Béla és Kodály Zoltán közös kutatási területe?",
+    "ru": "Какой общей областью исследований занимались Бела Барток и Золтан Кодай?",
+    "answer": "A magyar népzene kutatása és gyűjtése.",
+    "translation": "Исследование и собирание венгерской народной музыки.",
+    "writtenAliases": [
+      "Népzene",
+      "magyar népzene",
+      "népdalgyűjtés"
+    ],
+    "wrong": [
+      "A középkori építészet.",
+      "A filmrendezés."
+    ]
+  },
+  {
+    "id": 316,
+    "chapter": 4,
+    "hu": "Mit jelent a demokrácia?",
+    "ru": "Что означает демократия?",
+    "answer": "Népuralmat; a közhatalom forrása a nép.",
+    "translation": "Народовластие: источником публичной власти является народ.",
+    "writtenAliases": [
+      "Népuralom"
+    ],
+    "wrong": [
+      "Királyi örökösödést.",
+      "Egypártrendszert."
+    ]
+  },
+  {
+    "id": 317,
+    "chapter": 4,
+    "hu": "Milyen feladata van egy minisztériumnak?",
+    "ru": "Какова задача министерства?",
+    "answer": "Egy meghatározott kormányzati szakterület irányítása.",
+    "translation": "Управление определённой сферой государственной политики."
+  },
+  {
+    "id": 318,
+    "chapter": 5,
+    "hu": "Mit jelent a véleménynyilvánítás szabadsága?",
+    "ru": "Что означает свобода выражения мнения?",
+    "answer": "Jogunk van szabadon kifejezni a véleményünket.",
+    "translation": "Мы вправе свободно выражать своё мнение."
+  },
+  {
+    "id": 319,
+    "chapter": 5,
+    "hu": "Mi a különbség a jog és a kötelezettség között?",
+    "ru": "В чём различие между правом и обязанностью?",
+    "answer": "A jog biztosított lehetőség, a kötelezettség teljesítendő kötelesség.",
+    "translation": "Право — гарантированная возможность, обязанность — то, что необходимо выполнять."
+  },
+  {
+    "id": 320,
+    "chapter": 5,
+    "hu": "Milyen történelmi oklevél korlátozta 1215-ben az angol király hatalmát?",
+    "ru": "Какой исторический документ ограничил власть английского короля в 1215 году?",
+    "answer": "A Magna Carta.",
+    "translation": "Великая хартия вольностей.",
+    "writtenAliases": [
+      "Magna Carta",
+      "Magna Charta"
+    ],
+    "wrong": [
+      "Az Aranybulla.",
+      "A trianoni békeszerződés."
+    ]
+  },
+  {
+    "id": 321,
+    "chapter": 6,
+    "hu": "Melyik Magyarország két legnagyobb folyója?",
+    "ru": "Какие две реки являются крупнейшими в Венгрии?",
+    "answer": "A Duna és a Tisza.",
+    "translation": "Дунай и Тиса.",
+    "writtenAliases": [
+      "Duna Tisza",
+      "Tisza Duna"
+    ],
+    "wrong": [
+      "A Rába és a Zagyva.",
+      "A Maros és a Sajó."
+    ]
+  },
+  {
+    "id": 322,
+    "chapter": 6,
+    "hu": "Melyik hegység található Észak-Magyarországon: a Mátra vagy a Mecsek?",
+    "ru": "Какой горный массив расположен на севере Венгрии: Матра или Мечек?",
+    "answer": "A Mátra.",
+    "translation": "Матра.",
+    "writtenAliases": [
+      "Mátra"
+    ],
+    "wrong": [
+      "A Mecsek.",
+      "A Villányi-hegység."
+    ]
+  },
+  {
+    "id": 323,
+    "chapter": 6,
+    "hu": "Hol található a Hortobágy?",
+    "ru": "Где находится Хортобадь?",
+    "answer": "Az Alföldön, Debrecentől nyugatra.",
+    "translation": "На Великой Венгерской равнине, к западу от Дебрецена.",
+    "writtenAliases": [
+      "Alföld",
+      "Alföldön",
+      "Debrecen mellett"
+    ]
+  },
+  {
+    "id": 324,
+    "chapter": 6,
+    "hu": "Mi a Balaton közismert beceneve?",
+    "ru": "Каково известное прозвище озера Балатон?",
+    "answer": "A magyar tenger.",
+    "translation": "Венгерское море.",
+    "writtenAliases": [
+      "Magyar tenger"
+    ],
+    "wrong": [
+      "A magyar folyó.",
+      "A magyar hegy."
+    ]
+  },
+  {
+    "id": 325,
+    "chapter": 6,
+    "hu": "Mit ünneplünk karácsonykor a keresztény hagyomány szerint?",
+    "ru": "Что отмечают на Рождество согласно христианской традиции?",
+    "answer": "Jézus Krisztus születését.",
+    "translation": "Рождение Иисуса Христа.",
+    "writtenAliases": [
+      "Jézus születése",
+      "Jézus születését"
+    ],
+    "wrong": [
+      "Jézus feltámadását.",
+      "Az államalapítást."
+    ]
+  },
+  {
+    "id": 326,
+    "chapter": 6,
+    "hu": "Mit ünneplünk húsvétkor a keresztény hagyomány szerint?",
+    "ru": "Что отмечают на Пасху согласно христианской традиции?",
+    "answer": "Jézus Krisztus feltámadását.",
+    "translation": "Воскресение Иисуса Христа.",
+    "writtenAliases": [
+      "Jézus feltámadása",
+      "Jézus feltámadását"
+    ],
+    "wrong": [
+      "Jézus születését.",
+      "A honfoglalást."
+    ]
+  },
+  {
+    "id": 327,
+    "chapter": 6,
+    "hu": "Mikor van karácsony Magyarországon?",
+    "ru": "Когда празднуют Рождество в Венгрии?",
+    "answer": "December 25–26-án; december 24-én van szenteste.",
+    "translation": "25–26 декабря; 24 декабря — сочельник.",
+    "writtenAliases": [
+      "December 25-26",
+      "december 24-26"
+    ]
+  },
+  {
+    "id": 328,
+    "chapter": 6,
+    "hu": "Milyen ételek jellemzőek a magyar húsvéti asztalra?",
+    "ru": "Какие блюда традиционно подают на венгерский пасхальный стол?",
+    "answer": "Például sonka és főtt tojás.",
+    "translation": "Например, ветчина и варёные яйца.",
+    "writtenAliases": [
+      "sonka és tojás",
+      "tojás és sonka"
+    ]
+  },
+  {
+    "id": 329,
+    "chapter": 6,
+    "hu": "Mi a farsang hagyományos magyar édessége?",
+    "ru": "Какое традиционное сладкое блюдо готовят в Венгрии на карнавал?",
+    "answer": "A farsangi fánk.",
+    "translation": "Карнавальные пончики.",
+    "writtenAliases": [
+      "fánk",
+      "farsangi fánk"
+    ],
+    "wrong": [
+      "A bejgli.",
+      "A szaloncukor."
+    ]
+  },
+  {
+    "id": 330,
+    "chapter": 6,
+    "hu": "Mikor jön a Mikulás Magyarországon?",
+    "ru": "Когда приходит Микулаш в Венгрии?",
+    "answer": "December 6-án.",
+    "translation": "6 декабря.",
+    "writtenAliases": [
+      "december 6",
+      "12.06"
+    ],
+    "wrong": [
+      "December 25-én.",
+      "Január 1-jén."
+    ]
+  },
+  {
+    "id": 331,
+    "chapter": 6,
+    "hu": "Hány évfolyamos az általános iskola Magyarországon?",
+    "ru": "Сколько классов в венгерской общеобразовательной начальной школе?",
+    "answer": "Nyolc évfolyamos.",
+    "translation": "Восемь классов.",
+    "writtenAliases": [
+      "8",
+      "nyolc",
+      "8 évfolyam"
+    ],
+    "wrong": [
+      "Négy évfolyamos.",
+      "Tizenkét évfolyamos."
+    ]
+  },
+  {
+    "id": 332,
+    "chapter": 6,
+    "hu": "Az út melyik oldalán közlekednek az autók Magyarországon?",
+    "ru": "По какой стороне дороги движутся автомобили в Венгрии?",
+    "answer": "A jobb oldalon.",
+    "translation": "По правой стороне.",
+    "writtenAliases": [
+      "jobb",
+      "jobboldalon",
+      "jobb oldalon"
+    ],
+    "wrong": [
+      "A bal oldalon.",
+      "Mindkét oldalon szabadon."
+    ]
+  },
+  {
+    "id": 333,
+    "chapter": 6,
+    "hu": "Mit mondunk magyarul étkezés előtt jókívánságként?",
+    "ru": "Что говорят по-венгерски перед едой в качестве пожелания?",
+    "answer": "Jó étvágyat!",
+    "translation": "Приятного аппетита!",
+    "writtenAliases": [
+      "Jó étvágyat"
+    ],
+    "wrong": [
+      "Jó éjszakát!",
+      "Viszontlátásra!"
+    ]
   }
 ]
