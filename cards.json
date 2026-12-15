@@ -3204,5 +3204,336 @@
     "writtenAliases": [
       "Brüsszel"
     ]
+  },
+  {
+    "id": 274,
+    "chapter": 1,
+    "hu": "Nevezzen meg három régi magyar koronázóvárost!",
+    "ru": "Назовите три исторических города коронации венгерских королей!",
+    "answer": "Székesfehérvár, Pozsony, Sopron.",
+    "translation": "Секешфехервар, Пожонь (Братислава), Шопрон."
+  },
+  {
+    "id": 275,
+    "chapter": 1,
+    "hu": "Mely elemekből áll Magyarország címere?",
+    "ru": "Из каких элементов состоит герб Венгрии?",
+    "answer": "Vörös-ezüst sávok, kettős kereszt, hármas halom, aranykorona és a Szent Korona.",
+    "translation": "Красно-серебряные полосы, двойной крест, три холма, золотая корона и Святая корона."
+  },
+  {
+    "id": 276,
+    "chapter": 1,
+    "hu": "Melyik költeményt énekeljük gyakran a Himnusz mellett nemzeti ünnepeken?",
+    "ru": "Какое стихотворение часто исполняют наряду с гимном на национальных праздниках?",
+    "answer": "A Szózatot.",
+    "translation": "«Воззвание».",
+    "writtenAliases": [
+      "Szózat",
+      "Szózatot"
+    ]
+  },
+  {
+    "id": 277,
+    "chapter": 1,
+    "hu": "Melyik napon fejezte be Kölcsey Ferenc a Himnusz kéziratát?",
+    "ru": "В какой день Ференц Кёльчеи завершил рукопись гимна?",
+    "answer": "1823. január 22-én.",
+    "translation": "22 января 1823 года.",
+    "writtenAliases": [
+      "1823 január 22",
+      "január 22",
+      "1823.01.22"
+    ]
+  },
+  {
+    "id": 278,
+    "chapter": 2,
+    "hu": "Mikor történt a honfoglalás?",
+    "ru": "Когда произошло обретение венграми родины?",
+    "answer": "895–896-ban.",
+    "translation": "В 895–896 годах.",
+    "writtenAliases": [
+      "895-896",
+      "896",
+      "895–896"
+    ]
+  },
+  {
+    "id": 279,
+    "chapter": 2,
+    "hu": "A hagyomány szerint melyik hágón át érkeztek a honfoglaló magyarok?",
+    "ru": "Через какой перевал, согласно преданию, пришли венгры во время обретения родины?",
+    "answer": "A Vereckei-hágón át.",
+    "translation": "Через Верецкий перевал.",
+    "writtenAliases": [
+      "Vereckei hágó",
+      "Vereckei-hágó"
+    ]
+  },
+  {
+    "id": 280,
+    "chapter": 2,
+    "hu": "Körülbelül hány évig tartott a török hódoltság Magyarország középső részén?",
+    "ru": "Примерно сколько лет продолжалось османское господство в центральной части Венгрии?",
+    "answer": "Körülbelül 150 évig.",
+    "translation": "Около 150 лет.",
+    "writtenAliases": [
+      "150",
+      "150 év",
+      "150 évig"
+    ]
+  },
+  {
+    "id": 281,
+    "chapter": 2,
+    "hu": "Mikor alakult meg az első felelős magyar kormány?",
+    "ru": "Когда было сформировано первое ответственное венгерское правительство?",
+    "answer": "1848-ban.",
+    "translation": "В 1848 году.",
+    "writtenAliases": [
+      "1848"
+    ]
+  },
+  {
+    "id": 282,
+    "chapter": 2,
+    "hu": "Melyik évben és napon tették le a fegyvert Világosnál?",
+    "ru": "В каком году и в какой день капитулировали при Вилагоше?",
+    "answer": "1849. augusztus 13-án.",
+    "translation": "13 августа 1849 года.",
+    "writtenAliases": [
+      "1849 augusztus 13",
+      "1849.08.13"
+    ]
+  },
+  {
+    "id": 283,
+    "chapter": 2,
+    "hu": "Melyik napon végezték ki az aradi vértanúkat?",
+    "ru": "В какой день были казнены арадские мученики?",
+    "answer": "1849. október 6-án.",
+    "translation": "6 октября 1849 года.",
+    "writtenAliases": [
+      "1849 október 6",
+      "október 6",
+      "1849.10.06"
+    ]
+  },
+  {
+    "id": 284,
+    "chapter": 2,
+    "hu": "Melyik mai várost nevezték régen Nándorfehérvárnak?",
+    "ru": "Какой современный город раньше назывался Нандорфехерваром?",
+    "answer": "Belgrádot.",
+    "translation": "Белград.",
+    "writtenAliases": [
+      "Belgrád"
+    ]
+  },
+  {
+    "id": 285,
+    "chapter": 2,
+    "hu": "Melyik tudományos intézmény létrehozását kezdeményezte Széchenyi István 1825-ben?",
+    "ru": "Создание какого научного учреждения инициировал Иштван Сечени в 1825 году?",
+    "answer": "A Magyar Tudományos Akadémiáét.",
+    "translation": "Венгерской академии наук.",
+    "writtenAliases": [
+      "Magyar Tudományos Akadémia",
+      "MTA"
+    ]
+  },
+  {
+    "id": 286,
+    "chapter": 2,
+    "hu": "Nevezzen meg két követelést az 1848-as tizenkét pontból!",
+    "ru": "Назовите два требования из двенадцати пунктов 1848 года!",
+    "answer": "Például sajtószabadság és unió Erdéllyel.",
+    "translation": "Например, свобода печати и объединение с Трансильванией."
+  },
+  {
+    "id": 287,
+    "chapter": 2,
+    "hu": "Melyik két szövetség állt szemben egymással az első világháborúban?",
+    "ru": "Какие два блока противостояли друг другу в Первой мировой войне?",
+    "answer": "Az antant és a központi hatalmak.",
+    "translation": "Антанта и Центральные державы.",
+    "writtenAliases": [
+      "Antant és központi hatalmak"
+    ]
+  },
+  {
+    "id": 288,
+    "chapter": 2,
+    "hu": "Melyik két szövetség állt szemben egymással a második világháborúban?",
+    "ru": "Какие два блока противостояли друг другу во Второй мировой войне?",
+    "answer": "A tengelyhatalmak és a szövetségesek.",
+    "translation": "Страны Оси и союзники.",
+    "writtenAliases": [
+      "Tengelyhatalmak és szövetségesek"
+    ]
+  },
+  {
+    "id": 289,
+    "chapter": 2,
+    "hu": "Miért lett lyukas az 1956-os forradalom jelképeként ismert zászló?",
+    "ru": "Почему флаг, ставший символом революции 1956 года, имеет отверстие?",
+    "answer": "Kivágták belőle a Rákosi-címert.",
+    "translation": "Из него вырезали герб эпохи Ракоши.",
+    "writtenAliases": [
+      "Kivágták a Rákosi-címert",
+      "Rákosi-címer"
+    ]
+  },
+  {
+    "id": 290,
+    "chapter": 2,
+    "hu": "Mit jelent a rendszerváltás Magyarország történetében?",
+    "ru": "Что означает смена политического строя в истории Венгрии?",
+    "answer": "Az egypártrendszer megszűnését és a demokratikus többpártrendszer kialakulását 1989–1990-ben.",
+    "translation": "Прекращение однопартийной системы и установление демократической многопартийной системы в 1989–1990 годах."
+  },
+  {
+    "id": 291,
+    "chapter": 3,
+    "hu": "Ki írta a Pannónia dicsérete című verset?",
+    "ru": "Кто написал стихотворение «Хвала Паннонии»?",
+    "answer": "Janus Pannonius.",
+    "translation": "Янус Паннониус.",
+    "writtenAliases": [
+      "Janus Pannonius"
+    ]
+  },
+  {
+    "id": 292,
+    "chapter": 3,
+    "hu": "Ki írta A kőszívű ember fiai című regényt?",
+    "ru": "Кто написал роман «Сыновья человека с каменным сердцем»?",
+    "answer": "Jókai Mór.",
+    "translation": "Мор Йокаи.",
+    "writtenAliases": [
+      "Jókai Mór"
+    ]
+  },
+  {
+    "id": 293,
+    "chapter": 3,
+    "hu": "Ki írta a Faust című művet?",
+    "ru": "Кто написал «Фауста»?",
+    "answer": "Johann Wolfgang von Goethe.",
+    "translation": "Иоганн Вольфганг фон Гёте.",
+    "writtenAliases": [
+      "Goethe",
+      "Johann Wolfgang Goethe"
+    ]
+  },
+  {
+    "id": 294,
+    "chapter": 5,
+    "hu": "Hány generációba sorolja a vizsga segédanyaga az emberi jogokat?",
+    "ru": "На сколько поколений делит права человека экзаменационное пособие?",
+    "answer": "Három generációba.",
+    "translation": "На три поколения.",
+    "writtenAliases": [
+      "3",
+      "három",
+      "három generáció"
+    ]
+  },
+  {
+    "id": 295,
+    "chapter": 5,
+    "hu": "Mit nevezünk első generációs emberi jogoknak?",
+    "ru": "Что называют правами человека первого поколения?",
+    "answer": "A polgári és politikai jogokat.",
+    "translation": "Гражданские и политические права."
+  },
+  {
+    "id": 296,
+    "chapter": 5,
+    "hu": "Mit nevezünk második generációs emberi jogoknak?",
+    "ru": "Что называют правами человека второго поколения?",
+    "answer": "A gazdasági, szociális és kulturális jogokat.",
+    "translation": "Экономические, социальные и культурные права."
+  },
+  {
+    "id": 297,
+    "chapter": 5,
+    "hu": "Mit nevezünk harmadik generációs emberi jogoknak?",
+    "ru": "Что называют правами человека третьего поколения?",
+    "answer": "A szolidaritási jogokat, például az egészséges környezethez való jogot.",
+    "translation": "Права солидарности, например право на здоровую окружающую среду."
+  },
+  {
+    "id": 298,
+    "chapter": 5,
+    "hu": "Melyik országban adták ki 1215-ben a Magna Chartát?",
+    "ru": "В какой стране в 1215 году была издана Великая хартия вольностей?",
+    "answer": "Angliában.",
+    "translation": "В Англии.",
+    "writtenAliases": [
+      "Anglia"
+    ]
+  },
+  {
+    "id": 299,
+    "chapter": 6,
+    "hu": "Melyik magyar borvidék híres az aszúról?",
+    "ru": "Какой винодельческий регион Венгрии знаменит вином асу?",
+    "answer": "A tokaji borvidék.",
+    "translation": "Токайский винодельческий регион.",
+    "writtenAliases": [
+      "Tokaj",
+      "Tokaji borvidék"
+    ]
+  },
+  {
+    "id": 300,
+    "chapter": 6,
+    "hu": "Melyik népművészeti termékről híres Kiskunhalas?",
+    "ru": "Каким народным художественным изделием знаменит Кишкунхалаш?",
+    "answer": "A halasi csipkéről.",
+    "translation": "Халашским кружевом.",
+    "writtenAliases": [
+      "Halasi csipke"
+    ]
+  },
+  {
+    "id": 301,
+    "chapter": 6,
+    "hu": "Melyik kézműves termékről híres Hollóháza?",
+    "ru": "Каким ремесленным изделием знаменита Холлохаза?",
+    "answer": "A hollóházi porcelánról.",
+    "translation": "Холлохазским фарфором.",
+    "writtenAliases": [
+      "Porcelán",
+      "Hollóházi porcelán"
+    ]
+  },
+  {
+    "id": 302,
+    "chapter": 6,
+    "hu": "Melyik keresztény ünnephez kapcsolódik a locsolkodás szokása?",
+    "ru": "С каким христианским праздником связан обычай обливания водой?",
+    "answer": "A húsvéthoz.",
+    "translation": "С Пасхой.",
+    "writtenAliases": [
+      "Húsvét",
+      "húsvéthétfő"
+    ]
+  },
+  {
+    "id": 303,
+    "chapter": 6,
+    "hu": "Hány évente tartanak európai parlamenti választást?",
+    "ru": "Как часто проходят выборы в Европейский парламент?",
+    "answer": "Ötévente.",
+    "translation": "Каждые пять лет.",
+    "writtenAliases": [
+      "5",
+      "5 évente",
+      "öt év",
+      "ötévente"
+    ]
   }
 ]
