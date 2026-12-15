@@ -8,6 +8,9 @@
 <button data-game="timeline"><span aria-hidden="true">⌛</span><strong>Időutazó</strong>Путешествие во времени<small>Расставьте события по порядку.</small></button>
 <button data-game="pairs"><span aria-hidden="true">🧩</span><strong>Kulturális memória</strong>Культурные пары<small>Соедините имена и произведения.</small></button>
 <button data-game="situations"><span aria-hidden="true">🏡</span><strong>Kulturális túlélő</strong>В гостях у венгров<small>Выберите подходящую реплику.</small></button>
+<button data-game="holidays"><span aria-hidden="true">📅</span><strong>Ünnepnaptár</strong>Календарь праздников<small>Изучите традиции и соберите календарь.</small></button>
+<button data-game="food"><span aria-hidden="true">🍲</span><strong>Magyar ízek</strong>Вкусы Венгрии<small>Соберите блюда из ингредиентов.</small></button>
+<button data-game="geography"><span aria-hidden="true">🧭</span><strong>Magyar tájak</strong>Путешествие по Венгрии<small>Узнайте места по подсказкам.</small></button>
 <button data-game="review"><span aria-hidden="true">🎯</span><strong>Napi küldetés</strong>Ежедневная миссия<small>Повторите вопросы, в которых ошиблись.</small></button>
 </div><h2>Живая культура · Élő kultúra</h2><div class="tiles">
 <a href="https://lajkogabor1968.github.io/magyar-orosz/magyar-szokasok.html?level=A1">🎄 Ünnepek és szokások<small>Праздники, традиции и диалоги</small></a>
@@ -43,7 +46,7 @@ function timeline(){const items=eras[eraIndex++%eras.length];let remaining=shuff
 const sets=[
 [['Kölcsey Ferenc','Himnusz'],['Vörösmarty Mihály','Szózat'],['Petőfi Sándor','Nemzeti dal'],['Arany János','Toldi']],
 [['Erkel Ferenc','Bánk bán (opera)'],['Kodály Zoltán','Háry János'],['Bartók Béla','A kékszakállú herceg vára'],['Liszt Ferenc','Magyar rapszódiák']],
-[['Duna','Budapest'],['Tisza','Szeged'],['Balaton','Siófok'],['Hortobágy','Puszta']]];
+[['Duna','Budapest'],['Tisza','Szeged'],['Balaton','Siófok'],['Hortobágy','Pásztorhagyományok']]];
 let setIndex=0;
 function pairs(){const items=sets[setIndex++%sets.length];let selected=null,matched=new Set(),points=0,miss=false;open('🧩 Kulturális memória · Культурные пары');el('p','Выберите элемент слева, затем соответствующий элемент справа.');const grid=box('pair-grid'),left=box('',grid),right=box('',grid),f=status();const leftButtons=new Map(),rightButtons=new Map();for(const x of shuffle(items)){const b=btn(x[0],()=>{selected=x;leftButtons.forEach(n=>n.classList.remove('selected'));b.classList.add('selected');f.textContent='Теперь выберите пару справа.'},left);b.lang='hu';leftButtons.set(x,b)}for(const x of shuffle(items)){const b=btn(x[1],()=>{if(!selected){f.textContent='Сначала выберите элемент слева.';return}if(x!==selected){miss=true;f.textContent='Пока неверно. Попробуйте ещё раз.';return}matched.add(x);for(const n of [leftButtons.get(x),b]){n.disabled=true;n.classList.remove('selected');n.classList.add('done')}selected=null;const p=miss?5:10;miss=false;points+=p;award(p);f.textContent='Верно! +'+p+' XP';if(matched.size===items.length)btn('Завершить',()=>finish('Kulturális memória',points,pairs),game,'primary')},right);b.lang='hu';rightButtons.set(x,b)}}
 const scenes=[
@@ -55,8 +58,53 @@ const scenes=[
 ['Ebéd','Вы садитесь за стол с хозяевами.','Jó étvágyat kívánok!','Jó reggelt!','Boldog születésnapot!','Приятного аппетита!'],
 ['Locsolkodás','Вы не хотите участвовать в пасхальном обычае обливания. Как вежливо отказаться?','Köszönöm, inkább nem szeretném.','Nagyon finom volt!','Mennyibe kerül?','Спасибо, я предпочитаю не участвовать.'],
 ['Búcsúzás','Вы уходите из гостей. Как поблагодарить хозяев?','Köszönöm a vendéglátást!','Egy kávét kérek!','Jó étvágyat!','Спасибо за гостеприимство!']];
-function questions(title,list,restart,review=false){let at=0,points=0;function draw(){open(title);const q=list[at];el('p',(at+1)+' / '+list.length);const bar=el('progress');bar.max=list.length;bar.value=at;hu(q.hu);translation(q.ru);if(review)say(q.hu);const row=box('choices'),f=status();let missed=false,locked=false;for(const opt of shuffle([q.answer,...q.wrong])){const b=btn(opt,()=>{if(locked)return;if(opt!==q.answer){missed=true;b.disabled=true;b.classList.add('wrong');f.textContent='Попробуйте ещё раз.';if(review){state.errors[q.id]=true;save()}return}locked=true;row.querySelectorAll('button').forEach(x=>x.disabled=true);b.classList.add('done');const p=missed?5:10;points+=p;if(review&&!missed)delete state.errors[q.id];award(p);f.textContent='Верно! '+q.translation+' · +'+p+' XP';say(q.answer,f);btn(at===list.length-1?'Завершить':'Дальше →',()=>{at++;if(at===list.length)finish(title,points,restart);else draw()},game,'primary')},row);b.lang='hu'}}draw()}
-function situations(){questions('🏡 Kulturális túlélő',shuffle(scenes).slice(0,5).map((s,i)=>({id:i,hu:s[0],ru:s[1],answer:s[2],wrong:s.slice(3,5),translation:s[5]})),situations)}
+function questions(title,list,restart,review=false){let at=0,points=0;function draw(){open(title);const q=list[at];el('p',(at+1)+' / '+list.length);const bar=el('progress');bar.max=list.length;bar.value=at;hu(q.hu);if(q.context){el("p",q.ru);if(q.contextHu){hu(q.contextHu);say(q.contextHu)}}else{translation(q.ru);if(review)say(q.hu);}const row=box('choices'),f=status();let missed=false,locked=false;for(const opt of shuffle([q.answer,...q.wrong])){const b=btn(opt,()=>{if(locked)return;if(opt!==q.answer){missed=true;b.disabled=true;b.classList.add('wrong');f.textContent='Попробуйте ещё раз.';if(review){state.errors[q.id]=true;save()}return}locked=true;row.querySelectorAll('button').forEach(x=>x.disabled=true);b.classList.add('done');const p=missed?5:10;points+=p;if(review&&!missed)delete state.errors[q.id];award(p);f.textContent='Верно! '+q.translation+' · +'+p+' XP';say(q.answer,f);btn(at===list.length-1?'Завершить':'Дальше →',()=>{at++;if(at===list.length)finish(title,points,restart);else draw()},game,'primary')},row);b.lang='hu'}}draw()}
+function situations(){questions('🏡 Kulturális túlélő',shuffle(scenes).slice(0,5).map((s,i)=>({id:i,hu:s[0],ru:s[1],context:true,answer:s[2],wrong:s.slice(3,5),translation:s[5]})),situations)}
 async function review(){open('🎯 Napi küldetés');const loading=el('p','Загрузка вопросов…');try{const r=await fetch('./cards.json');if(!r.ok)throw Error();const pool=(await r.json()).filter(q=>Array.isArray(q.wrong)&&q.wrong.length===2&&new Set([q.answer,...q.wrong]).size===3);if(menu.hidden===false||!loading.isConnected)return;const due=shuffle(pool.filter(q=>state.errors[q.id]));const fresh=shuffle(pool.filter(q=>!state.errors[q.id]));const list=[...due,...fresh].slice(0,5);if(!list.length)throw Error();questions('🎯 Napi küldetés',list,review,true)}catch{if(loading.isConnected)loading.textContent='Не удалось загрузить вопросы. Вернитесь в меню и повторите попытку.'}}
-const games={timeline,pairs,situations,review};menu.querySelectorAll('[data-game]').forEach(b=>b.onclick=games[b.dataset.game]);stats();
+
+const holidayFacts=[
+['Újév','Január 1.','Sokan lencsét esznek, és boldog új évet kívánnak.','1 января. Многие едят чечевицу и желают счастливого Нового года.'],
+['Március 15.','Március 15.','Az 1848-as forradalomra emlékezünk. Sokan kokárdát viselnek.','15 марта. Вспоминают революцию 1848 года. Многие носят кокарду.'],
+['Húsvét','Tavasszal, változó időpontban','Sok családban tojást festenek. Húsvéthétfőn szokás a locsolkodás.','Весной, дата меняется. Во многих семьях красят яйца. В пасхальный понедельник принято символически поливать водой.'],
+['Augusztus 20.','Augusztus 20.','Szent Istvánra és az államalapításra emlékezünk. Az új kenyér ünnepe is.','20 августа. День Святого Иштвана, основания государства и нового хлеба.'],
+['Október 23.','Október 23.','Az 1956-os forradalomra emlékezünk.','23 октября. Вспоминают революцию 1956 года.'],
+['Mikulás','December 6.','Sok gyerek előző este kitisztítja a csizmáját.','6 декабря. Многие дети накануне чистят сапожки.'],
+['Karácsony','December 24–26.','Sok család karácsonyfát állít, és együtt ünnepel.','24–26 декабря. Многие семьи наряжают ёлку и празднуют вместе.']];
+const foodFacts=[
+['Gulyásleves','Гуляш (суп)','Marhahús, burgonya, hagyma, paprika','Говядина, картофель, лук, паприка'],
+['Paprikás csirke','Курица с паприкой','Csirkehús, hagyma, paprika, tejföl','Курица, лук, паприка, сметана'],
+['Lángos','Лангош','Liszt, élesztő, víz, só, olaj a sütéshez','Мука, дрожжи, вода, соль, масло для жарки'],
+['Töltött káposzta','Голубцы по-венгерски','Káposzta, darált hús, rizs','Капуста, фарш, рис'],
+['Palacsinta','Блинчики','Liszt, tojás, tej','Мука, яйца, молоко'],
+['Halászlé','Рыбный суп','Hal, hagyma, paprika','Рыба, лук, паприка']];
+const geoFacts=[
+['Budapest','Будапешт','Magyarország fővárosa. A Duna két partján fekszik.','Столица Венгрии, расположенная на двух берегах Дуная.'],
+['Szeged','Сегед','A Tisza partján fekszik. A szegedi paprika híres.','Город на берегу Тисы, известный паприкой.'],
+['Balaton','Балатон','Magyarország legnagyobb tava. Sokan nyaralnak a partján.','Крупнейшее озеро Венгрии, популярное место отдыха.'],
+['Hortobágy','Хортобадь','Híres a pusztáról és a pásztorhagyományokról.','Известен степью и пастушескими традициями.'],
+['Pécs','Печ','A Mecsek déli lábánál fekszik. Híres az ókeresztény sírkamráiról.','Город у южных склонов Мечека, известный раннехристианскими захоронениями.'],
+['Debrecen','Дебрецен','Az Alföldön fekszik. Híres épülete a református Nagytemplom.','Город на Великой Венгерской равнине, известный Большой реформатской церковью.']];
+function studyDeck(title,facts,callback){
+ open(title);el('p','Сначала познакомьтесь с материалом. Перевод и произношение помогут вам. Затем выполните задание.');
+ let i=0;const card=box('panel'),nav=box('actions');
+ function draw(){stopReading();card.replaceChildren();nav.replaceChildren();el('small',(i+1)+' / '+facts.length,card);const x=facts[i];const h=el('h3',x[0],card);h.lang='hu';say(x[0],card);const label=el('p',x[1],card);label.lang=title.includes('Ünnepnaptár')?'hu':'ru';hu(x[2],card);say(x[2],card);translation(x[3],card);btn('← Назад',()=>{i--;draw()},nav).disabled=i===0;btn(i===facts.length-1?'Начать игру →':'Дальше →',()=>{if(i===facts.length-1)callback();else{i++;draw()}},nav,'primary');}
+ draw();btn('Я уже знаю материал · Играть',callback,game);
+}
+function holidays(){
+ studyDeck('📅 Ünnepnaptár · Календарь праздников',holidayFacts,()=>holidayRound());
+}
+function holidayRound(){
+ const list=shuffle(holidayFacts);let at=0,points=0;function draw(){open('📅 Ünnepnaptár');el('p','Найдите дату праздника · '+(at+1)+' / '+list.length);const x=list[at];hu(x[0]);say(x[0]);const row=box('choices'),f=status();let missed=false,locked=false;const options=shuffle([x[1],...shuffle(holidayFacts.filter(y=>y!==x)).slice(0,2).map(y=>y[1])]);for(const o of options){const b=btn(o,()=>{if(locked)return;if(o!==x[1]){missed=true;b.disabled=true;b.classList.add('wrong');f.textContent='Не эта дата. Попробуйте ещё раз.';return}locked=true;row.querySelectorAll('button').forEach(n=>n.disabled=true);b.classList.add('done');const p=missed?5:10;points+=p;award(p);f.textContent='Верно! +'+p+' XP';hu(x[2],f);translation(x[3],f);say(x[2],f);btn(at===list.length-1?'Завершить':'Дальше →',()=>{at++;if(at===list.length)finish('Ünnepnaptár',points,holidayRound);else draw()},game,'primary')},row);b.lang='hu'}}
+ draw();
+}
+function food(){studyDeck('🍲 Magyar ízek · Вкусы Венгрии',foodFacts,foodRound)}
+function foodRound(){
+ const list=shuffle(foodFacts);let at=0,points=0;
+ function draw(){open('🍲 Magyar ízek');el('p','Выберите набор основных ингредиентов · '+(at+1)+' / '+list.length);const x=list[at];hu(x[0]);translation(x[1]);say(x[0]);const row=box('choices'),f=status();let missed=false,locked=false;for(const y of shuffle([x,...shuffle(foodFacts.filter(z=>z!==x)).slice(0,2)])){const wrap=box('',row);const b=btn(y[2],()=>{if(locked)return;if(y!==x){missed=true;b.disabled=true;b.classList.add('wrong');f.textContent='Это ингредиенты другого блюда.';return}locked=true;row.querySelectorAll('button').forEach(n=>n.disabled=true);b.classList.add('done');const p=missed?5:10;points+=p;award(p);f.textContent='Верно! +'+p+' XP';translation(x[3],f);say(x[2],f);btn(at===list.length-1?'Завершить':'Дальше →',()=>{at++;if(at===list.length)finish('Magyar ízek',points,foodRound);else draw()},game,'primary')},wrap);b.lang='hu';translation(y[3],wrap)}}
+ draw();
+}
+function geography(){studyDeck('🧭 Magyar tájak · Путешествие по Венгрии',geoFacts,geoRound)}
+function geoRound(){questions('🧭 Magyar tájak',shuffle(geoFacts).map((x,i)=>({id:i,hu:x[2],ru:x[3],answer:x[0],wrong:shuffle(geoFacts.filter(y=>y!==x)).slice(0,2).map(y=>y[0]),translation:x[1]})),geoRound)}
+
+const games={timeline,pairs,situations,review,holidays,food,geography};menu.querySelectorAll('[data-game]').forEach(b=>b.onclick=games[b.dataset.game]);stats();
 </script></body></html>
